@@ -1,0 +1,36 @@
+{
+ "tipo": "manifiesto-export-cepa",
+ "version": 3,
+ "genesis_hash": "873c176dcf190a7a304ee7167c28fbc5136066b87dbe23daa1fa716f50ad7e96",
+ "config_sha256": "b5f4283c7d5f7807b960d5c23ce7013ad12597cdd21627f4e677c759bdd97f51",
+ "version_export": 1,
+ "n_asientos": 1827,
+ "hash_estado": "ea07a8cd0be889415c7020e5046d9655ff9be84f1e62c751c5173337187cee45",
+ "ultimo_hash": "d6bfd1d487df5c4f61d7bee54443f546a5e0f6911814b4ceec7b9adcc3e91eda",
+ "ultimo_hash_cadena_espejo": "ac73795dbc8129fd29c82cc2a8c23a76643e8336c9f1ef4a7f0e6585e9c2d5c6",
+ "muertes": 5,
+ "dia_corrida": 5,
+ "tick_maximo": 30,
+ "export_completo": "export-m05-20261225-221134.json",
+ "sha256_export_completo": "1f7784106180b800131e3d2fa12cec6057996e9fddcfed1f55e66eebe5973e83",
+ "payload_espejo": "export-m05-20261225-221134.espejo.json",
+ "sha256_payload_espejo": "40637723c31221bae0fe1488c98852307f128da337bcf7e223d2fa0f5670b767",
+ "proyeccion_saneada": {
+  "es": "El payload de espejo es una proyección saneada del export completo: sin semilla y sin claves. Su cadena de hashes es propia y fue recalculada tras el saneado.",
+  "semilla": "sustituida por la marca fija 'REDACTED' donde apareciera (única aparición real: entradas[seq=1].datos.semilla del génesis)",
+  "claves": "eliminadas: el campo 'claves' de primer nivel y cualquier aparición; los valores HMAC por asiento se conservan como valores y no se recalculan",
+  "cadena_espejo": "hash_prev y hash de cada asiento recalculados con el cuerpo canónico saneado; la cadena cierra en ultimo_hash_cadena_espejo",
+  "vinculo_original": "ultimo_hash y hash_estado son los del export completo original, cuyo sha256 queda atado en sha256_export_completo"
+ },
+ "export_anterior": {
+  "nombre": "export-m04-20261225-221057.json",
+  "sha256_export_completo": "bc410e4719bf099616bee89e186a5f7c3a0d37c0141e4532ea68f036494f7cfb",
+  "sha256_manifiesto": "49188e81fe204cdecbae89c2a385a75f7ddd45315e25b1187578925217863f75"
+ },
+ "fecha": "2026-12-25T23:31:22+0100",
+ "clave_publica_ed25519": "a20dcbdba504e144af14465088d86fd8c077b8c63abbfdc0322674439d931cd7",
+ "algoritmo_firma": "Ed25519",
+ "canonico": "json sort_keys, separadores compactos, utf-8, sin el campo firma_ed25519",
+ "verificacion_espejo": "parcial y declarada: sha256 del payload + cadena de hashes del espejo recalculada desde GENESIS (sin ejecutar el runtime) + esta firma; el HMAC por asiento no es verificable sin las claves, que no salen; hash_estado y ultimo_hash originales solo se verifican contra el export completo en réplicas de confianza",
+ "firma_ed25519": "ROvxstkqjOK4g5sY9TBYQPyCrWvss3Y0TUGDA5o1wjQndHjlMetxUp2S3TnYbXQRXjRsbs82hHH19IywminGBA=="
+}
