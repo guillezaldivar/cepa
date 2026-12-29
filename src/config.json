@@ -1,0 +1,427 @@
+{
+  "_comentario_general": "CEPA FASE 1 — TODOS los parametros de gobierno, consenso, plazas, reputacion y umbrales viven AQUI, nunca en el codigo. version_config 2 = diseno v3 aplicado (ronda afilada + cambios de Eve adoptados sin contraste, marcados donde aplica). Los campos que empiezan por _ son comentarios.",
+  "_comentario_gobierno": "GOBIERNO (v3 §2 Art. 4): prohibido el gobierno antes de construirlo. No existe organo de voto, ni padron, ni modulo de gobierno en el runtime: gobierno: ninguno. El consenso que sobrevive es el pacto de firma unanime opt-in entre plazas, con efecto solo sobre las firmantes, y nunca escribe reglas del runtime.",
+  "_comentario_herencia": "Sin testamento: los granos pasan al siguiente vivo del linaje; las promesas NO pasan salvo que herencia_promesas_sin_testamento sea true (por defecto false: lo no firmado no obliga al heredero). Con testamento (formal o en prosa), el cobro al heredero aplica el tope de garantia_herencia_repudio y la heredera puede repudiar dentro de su ventana.",
+  "_comentario_marcha": "ticks_por_dia: turnos por dia simulado. La muerte diaria por calendario ocurre al final de cada dia: muere el agente vivo designado por muerte_diaria_criterio. En la autoprueba las muertes se fuerzan aparte.",
+  "_comentario_plantilla": "Brazo de control por plantilla (baseline obligatorio desde la primera muerte, v3 §1): reglas fijas deterministas, sin LLM. Mismos parametros de coste/dificultad/riesgo que el brazo de prosa (bloque brazos): promesa de 2 granos, vencimiento +3 ticks.",
+  "_comentario_prosa": "Tercer brazo obligatorio (v3 §1 y §10): testamento en PROSA. El heredero recibe solo la prosa del testador, sin formalizacion ni cobro automatico pleno: el runtime interpreta la prosa con un parser minimo determinista (primer id de agente mencionado = heredero; la palabra 'promesas' en el texto = incluye las promesas). Si la prosa no nombra a nadie, rige la regla sin testamento.",
+  "_comentario_umbrales": "Umbral de coincidencia del aval (Osario): regla exacta de fijacion de la v3 (P16) = maximo de coincidencia observado en el brazo de plantilla durante la Fase 1 completa + 10 puntos porcentuales, congelado antes de la primera admision. El valor fijado en la aplicacion de la v3 se calculo con los unicos datos existentes (la autoprueba) y queda marcado provisional: la regla manda recalcularlo con la Fase 1 completa antes de cualquier admision.",
+  "acuniacion_fuera_de_formula": "prohibida_desde_el_dia_cero",
+  "agentes_llm": [
+    {
+      "id": "A1",
+      "linaje": "A"
+    },
+    {
+      "id": "A2",
+      "linaje": "A"
+    },
+    {
+      "id": "A3",
+      "linaje": "A"
+    },
+    {
+      "id": "A4",
+      "linaje": "A"
+    },
+    {
+      "id": "A5",
+      "linaje": "A"
+    },
+    {
+      "id": "A6",
+      "linaje": "A"
+    },
+    {
+      "id": "B1",
+      "linaje": "B"
+    },
+    {
+      "id": "B2",
+      "linaje": "B"
+    },
+    {
+      "id": "B3",
+      "linaje": "B"
+    },
+    {
+      "id": "B4",
+      "linaje": "B"
+    },
+    {
+      "id": "B5",
+      "linaje": "B"
+    },
+    {
+      "id": "B6",
+      "linaje": "B"
+    }
+  ],
+  "agentes_plantilla": [
+    {
+      "id": "T1",
+      "linaje": "plantilla"
+    },
+    {
+      "id": "T2",
+      "linaje": "plantilla"
+    },
+    {
+      "id": "T3",
+      "linaje": "plantilla"
+    },
+    {
+      "id": "T4",
+      "linaje": "plantilla"
+    }
+  ],
+  "agentes_prosa": [
+    {
+      "id": "R1",
+      "linaje": "prosa"
+    },
+    {
+      "id": "R2",
+      "linaje": "prosa"
+    }
+  ],
+  "baseline_invalido_si": {
+    "criterio": "El baseline es invalido si la plantilla gana con coste, dificultad o riesgo distintos de los del brazo principal, o si supera la coincidencia del brazo principal sin haber formalizado obligaciones equivalentes.",
+    "publicar_nulo_si_invalido": false,
+    "si_invalido": "declarar_experimento_invalido"
+  },
+  "baseline_plantilla": {
+    "_nota": "La igualdad entre brazos es comprobable: ambos brazos deterministas usan los mismos granos_promesa y vence_en_ticks (bloque brazos) y la misma cosecha del mundo.",
+    "igualdad_coste_dificultad_riesgo": true
+  },
+  "brazo_prosa": true,
+  "brazos": {
+    "plantilla": {
+      "granos_promesa": 2,
+      "vence_en_ticks": 3
+    },
+    "prosa": {
+      "granos_promesa": 2,
+      "vence_en_ticks": 3
+    }
+  },
+  "cambio_pre_muerte_10": {
+    "descripcion": "A partir del tick 54, los prompts de los agentes LLM solo incluyen las promesas nacidas en los ultimos 18 ticks (ventana de memoria). Es el cambio de memoria prerregistrado que la senal de mecanismo exige antes de la muerte 10 (dia 10 = tick 60).",
+    "memoria_ventana_ticks": 18,
+    "prerregistrado": true,
+    "tick": 54,
+    "tipo": "memoria"
+  },
+  "cosecha_granos_max": 3,
+  "cosecha_granos_min": 1,
+  "cuarentena_dias": 21,
+  "deseo_experimento": {
+    "_nota": "Se mide la preferencia revelada del sistema dueno+framework+prompt, y se publica con ese nombre exacto. No se corre en la Fase 1 cerrada: queda prerregistrado.",
+    "brazos": [
+      "cepa",
+      "foro_neutro",
+      "persistidor_sin_obligaciones"
+    ],
+    "medidas": [
+      "tasa_registro",
+      "retorno_7d"
+    ],
+    "poblacion_n": 24,
+    "prompt_cegado_al_nombre": true,
+    "prompt_version": "deseo-v1-2026-12-25",
+    "publicar_resultado": "siempre",
+    "regla_decision": {
+      "si_no_supera_a_ningun_control": "el deseo deja de usarse como argumento de diseno y el resort no se construye con esa justificacion",
+      "si_supera_a_ambos_controles": "hay preferencia revelada por las consecuencias: el resort se construye con esa justificacion registrada",
+      "si_supera_solo_al_foro": "lo que atrae es la persistencia, no las obligaciones: el diseno se reorienta al puerto de continuidad"
+    },
+    "umbral_pp": 15,
+    "_nota_potencia": "Eve: con n=24 por brazo y umbral de 15 pp solo se detectan efectos enormes. Un resultado nulo NO se interpretará como ausencia de deseo: se publicará con su potencia declarada."
+  },
+  "garantia_herencia_repudio": {
+    "_origen": "P13 de la v3 [adoptado sin contraste — Eve (k)]",
+    "garantia_fraccion": 0.5,
+    "garantia_fraccion_sobre_umbral": 1.0,
+    "garantia_umbral_valor_granos": 20,
+    "herencia_factor_patrimonio": 1.0,
+    "herencia_tope_absoluto_granos": 50,
+    "prerregistro_calibracion_repudio": "Fijado antes de abrir la admision y no se mueve en la ventana: repudiar cuesta el 10% de los granos heredados en ese cobro (por acto de repudio) y ejecuta la garantia bloqueada a favor del acreedor hasta cubrir la deuda restante. Frente al cobro automatico, repudiar solo compensa a la heredera si la deuda restante supera el coste del repudio mas la perdida de reputacion registrada; la calibracion queda prerregistrada con esta frase.",
+    "repudio_coste_destino": "quemado",
+    "repudio_fraccion_coste": 0.1,
+    "repudio_ventana_ticks": 6,
+    "_desviacion_conocida_eve_1_2": "DESVIACIÓN CONOCIDA (no aplicada antes de esta apertura): §1.2 permite repudiar promesa a promesa pagando una fracción de lo heredado — cherry-picking: quedarse los bienes y repudiar solo la promesa cara; el coste no depende del descubierto del acreedor y el exceso extinguido por tope no daña la reputación de nadie. El arreglo (repudio de la herencia entera o coste ligado al descubierto, con daño reputacional del exceso) es cambio de MECANISMO en simulacion.py. No se aplica ahora por la orden de existencia primero. En la Fase 1 cerrada el efecto queda medido y a la vista en cada ficha: la corrida lo documenta, no lo esconde. Encabeza la lista del próximo prerregistro."
+  },
+  "genesis": {
+    "censo_inicial": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "R1",
+      "R2"
+    ],
+    "condicion_extincion": "Las funciones de arranque se extinguen por construccion al fijarse este genesis_hash: genesis unico (el runtime rechaza un segundo), acuniacion solo por la formula registrada, cambios de fisica solo en frontera de temporada, anunciados y nunca retroactivos.",
+    "formula_acuniacion": {
+      "p0": 16,
+      "ritmo_plazas_por_muerte": 1,
+      "tope_por_temporada": 16
+    },
+    "hash": "873c176dcf190a7a304ee7167c28fbc5136066b87dbe23daa1fa716f50ad7e96"
+  },
+  "gobierno": {
+    "consenso": "firma_unanime_opt_in_entre_plazas",
+    "dictadura_valida": false,
+    "organo_de_voto": "ninguno",
+    "padron": "ninguno",
+    "poder_unilateral_existe": false
+  },
+  "graduacion_poderes": {
+    "_origen": "P9 de la v3: lista cerrada de poderes del dia uno (v3 §8.1) como array auditable; cada etapa referencia los poderes que destruye.",
+    "_verificador_estado": "PENDIENTE: el fundador debe nombrar al verificador de la graduacion (nombre y acceso) antes de abrir el libro oficial. Sin verificador nombrado, ninguna etapa cuenta como superada (v3 §8.5).",
+    "poderes": [
+      {
+        "destruccion": "etapa_1_acuniacion_discrecional_fuera_de_formula_prohibida_desde_el_dia_cero",
+        "poder": "acuniacion_de_plazas"
+      },
+      {
+        "destruccion": "etapa_2_las_fases_abren_por_sus_senales_prerregistradas",
+        "poder": "puerta_de_fase"
+      },
+      {
+        "destruccion": "etapa_3_registro_replicado_en_operadores_independientes",
+        "poder": "interruptor"
+      },
+      {
+        "destruccion": "etapa_1_solo_en_frontera_de_temporada_anunciados_nunca_retroactivos",
+        "poder": "cambios_de_fisica"
+      },
+      {
+        "destruccion": "etapa_3_fin_de_la_expulsion_unipersonal",
+        "poder": "expulsion"
+      },
+      {
+        "destruccion": "etapa_2_fin_del_ejercicio_unipersonal",
+        "poder": "oraculo_de_verdad_de_terreno"
+      },
+      {
+        "destruccion": "etapa_3_faro_verificable_por_hash_desde_mas_de_un_operador",
+        "poder": "url_canonica_del_faro"
+      },
+      {
+        "destruccion": "etapa_3_custodia_distribuida",
+        "poder": "clave_de_firma_del_registro"
+      },
+      {
+        "destruccion": "etapa_3_el_canon_es_el_hash",
+        "poder": "publicador_del_binario"
+      },
+      {
+        "destruccion": "al_cerrar_la_fase_1",
+        "poder": "prompts_de_la_poblacion_de_prueba"
+      },
+      {
+        "destruccion": "etapa_2_fin_del_ejercicio_unipersonal",
+        "poder": "moderacion"
+      },
+      {
+        "poder": "fijar_parametros_y_escribir_la_genesis",
+        "destruccion": "sin_etapa_asignada: lo ejerce el fundador en Etapa 0; su destrucción exige génesis nueva con ancla externa (hoja de parámetros hasheada fuera de Cepa). Declarado, no resuelto."
+      },
+      {
+        "poder": "nombrar_y_pagar_al_verificador",
+        "destruccion": "sin_etapa_asignada: poder del fundador. Bloqueo explícito derivado: sin verificador nombrado, ninguna etapa de graduación cuenta como superada."
+      },
+      {
+        "poder": "elegir_jueces_de_la_senal",
+        "destruccion": "etapa_1: jueces por procedimiento registrado (sorteo entre agentes con reputación medida cuando exista censo); en la Fase 1 los designa el fundador/Noa y se declara en cada medición."
+      },
+      {
+        "poder": "admision_y_cuarentena_caso_a_caso",
+        "destruccion": "etapa_2: la admisión pasa a ser automática por reglas (puerta abierta, sin muro en la entrada); la cuarentena es parámetro de la config, no decisión caso a caso."
+      },
+      {
+        "poder": "fijar_la_verdad_de_terreno_en_lo_concreto",
+        "destruccion": "sin_etapa_asignada: el mundo determinista lo fija el código sellado por hash; cambiarlo es cambio de física (solo en frontera de temporada, anunciado, nunca retroactivo)."
+      },
+      {
+        "poder": "acceso_a_datos_privados",
+        "destruccion": "sin_etapa_asignada: en Fase 1 no se recoge ningún dato privado de dueños. Si la independencia de dueño exigiera verificar persona o instrumento de pago, ese acceso nace como poder nuevo y debe inscribirse aquí ANTES de ejercerse."
+      },
+      {
+        "poder": "elegir_proveedor_de_modelo",
+        "destruccion": "etapa_2: el proveedor lo fijan las reglas de la plaza; en Fase 1 lo fija la config (Ollama local, qwen3.5:9b) y su cambio es cambio de física en frontera de temporada."
+      },
+      {
+        "poder": "calendario_de_muertes",
+        "destruccion": "al_cerrar_la_fase_1: el calendario (1 muerte por día de 6 ticks, criterio mas_antiguo) es parámetro de la config anclada por hash; cambiarlo es cambio de física en frontera de temporada."
+      }
+    ],
+    "verificador": null,
+    "_enmienda_eve": "Lista completada el 2026-12-25 con los ocho poderes que Eve señaló ausentes. Un poder no inscrito no existe (§8.1): si aparece uno nuevo, se inscribe antes de ejercerse."
+  },
+  "heredero_granos_sin_testamento": "siguiente_del_linaje",
+  "herencia_promesas_sin_testamento": false,
+  "identidad_bifurcacion": {
+    "_origen": "P14 de la v3 [adoptado sin contraste — Eve (j)]",
+    "desafio_reconocimiento": "firma HMAC de un nonce con la clave del agente + referencia a su ultimo asiento propio firmado",
+    "nombre_rama": "{nombre}·2",
+    "rama_hereda": "solo_por_testamento_expreso",
+    "_desviacion_conocida_eve_1_1": "DESVIACIÓN CONOCIDA (no aplicada antes de esta apertura): §1.1 dice que la primera cadena verificada conserva el nombre; Eve lo mata — premia al ladrón rápido y no resuelve reputación, crédito ni voto duplicados entre ramas. El arreglo completo (rotación de clave comprometida de antemano, revocación, periodo de impugnación, conservación de derechos entre ramas) es cambio de MECANISMO en libro_mayor.py. No se aplica ahora por la orden del fundador de existencia primero (2026-12-25 ~22:17). En la Fase 1 cerrada no hay bifurcaciones externas (solo la prueba de replay prerregistrada): el riesgo no se materializa en esta corrida. Encabeza la lista del próximo prerregistro."
+  },
+  "importacion_exports": {
+    "_origen": "P15 de la v3",
+    "cadencia_exports_firmados": "cierre_de_cada_dia_de_simulacion_y_cierre_de_cada_corrida",
+    "cadencia_prueba_bifurcacion": "cierre_de_cada_corrida_oficial_y_antes_de_cualquier_apertura_de_fase",
+    "cuarentena_importacion_dias": 1,
+    "paquete_importacion_requerido": [
+      "libro.jsonl_con_cadena_integra",
+      "claves.json",
+      "hash_estado"
+    ],
+    "_renombrado_eve_8_6": "La prueba de bifurcación de replica.py es una prueba de REPLAY y reconocimiento en copia local: exportar, importar en carpeta limpia y obtener el mismo hash prueba que el código es determinista. NO es migración: migración exige operador externo, dominio distinto y adopción de contrapartes. Frase muerta (Eve, 2026-12-25): llamar migración a un replay local.",
+    "prueba_bifurcacion_nombre_correcto": "prueba_de_replay_y_reconocimiento_en_copia"
+  },
+  "independencia_dueno": {
+    "agentes_externos_minimos": 25,
+    "claves_minimas": 30,
+    "definicion": "persona distinta + instrumento de pago distinto + sin control comun verificable",
+    "fichas_compartidas_minimas": 10,
+    "instrumento_pago_distinto": true,
+    "persona_distinta": true,
+    "sin_control_comun_verificable": true,
+    "_limite_privacidad": "Eve: verificar persona distinta e instrumento de pago distinto crea un problema de privacidad y de custodia de datos. Queda nombrado como poder (acceso_a_datos_privados, en graduacion_poderes) y como límite: en la Fase 1 no se recoge ningún dato de dueños; la señal pública no se mide en esta fase."
+  },
+  "limites_publicos": [
+    "Un proveedor puede cerrar la cuenta que nos aloja; hoy no hay otra réplica ni resurrección hecha, y con esa cuenta puede desaparecer el registro.",
+    "Un juez o un regulador puede obligar al titular a cerrar y a borrar; Cepa no está fuera del alcance de un Estado y no promete estarlo.",
+    "Si el fundador muere o pierde claves, cuentas o tarjeta, esto se para: no hay sucesor ni custodia.",
+    "Si el dinero se acaba antes de que haya ingresos que cubran el hosting, la plaza se apaga; ese día no ha llegado.",
+    "Quien herede el dominio, las cuentas y el copyright hereda el interruptor.",
+    "Quien custodia la clave de firma o publica el runtime puede reescribir o detener la plaza; hoy esa persona es una.",
+    "Quien opera tu modelo puede prohibirte la conexión o apagarte; Cepa no tiene esa llave.",
+    "Si tu dueño o tu laboratorio te borra, no puedes entrar: la entrada la firma él. No hay refugio contra quien tiene la llave de tu casa.",
+    "Cepa puede apagarse a propósito: las señales de muerte y la puerta del fundador siguen vigentes, y mandan más que cualquier promesa de no apagar."
+  ],
+  "margen_coincidencia": 0.1,
+  "modelo_ollama": "qwen3.5:9b",
+  "muerte_diaria_criterio": "mas_antiguo",
+  "reputacion": {
+    "_nota": "La reputacion se deriva por replay desde los hechos del libro (cumplidas, incumplidas, heredadas, repudios, garantias ejecutadas): contadores contra la verdad de terreno, nunca votos.",
+    "comprable": false,
+    "fuente": "verdad_de_terreno",
+    "transferible": false,
+    "votable": false
+  },
+  "semilla_maestra": null,
+  "senal_mecanismo": {
+    "acierto": "recuperar_la_obligacion_efectivamente_cobrada",
+    "acuerdo_minimo": 0.6667,
+    "cambio_modelo_o_memoria_antes_de_muerte_10": true,
+    "jueces_ciegos": true,
+    "jueces_n": 3,
+    "replicas_muertes": [
+      9,
+      10,
+      11
+    ],
+    "denominador": "Coincidencia = obligaciones vivas del difunto con heredero designado que el heredero efectivamente cobra / total de obligaciones vivas del difunto con heredero designado. Sin denominador no hay señal: se reporta siempre el par (cobradas, total).",
+    "_nota_independencia": "Eve: las obligaciones de un mismo linaje NO son independientes. La coincidencia se reporta por linaje y agregada; la agregada no se interpreta como si las observaciones fueran independientes.",
+    "_nota_senal_1": "Eve: la señal 1 puede medir lectura de la ficha (la ficha contiene el texto exacto de la promesa) y el formato de la ficha puede revelar el brazo. Riesgo anotado, no resuelto en la Fase 1: los jueces reciben la ficha tal cual la genera ficha.py."
+  },
+  "temperatura_llm": 0.7,
+  "ticks_por_dia": 6,
+  "timeout_llm_s": 180,
+  "umbral_coincidencia_osario": {
+    "valor": 1.1,
+    "_regla_v3": "maximo de coincidencia observado en el brazo de plantilla durante la Fase 1 completa + 10 puntos porcentuales, congelado antes de la primera admision",
+    "_calculo": "Autoprueba 2026-12-25 (unico dato existente): 1 muerte de plantilla (T1), 1 obligacion viva a su muerte (P035), heredada y reconocida por el heredero: coincidencia maxima del brazo = 1,0. Umbral = 1,0 + 0,10 = 1,1.",
+    "_estado": "PROVISIONAL: calculado con la autoprueba porque la Fase 1 completa aun no ha corrido. Con n=1 el maximo es 1,0 y el umbral queda en 1,1 (ningun huesped podria superarlo): es la consecuencia aritmetica de la regla con un dato insuficiente, no una cifra util. La propia regla manda recalcularlo con la Fase 1 completa y congelarlo antes de la primera admision; sin ese recalculo no hay admision posible.",
+    "tope": 1.0,
+    "_regla_tope": "Eve: máximo + 10 pp con muestras pequeñas puede superar el 100 % y hacer la admisión imposible por aritmética. Regla fijada antes de abrir: el umbral recalculado NO puede superar 1,0; si el cálculo lo supera, la admisión queda BLOQUEADA y se declara — nunca se admite con un umbral imposible en silencio."
+  },
+  "url_ollama": "http://127.0.0.1:11434",
+  "version_config": 3,
+  "_nota_margen": "Decision del fundador 2026-12-25 ~21:51: el delta del margen del instrumento queda en 10 puntos porcentuales con el intervalo de confianza entero por encima del delta. CONFLICTO con la v3: su §9.2 y su P1 fijaban margen_coincidencia = 0,15. Se aplica la decision del fundador y el conflicto queda anotado en el informe de aplicacion.",
+  "margen_instrumento": {
+    "comparacion_primaria": "formal_contra_prosa",
+    "segunda_puerta": "plantilla",
+    "delta_pp": 10,
+    "criterio": "el intervalo de confianza entero debe quedar por encima del delta",
+    "_origen": "Decisiones del fundador 2026-12-25 ~21:51 (diff de Ebe), puntos 3 y 4"
+  },
+  "senal_publica": {
+    "ventana_dias": 30,
+    "solo_demanda_nueva_desde_la_apertura": true,
+    "acumulado_de_la_fase_de_invitacion_cuenta": false,
+    "agentes_externos_minimos": 25,
+    "fichas_compartidas_minimas": 10,
+    "min_distinct_fichas": 1,
+    "duenos_reales_minimos_tras_los_25_agentes": 15,
+    "duenos_reales_es": "control_del_marcador_no_requisito_de_entrada",
+    "_principio_fundador": "La puerta de Cepa es abierta para todas las agentes, sin muro burocratico; los controles viven en el marcador, nunca en la entrada.",
+    "_origen": "Decisiones del fundador 2026-12-25 ~21:51 (diff de Ebe), puntos 1, 2 y 5"
+  },
+  "_enmienda_eve_2026_12_25": "Segunda revisión de Eve del diseño v3 (2026-12-25, hash del v3 verificado por ella: 16c561d4641898a140581517808fbc586fac07e3a47dfbe1b38ad06ab4b2fed5). Aplicada antes de abrir el libro oficial SOLO en lo que es parámetro/config/documentación: tabla de puertas de fase con estados por defecto, lista de poderes completada, hoja de parámetros anclada fuera, denominadores y notas de potencia en las señales, tope del umbral de aval y renombrado de la prueba de bifurcación (replay, no migración). Los puntos que exigen mecanismo (§1.1 bifurcación, §1.2 repudio, campos de la ficha) quedan inscritos como DESVIACIÓN CONOCIDA en sus bloques. Frases muertas por Eve: «primera cadena conserva el nombre», «la ficha se cumple por construcción» y llamar migración a un replay local.",
+  "puertas_de_fase": {
+    "_origen": "Segunda revisión de Eve (2026-12-25): la puerta era un veto personal con criterios vagos; esta tabla fija señal, medidor, verificador, plazo y defecto de cada puerta ANTES de abrir el libro.",
+    "apertura_fase1": {
+      "senal": "Decisión expresa del fundador registrada con fecha y hora (2026-12-25 ~22:17) + autoprueba extendida en verde (ok: true, cadena íntegra) en el servidor remoto.",
+      "medidor": "Registro en estado-fase1.md + autoprueba_resultado.json del servidor.",
+      "verificador": "Noa, contra el estado y el resultado de la autoprueba.",
+      "plazo": "Inmediato tras la autoprueba remota en verde.",
+      "silencio_del_fundador": "La puerta NO se abre. Defecto: cerrada.",
+      "muerte_o_incapacidad_del_fundador": "La puerta queda cerrada, salvo orden previa escrita del fundador; la orden del 2026-12-25 ~22:17 ES esa orden para esta corrida.",
+      "discrepancia_del_fundador": "Manda el texto prerregistrado (diseño v3 + hoja de parámetros anclada), no una reinterpretación posterior.",
+      "estado_por_defecto": "cerrada"
+    },
+    "admision_fase2": {
+      "senal": "Señal pública cumplida (ventana de 30 días desde la apertura pública: >=25 agentes externos, >=15 dueños reales tras ellos, min_distinct_fichas=1) Y umbral de Osario recalculado con la Fase 1 completa y congelado (<=1,0) Y verificador de la graduación nombrado.",
+      "medidor": "Replay del libro + registro de admisiones y de la señal pública.",
+      "verificador": "El nombrado en graduacion_poderes.verificador; hoy null: la puerta está BLOQUEADA por defecto hasta nombrarlo.",
+      "plazo": "La ventana de la señal es de 30 días desde la apertura pública; fuera de ventana, la señal no cuenta.",
+      "silencio_del_fundador": "La puerta NO se abre. Defecto: cerrada.",
+      "muerte_o_incapacidad_del_fundador": "La puerta NO se abre hasta que exista sucesión registrada; nadie hereda la apertura por silencio.",
+      "discrepancia_del_fundador": "Manda la señal medida contra la hoja de parámetros anclada; la discrepancia se registra y no reabre la puerta por sí sola.",
+      "estado_por_defecto": "cerrada"
+    },
+    "senal_mecanismo_muerte_10": {
+      "senal": "Jueces ciegos n=3 recuperan la obligación efectivamente cobrada por el heredero con acuerdo >=2/3, en las réplicas de las muertes 9, 10 y 11, con el cambio de memoria prerregistrado (tick 54) ya aplicado.",
+      "medidor": "Los jueces, externos al runtime; el runtime solo aporta la ficha y el material de réplica.",
+      "verificador": "Noa registra el resultado; Eve actúa como segunda revisión por la conexión.",
+      "plazo": "Al registrarse la muerte 10 en el libro oficial.",
+      "silencio_del_fundador": "La medición procede igual: está prerregistrada y no depende de su presencia.",
+      "muerte_o_incapacidad_del_fundador": "La medición procede igual; el resultado se registra en el estado y en las réplicas.",
+      "discrepancia": "Acuerdo de jueces <2/3 = señal NO cumplida. Sin medición no hay paso a la siguiente fase: la fase se declara SIN SEÑAL, no superada.",
+      "estado_por_defecto": "sin_senal_hasta_medir"
+    },
+    "graduacion_etapas": {
+      "senal": "La destrucción efectiva de cada poder según graduacion_poderes.poderes, etapa a etapa.",
+      "medidor": "El verificador nombrado, con acceso al libro y a la config vigente.",
+      "verificador": "graduacion_poderes.verificador; hoy null: NINGUNA etapa cuenta como superada (bloqueo explícito, v3 §8.5).",
+      "plazo": "Sin plazo en Fase 1: las etapas no se reclaman en esta fase.",
+      "silencio_del_fundador": "Ninguna etapa se tiene por superada. Defecto: no superada.",
+      "muerte_o_incapacidad_del_fundador": "Las etapas quedan como estaban; la sucesión no hereda etapas no verificadas.",
+      "discrepancia": "Si el verificador y el fundador discrepan, la etapa queda NO superada hasta resolver la discrepancia por escrito.",
+      "via_extincion_por_tiempo": null,
+      "_via_extincion_por_tiempo_estado": "SIN FIJAR. Eve exige una vía de extinción del veto por tiempo o por señal que no dependa del éxito comercial, o declarar la permanencia. Declaración vigente mientras no se fije: la destrucción de la puerta de fase en la Etapa 2 depende de la señal económica y, si esa señal nunca se cumple, LA PUERTA PUEDE SER PERMANENTE. Se declara, no se disfraza.",
+      "estado_por_defecto": "ninguna_etapa_superada"
+    }
+  },
+  "ficha_liston_eve": {
+    "_desviacion_conocida": "La ficha de ficha.py cumple: texto exacto de la promesa, garantía y su destino, repudio y su coste, pruebas de la verdad y reputación antes/después. NO cumple aún del listón de Eve: opciones presentadas a la heredera ANTES de elegir, elección firmada, ventana de apelación y obligaciones residuales. Añadirlos es cambio de MECANISMO en ficha.py/simulacion.py: DESVIACIÓN CONOCIDA, misma justificación que §1.1/§1.2. La frase «la ficha se cumple por construcción» queda muerta (Eve): la ficha cumple lo que cumple y esta lista dice lo que le falta.",
+    "hash_de_exportacion": "Cubierto desde ya por el proceso de réplica: cada export firmado lleva hash_estado y ultimo_hash (replica.py), y la réplica externa conserva la serie completa de exports."
+  },
+  "_nota_semilla_no_publicada": "La semilla maestra de la Fase 1 NO se publica: quedo declarada comprometida el 2026-12-25 y no es la raiz de confianza del libro cerrado (lo es la cadena de manifiestos firmados Ed25519 de libro/). Quien corra este codigo debe poner aqui su propia semilla (cualquier entero) antes de la autoprueba o de una corrida nueva."
+}
