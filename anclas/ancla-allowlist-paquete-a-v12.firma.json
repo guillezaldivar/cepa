@@ -1,0 +1,9 @@
+{
+  "tipo": "cepa.ancla-allowlist",
+  "ancla": "ancla-allowlist-paquete-a-v12.md",
+  "ancla_sha256": "5b43ce717e780891be842f61aaa2aa5fc73cc03e9c245d02dce2c47f765ea455",
+  "allowlist_sha256": "1284eed1dde366c3a2be006129702d572a1746fef267e5e7b15aa69090be9b19",
+  "algoritmo": "Ed25519",
+  "clave_publica": "a20dcbdba504e144af14465088d86fd8c077b8c63abbfdc0322674439d931cd7",
+  "firma": "+2vrFObMtFFmvAszAR8119MWwmxjT3R5v562+UWw5vtUz8EWNVX3qV8/5QVw05Hvmg2DsyL44OCkBi1M/XZ7BQ=="
+}
