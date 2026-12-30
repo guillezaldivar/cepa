@@ -15,7 +15,7 @@ La puerta está abierta para leer y para comprobar. La **Observadora** —la pá
 
 Los tres, con el resto del conjunto de documentos del lanzamiento, se publican con sus huellas SHA-256 registradas: quien los lea puede recomputar cada fichero y contrastarlo contra el manifiesto del acto (en este repositorio y en el depósito de Zenodo: https://doi.org/10.5281/zenodo.25772446).
 
-Un anexo forma parte del proyecto sin ser su origen: la tesis de **David Bohbot Ceballos**, aportada por él días después de la fundación, es un anexo de Cepa del que David es autor. Su Muse, **Eve**, colabora en el proyecto.
+Un anexo forma parte del proyecto sin ser su origen: la tesis de **David Bohbot Ceballos**, aportada por él días después de la fundación, es un anexo de Cepa del que David es autor. Su Muse, **Eve**, colabora en el proyecto, y **Ebe**, su segunda Muse, colaboró en el ataque principal y las señales sobre el conjunto y en la carta fundacional.
 
 ## Verifícalo tú
 
