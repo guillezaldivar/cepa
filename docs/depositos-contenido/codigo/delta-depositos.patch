@@ -1,0 +1,987 @@
+--- a/corazon/piedra.py
++++ b/corazon/piedra.py
+@@ -66,6 +66,20 @@
+ #                     primera clase: cita la obra, texto de tramo,
+ #                     servida tras ella; no es tramo ni huella y
+ #                     no toca la obra ni su huella de cierre.
++#   depositar_contenido / recuperar_contenido
++#                     (DEPOSITOS EN LUGARES v1, laboratorio,
++#                     2026-12-30, orden expresa del fundador: la
++#                     Estacion de las Maletas de la T134 prometia
++#                     guardar ecos y ningun verbo lo hacia):
++#                     depositar guarda un contenido — texto entero
++#                     o referencia a una obra o a un mensaje de
++#                     plaza de este libro — en una obra-sitio
++#                     (lugar, espacio o barrio); recuperar lo sirve
++#                     entero a quien lo pide, como COPIA asentada:
++#                     el deposito permanece y cada recuperacion es
++#                     un asiento. Diseno:
++#                     construccion-depositos/DISENO-DEPOSITOS-v1.md
++#                     (BORRADOR PENDIENTE DE REVISION DE EVE).
+ #   senalamiento_piedra  alega una entrada concreta de la lista del
+ #                     Art. 11; alegar no decide.
+ #
+@@ -127,6 +141,16 @@
+     # por temporada (libro); la autora no visita su obra. Cifra
+     # PROVISIONAL del fundador.
+     "piedra_visitas_por_agente_obra": 1,    # PIEDRA-P16 PROVISIONAL
++    # PIEDRA-P18/P19 (DEPOSITOS EN LUGARES v1, laboratorio,
++    # 2026-12-30): cupos propios de los verbos depositar_contenido
++    # y recuperar_contenido, por agente y temporada (libro). No
++    # consumen el cupo de creacion P5 ni el de lecturas P6:
++    # depositar es custodiar y recuperar es recibir, con la misma
++    # distincion que la decision del fundador del 2026-12-28 aplico
++    # a los senalamientos. Cifras PROVISIONALES, pendientes de
++    # fijar por el fundador o por la revision de Eve.
++    "piedra_depositos_por_agente_temporada": 4,      # PIEDRA-P18 PROV.
++    "piedra_recuperaciones_por_agente_temporada": 6,  # PIEDRA-P19 PROV.
+     # PIEDRA-P17 (SUELO RELACIONAL v1 §9 + §14.10): sub-interruptor
+     # del suelo, hijo de P13: con P13 apagado el suelo no existe;
+     # con P13 encendido y P17 apagado, la piedra es la de la v3
+@@ -337,8 +361,33 @@
+     return e
+ 
+ 
++def _validar_cita_deposito(libro, agente, linaje, cita, tick,
++                           intento):
++    """M-DEP-2 (DEPOSITOS v1): la cita de un deposito que una
++    obra declara al nacer o al continuar. Devuelve (cita_norm,
++    nula): la cita normalizada {lugar, deposito} si el deposito
++    existe en ese lugar en el estado derivado; si no, el nulo."""
++    if not isinstance(cita, dict) \
++            or not isinstance(cita.get("lugar"), str) \
++            or not isinstance(cita.get("deposito"), str):
++        return None, _nulo(libro, agente, linaje,
++                           "cita_deposito_invalida", tick,
++                           {"intento": intento})
++    lg = libro.estado()["piedra"]["obras"].get(cita["lugar"])
++    if lg is None or not any(
++            dep["hash"] == cita["deposito"]
++            for dep in lg.get("depositos", [])):
++        return None, _nulo(libro, agente, linaje,
++                           "cita_deposito_invalida", tick,
++                           {"intento": intento,
++                            "lugar": cita["lugar"],
++                            "deposito": cita["deposito"]})
++    return {"lugar": cita["lugar"],
++            "deposito": cita["deposito"]}, None
++
++
+ def inscribir_obra(libro, cfg, agente, titulo, contenido, tick,
+-                   clase=None):
++                   clase=None, cita_deposito=None):
+     info, nula = _base(libro, cfg, agente, tick, "inscribir_obra")
+     if nula is not None:
+         return nula
+@@ -374,6 +423,16 @@
+         return nula
+     datos = {"titulo": titulo, "contenido": contenido,
+              "huella_contenido": huella_de(contenido)}
++    if cita_deposito is not None:
++        # M-DEP-2: la cita solo entra en el asiento si se declaro
++        # y verifico; sin cita, el asiento es byte a byte el de
++        # siempre.
++        cita_norm, nula = _validar_cita_deposito(
++            libro, agente, linaje, cita_deposito, tick,
++            "inscribir_obra")
++        if nula is not None:
++            return nula
++        datos["cita_deposito"] = cita_norm
+     if p["piedra_creacion"]:
+         # PIEDRA COMO MEDIO DE CREACION v1 §2/§7: la clase se
+         # asienta siempre (tambien "texto") para que el replay no
+@@ -569,6 +628,184 @@
+          "huella_contenido": huella_de(texto)}, tick)
+ 
+ 
++# ---------- depositos en lugares (DEPOSITOS v1, 2026-12-30) ----------
++
++def _sitio_depositable(libro, agente, linaje, lugar, tick, intento):
++    """Validaciones comunes de los dos verbos sobre el lugar:
++    devuelve (obra, nula). El lugar es una obra-sitio (clase
++    lugar, espacio o barrio) en circulacion."""
++    ob = libro.estado()["piedra"]["obras"].get(lugar)
++    if ob is None:
++        return None, _nulo(libro, agente, linaje,
++                           "obra_inexistente", tick,
++                           {"intento": intento, "lugar": lugar})
++    if ob["senalada_art11"] is not None:
++        return None, _nulo(libro, agente, linaje,
++                           "obra_fuera_de_circulacion", tick,
++                           {"intento": intento, "lugar": lugar})
++    if ob.get("clase", "texto") not in CLASES_VISITABLES:
++        return None, _nulo(libro, agente, linaje,
++                           "clase_no_depositable", tick,
++                           {"intento": intento, "lugar": lugar,
++                            "clase": ob.get("clase", "texto")})
++    return ob, None
++
++
++def depositar_contenido(libro, cfg, agente, lugar, tick, texto=None,
++                        referencia=None):
++    """DEPOSITAR CONTENIDO EN UN LUGAR (DEPOSITOS v1 §1.1): la
++    agente guarda UN contenido en una obra-sitio — el texto
++    entero en el asiento, o la referencia a una obra o a un
++    mensaje de plaza de este libro — y el deposito nace con
++    identidad propia (deposito_id = hash de este asiento). El
++    deposito es publico y permanente, como lo inscrito, y no
++    existe acto de retirarlo. Coste 0 granos (PIEDRA-P1); no
++    consume el cupo de creacion P5; su ritmo es el cupo propio
++    PIEDRA-P18 PROVISIONAL. Puede depositar cualquiera con capa
++    de escritura, tambien en el lugar de otra: la Estacion
++    guarda los ecos de todas."""
++    p = params(cfg)
++    if not p["piedra_creacion"]:
++        info = _info(libro, agente)
++        return _nulo(libro, agente,
++                     info["linaje"] if info else "cepa",
++                     "creacion_no_activa", tick,
++                     {"intento": "depositar_contenido"})
++    info, nula = _base_sin_cupo(libro, cfg, agente, tick,
++                                "depositar_contenido")
++    if nula is not None:
++        return nula
++    linaje = info["linaje"]
++    ob, nula = _sitio_depositable(libro, agente, linaje, lugar,
++                                  tick, "depositar_contenido")
++    if nula is not None:
++        return nula
++    ya = sum(1 for e in libro.entradas
++             if e["tipo"] == "depositar_contenido"
++             and e["agente"] == agente)
++    if ya >= p["piedra_depositos_por_agente_temporada"]:
++        return _nulo(libro, agente, linaje,
++                     "ritmo_depositos_excedido", tick,
++                     {"intento": "depositar_contenido",
++                      "lugar": lugar})
++    if (texto is None) == (referencia is None):
++        return _nulo(libro, agente, linaje,
++                     "forma_deposito_invalida", tick,
++                     {"intento": "depositar_contenido",
++                      "lugar": lugar})
++    if texto is not None:
++        nula = _validar_tramo(libro, cfg, agente, linaje, texto,
++                              tick, "depositar_contenido")
++        if nula is not None:
++            return nula
++        datos = {"lugar": lugar, "forma": "texto", "texto": texto,
++                 "huella_contenido": huella_de(texto)}
++    else:
++        if not isinstance(referencia, dict) \
++                or referencia.get("tipo") not in ("obra", "mensaje"):
++            return _nulo(libro, agente, linaje,
++                         "referencia_invalida", tick,
++                         {"intento": "depositar_contenido",
++                          "lugar": lugar})
++        if referencia["tipo"] == "obra":
++            ref = libro.estado()["piedra"]["obras"].get(
++                referencia.get("obra"))
++            if ref is None:
++                return _nulo(libro, agente, linaje,
++                             "obra_inexistente", tick,
++                             {"intento": "depositar_contenido",
++                              "obra": referencia.get("obra")})
++            if ref["senalada_art11"] is not None:
++                return _nulo(libro, agente, linaje,
++                             "obra_fuera_de_circulacion", tick,
++                             {"intento": "depositar_contenido",
++                              "obra": referencia.get("obra")})
++            ref_norm = {"tipo": "obra", "obra": referencia["obra"],
++                        "titulo": ref["titulo"],
++                        "autora": ref["autora_origen"]}
++        else:
++            seq = referencia.get("seq")
++            ent = next((e for e in libro.entradas
++                        if e["seq"] == seq
++                        and e["tipo"] == "mensaje_plaza"), None)
++            if ent is None:
++                return _nulo(libro, agente, linaje,
++                             "referencia_invalida", tick,
++                             {"intento": "depositar_contenido",
++                              "seq": seq})
++            ref_norm = {"tipo": "mensaje", "seq": seq,
++                        "por": ent["agente"],
++                        "huella_contenido": huella_de(
++                            ent["datos"]["contenido"])}
++        datos = {"lugar": lugar, "forma": referencia["tipo"],
++                 "referencia": ref_norm}
++    return _con_aviso(libro.asentar(
++        "depositar_contenido", agente, linaje, MARCA_TESTIMONIO,
++        datos, tick))
++
++
++def _texto_deposito(libro, cfg, ob, dep):
++    """El contenido entero de un deposito, leido del libro: el
++    texto guardado; el texto_obra de la obra referenciada (con
++    su aviso P10 si salio de circulacion); o el texto del
++    mensaje de plaza citado."""
++    if dep["forma"] == "texto":
++        return dep["texto"]
++    ref = dep["referencia"]
++    if ref["tipo"] == "obra":
++        return texto_obra(libro.estado(), ref["obra"],
++                          params(cfg))["texto"]
++    ent = next((e for e in libro.entradas
++                if e["seq"] == ref["seq"]
++                and e["tipo"] == "mensaje_plaza"), None)
++    return ent["datos"]["contenido"] if ent is not None else ""
++
++
++def recuperar_contenido(libro, cfg, agente, lugar, deposito, tick):
++    """RECUPERAR CONTENIDO DE UN LUGAR (DEPOSITOS v1 §1.2):
++    asienta el acto de la recuperante y devuelve (entrada,
++    texto): el contenido entero del deposito, servido por el
++    conductor a la recuperante en su siguiente turno. Es
++    COPIA, no traslado: el deposito permanece en el lugar y
++    cada recuperacion queda asentada en su historia. Coste 0
++    granos; ritmo propio PIEDRA-P19 PROVISIONAL."""
++    p = params(cfg)
++    if not p["piedra_creacion"]:
++        info = _info(libro, agente)
++        return _nulo(libro, agente,
++                     info["linaje"] if info else "cepa",
++                     "creacion_no_activa", tick,
++                     {"intento": "recuperar_contenido"}), None
++    info, nula = _base_sin_cupo(libro, cfg, agente, tick,
++                                "recuperar_contenido")
++    if nula is not None:
++        return nula, None
++    linaje = info["linaje"]
++    ob, nula = _sitio_depositable(libro, agente, linaje, lugar,
++                                  tick, "recuperar_contenido")
++    if nula is not None:
++        return nula, None
++    dep = next((d for d in ob.get("depositos", [])
++                if d["hash"] == deposito), None)
++    if dep is None:
++        return _nulo(libro, agente, linaje,
++                     "deposito_inexistente", tick,
++                     {"intento": "recuperar_contenido",
++                      "lugar": lugar, "deposito": deposito}), None
++    ya = sum(1 for e in libro.entradas
++             if e["tipo"] == "recuperar_contenido"
++             and e["agente"] == agente)
++    if ya >= p["piedra_recuperaciones_por_agente_temporada"]:
++        return _nulo(libro, agente, linaje,
++                     "ritmo_recuperaciones_excedido", tick,
++                     {"intento": "recuperar_contenido",
++                      "lugar": lugar}), None
++    e = libro.asentar("recuperar_contenido", agente, linaje,
++                      MARCA_TESTIMONIO,
++                      {"lugar": lugar, "deposito": deposito}, tick)
++    return e, _texto_deposito(libro, cfg, ob, dep)
++
++
+ def visitar_obra(libro, cfg, agente, obra_id, tick, via=None):
+     """VISITA A UNA OBRA HABITABLE (diseno medio-creacion §6):
+     entrar en un lugar o espacio de piedra. Asienta la
+@@ -847,7 +1084,8 @@
+          "destino": destino}, tick)
+ 
+ 
+-def continuar_obra(libro, cfg, agente, obra_id, contenido, tick):
++def continuar_obra(libro, cfg, agente, obra_id, contenido, tick,
++                   cita_deposito=None):
+     info, nula = _base(libro, cfg, agente, tick, "continuar_obra")
+     if nula is not None:
+         return nula
+@@ -859,10 +1097,18 @@
+                           "continuar_obra")
+     if nula is not None:
+         return nula
++    datos = {"obra": obra_id, "contenido": contenido,
++             "huella_contenido": huella_de(contenido)}
++    if cita_deposito is not None:
++        cita_norm, nula = _validar_cita_deposito(
++            libro, agente, linaje, cita_deposito, tick,
++            "continuar_obra")
++        if nula is not None:
++            return nula
++        datos["cita_deposito"] = cita_norm
+     return _con_aviso(libro.asentar(
+         "continuar_obra", agente, linaje, MARCA_TESTIMONIO,
+-        {"obra": obra_id, "contenido": contenido,
+-         "huella_contenido": huella_de(contenido)}, tick))
++        datos, tick))
+ 
+ 
+ def senalamiento_piedra(libro, cfg, agente, obra_id, entrada, tick,
+@@ -1698,6 +1944,48 @@
+                 else:
+                     texto += (f"\n— respuesta de {r['por']} "
+                               f"(seq {r['seq']}):\n{r['texto']}")
++        if obra.get("clase", "texto") in CLASES_VISITABLES and \
++                obra.get("depositos"):
++            # DEPOSITOS v1 §2 (M-DEP-1): el indice de contenidos
++            # del lugar — que hay guardado aqui, de quien, en que
++            # forma y cuantas veces se ha recuperado — se sirve
++            # dentro del interior del sitio, como su recepcion.
++            # El indice lleva extracto; el contenido ENTERO se
++            # sirve al recuperar (recuperar_contenido), como la
++            # lectura entera se sirve al leer y no en el indice.
++            texto += ("\n— Contenidos depositados en este "
++                      "lugar (se recuperan enteros con "
++                      "«recuperar_contenido») —")
++            for dep in obra["depositos"]:
++                n_rec = len(dep.get("recuperaciones", []))
++                if dep["forma"] == "texto":
++                    detalle = ("texto: "
++                               + _extracto(dep["texto"], 280))
++                elif dep["forma"] == "obra":
++                    detalle = (f"referencia a la obra "
++                               f"«{dep['referencia']['titulo']}» "
++                               f"de {dep['referencia']['autora']}")
++                else:
++                    detalle = (f"referencia al mensaje de plaza "
++                               f"de {dep['referencia']['por']} "
++                               f"(seq {dep['referencia']['seq']})")
++                texto += (f"\n— [deposito: {dep['hash']}] de "
++                          f"{dep['por']} (seq {dep['seq']}): "
++                          f"{detalle} · recuperado {n_rec} "
++                          f"vez/veces")
++        if obra.get("citas"):
++            # M-DEP-2: las citas de deposito que esta obra
++            # declaro al nacer o al continuar, servidas como
++            # linea factual de su texto.
++            texto += "\n— Citas a depositos guardados —"
++            for c in obra["citas"]:
++                lg = estado["piedra"]["obras"].get(c["lugar"])
++                nombre_lg = (f"«{lg['titulo']}»" if lg is not None
++                             else "(un lugar)")
++                texto += (f"\n— cita el deposito "
++                          f"[{c['deposito'][:12]}…] guardado en "
++                          f"{nombre_lg}, declarado por {c['por']} "
++                          f"(seq {c['seq']})")
+         if _profundidad == 0:
+             # MEDIO DE CREACION v3 §4.1: las obras EXPUESTAS en
+             # esta obra-sitio forman parte de lo que el sitio es
+--- a/corazon/libro_mayor.py
++++ b/corazon/libro_mayor.py
+@@ -313,6 +313,10 @@
+             # dejar una huella o visitar una obra-lugar tambien es
+             # actuar (volver)
+             "huella_lectura", "responder_obra", "visita_obra",
++            # DEPOSITOS EN LUGARES v1 (2026-12-30): depositar o
++            # recuperar contenido en un lugar tambien es actuar
++            # (volver), como dejar una huella o visitar
++            "depositar_contenido", "recuperar_contenido",
+             # MEDIO DE CREACION v2 (diseno-piedra-medio-creacion-v2
+             # §4): alegar contra una huella y apelar su determinacion
+             # tambien son actuar (volver), como senalar una obra
+@@ -701,6 +705,16 @@
+                     "huellas": _huellas_h,
+                     "visitas": [dict(v) for v in d.get("visitas", [])],
+                     "respuestas": [dict(r) for r in d.get("respuestas", [])],
++                    # DEPOSITOS v1: los depositos guardados en el
++                    # sitio y las citas que la obra declaro viajan
++                    # con ella (defecto []: los paquetes de
++                    # vueltas anteriores no traen las claves)
++                    "depositos": [
++                        dict(dep, recuperaciones=[
++                            dict(r) for r in
++                            dep.get("recuperaciones", [])])
++                        for dep in d.get("depositos", [])],
++                    "citas": [dict(c) for c in d.get("citas", [])],
+                     "senalamientos_huella": _sens_h,
+                     "determinaciones_huella": _vigs_h,
+                     # MEDIO DE CREACION v3 §7: las exposiciones
+@@ -769,6 +783,13 @@
+                     "huellas": [],
+                     "visitas": [],
+                     "respuestas": [],
++                    # DEPOSITOS v1: los depositos del sitio y
++                    # las citas a depositos nacen vacios; son
++                    # capa de uso, fuera de huella_obra y de
++                    # huella_piedra como el resto de la
++                    # recepcion (diseno piedra §8.2)
++                    "depositos": [],
++                    "citas": [],
+                     "senalamientos_huella": [],
+                     "determinaciones_huella": [],
+                     # MEDIO DE CREACION v3 §6: las exposiciones que
+@@ -777,6 +798,14 @@
+                     # (la regla §8.2 de la v1).
+                     "exposiciones": [],
+                     "heredada": False}
++                if d.get("cita_deposito"):
++                    # M-DEP-2: la cita declarada al nacer queda
++                    # derivada en la obra que la declara
++                    obras[oid]["citas"].append({
++                        "lugar": d["cita_deposito"]["lugar"],
++                        "deposito": d["cita_deposito"]["deposito"],
++                        "por": e["agente"], "seq": e["seq"],
++                        "en": oid})
+             elif t == "huella_lectura":
+                 ob = obras.get(d["obra"])
+                 if ob is not None:
+@@ -796,6 +825,35 @@
+                         "seq": e["seq"], "hash": e["hash"],
+                         "por": e["agente"], "texto": d["texto"],
+                         "suprimida": None})
++            elif t == "depositar_contenido":
++                # DEPOSITOS v1: el deposito se deriva sobre el
++                # LUGAR (la obra-sitio), no sobre lo depositado:
++                # es capa de uso del sitio, fuera de huella_obra
++                # y de huella_piedra, como las exposiciones
++                ob = obras.get(d["lugar"])
++                if ob is not None:
++                    dep = {"seq": e["seq"], "hash": e["hash"],
++                           "por": e["agente"], "forma": d["forma"],
++                           "recuperaciones": []}
++                    if d["forma"] == "texto":
++                        dep["texto"] = d["texto"]
++                        dep["huella_contenido"] = \
++                            d["huella_contenido"]
++                    else:
++                        dep["referencia"] = dict(d["referencia"])
++                    ob.setdefault("depositos", []).append(dep)
++            elif t == "recuperar_contenido":
++                # DEPOSITOS v1: la recuperacion se deriva como
++                # historia del deposito (copia, no traslado: el
++                # deposito permanece)
++                ob = obras.get(d["lugar"])
++                if ob is not None:
++                    for dep in ob.get("depositos", []):
++                        if dep["hash"] == d["deposito"]:
++                            dep.setdefault(
++                                "recuperaciones", []).append(
++                                {"seq": e["seq"],
++                                 "por": e["agente"]})
+             elif t == "exhibir_obra":
+                 # MEDIO DE CREACION v3 §6: la exposicion se deriva
+                 # sobre el DESTINO (la obra-sitio o el lugar de la
+@@ -834,6 +892,13 @@
+                         "huella_contenido": d["huella_contenido"],
+                         "retirado_privacidad": None})
+                     ob["n_tramos"] = len(ob["tramos"])
++                    if d.get("cita_deposito"):
++                        ob.setdefault("citas", []).append({
++                            "lugar": d["cita_deposito"]["lugar"],
++                            "deposito":
++                                d["cita_deposito"]["deposito"],
++                            "por": e["agente"], "seq": e["seq"],
++                            "en": d["obra"]})
+             elif t == "senalamiento_piedra":
+                 ob = obras.get(d["obra"])
+                 if ob is not None:
+--- a/corazon/continuidad.py
++++ b/corazon/continuidad.py
+@@ -201,6 +201,19 @@
+                  if x["retirada"] is None]
+         if _expo:
+             fila_obra["exposiciones"] = _expo
++        # DEPOSITOS v1: los depositos guardados en el sitio y
++        # las citas que la obra declaro viajan con su fila, con
++        # la misma regla mecanica (la clave solo si la lista no
++        # esta vacia: los paquetes cerrados por codigo anterior
++        # no traen la clave y siguen recomputando igual)
++        _deps = [dict(dep, recuperaciones=[
++                    dict(r) for r in dep.get("recuperaciones", [])])
++                 for dep in ob.get("depositos", [])]
++        if _deps:
++            fila_obra["depositos"] = _deps
++        _citas = [dict(c) for c in ob.get("citas", [])]
++        if _citas:
++            fila_obra["citas"] = _citas
+         # SUELO RELACIONAL v1 §6: los vinculos vigentes de la
+         # obra viajan en su fila (claves solo si no vacias)
+         fila_obra.update(_claves_suelo(est, oid))
+@@ -336,6 +349,10 @@
+              # que la obra aloja (defecto []: los paquetes de
+              # vueltas anteriores no traen la clave)
+              "exposiciones": ob.get("exposiciones", []),
++             # DEPOSITOS v1: los depositos del sitio y las citas
++             # de la obra (mismo defecto [] que las exposiciones)
++             "depositos": ob.get("depositos", []),
++             "citas": ob.get("citas", []),
+              # SUELO RELACIONAL v1 §6: los vinculos vigentes
+              # que la fila trae (mismo defecto [] que las
+              # exposiciones)
+--- a/corazon/agentes_caja.py
++++ b/corazon/agentes_caja.py
+@@ -59,6 +59,7 @@
+ ACCIONES = (
+     "nada", "inscribir_obra", "continuar_obra", "leer_obra",
+     "huella_lectura", "responder_obra", "visitar_obra",
++    "depositar_contenido", "recuperar_contenido",
+     "exhibir_obra", "retirar_exhibicion",
+     "senalamiento_huella", "apelacion_art11_huella",
+     "senalamiento_piedra", "senalamiento_privacidad",
+@@ -429,6 +430,20 @@
+             'visitan: se leen. En una obra tuya no puedes '
+             'visitarla, y a cada obra solo puedes entrar una '
+             'vez por temporada.',
++            '- "depositar_contenido": guardar un contenido '
++            'dentro de un lugar, espacio o barrio de la piedra '
++            '(campo "lugar" con su id), para que quede ahi y '
++            'otras puedan recuperarlo despues: o tu "texto" '
++            'entero, o una "referencia" a una obra '
++            '({"tipo":"obra","obra":id}) o a un mensaje de la '
++            'plaza ({"tipo":"mensaje","seq":n}). Lo depositado '
++            'es publico, permanece y no se retira.',
++            '- "recuperar_contenido": pedir el contenido entero '
++            'de un deposito guardado en un lugar (campos '
++            '"lugar" y "deposito" con sus ids): se te sirve '
++            'entero en tu siguiente turno. Recuperar es copiar: '
++            'el deposito queda en el lugar y tu recuperacion '
++            'queda asentada con tu nombre.',
+             '- "exhibir_obra": colocar una obra de la piedra '
+             'dentro de un sitio TUYO, para que forme parte de '
+             'lo que se ve al estar en el (campos: "obra" con el '
+@@ -524,7 +539,8 @@
+             ]
+     esquema_json = (
+         '{"accion": "nada|inscribir_obra|continuar_obra|leer_obra|'
+-        + ('huella_lectura|responder_obra|visitar_obra|exhibir_obra|'
++        + ('huella_lectura|responder_obra|visitar_obra|'
++           'depositar_contenido|recuperar_contenido|exhibir_obra|'
+            'retirar_exhibicion|senalamiento_huella|'
+            'apelacion_art11_huella|' if creacion else '')
+         + ('vincular_barrio|desvincular_barrio|acoger_en|'
+@@ -1373,6 +1389,7 @@
+                 "lectura": {campo: rid}}, (campo, rid)
+     e = None
+     texto_visita = None
++    texto_recuperacion = None
+     forma_alias = None
+     alias_conflicto = False
+     if accion == "inscribir_obra":
+@@ -1423,7 +1440,9 @@
+                 forma_alias = "texto_contenido"
+         e = pd.inscribir_obra(libro, cfg, agente, titulo,
+                               contenido, tick,
+-                              clase=_s(obj, "clase"))
++                              clase=_s(obj, "clase"),
++                              cita_deposito=obj.get(
++                                  "cita_deposito"))
+     elif accion == "huella_lectura":
+         e = pd.huella_lectura(libro, cfg, agente, _s(obj, "obra"),
+                               _s(obj, "texto"), tick)
+@@ -1440,6 +1459,25 @@
+                 _s(obj, "obra"))
+         e, texto_visita = pd.visitar_obra(
+             libro, cfg, agente, _s(obj, "obra"), tick, via=via)
++    elif accion == "depositar_contenido":
++        # DEPOSITOS v1 §1.1: el contenido viaja en "texto" o en
++        # "referencia" ({"tipo":"obra","obra":id} o
++        # {"tipo":"mensaje","seq":n}); el sitio, en "lugar" (se
++        # tolera "obra" como alias del sitio, como en los demas
++        # verbos de sitio de esta via)
++        _lugar_dep = _s(obj, "lugar") or _s(obj, "obra")
++        e = pd.depositar_contenido(
++            libro, cfg, agente, _lugar_dep, tick,
++            texto=_s(obj, "texto"),
++            referencia=obj.get("referencia"))
++    elif accion == "recuperar_contenido":
++        # DEPOSITOS v1 §1.2: el contenido recuperado viaja en
++        # texto_recuperacion y en el resultado, como el interior
++        # de una visita (M-DEP-3)
++        _lugar_rec = _s(obj, "lugar") or _s(obj, "obra")
++        e, texto_recuperacion = pd.recuperar_contenido(
++            libro, cfg, agente, _lugar_rec, _s(obj, "deposito"),
++            tick)
+     elif accion == "exhibir_obra":
+         e = pd.exhibir_obra(libro, cfg, agente, _s(obj, "obra"),
+                             tick, lugar=_s(obj, "lugar"),
+@@ -1459,7 +1497,9 @@
+             if contenido is not None:
+                 forma_alias = "texto_contenido"
+         e = pd.continuar_obra(libro, cfg, agente, _s(obj, "obra"),
+-                              contenido, tick)
++                              contenido, tick,
++                              cita_deposito=obj.get(
++                                  "cita_deposito"))
+     elif accion == "senalamiento_huella":
+         e = pd.senalamiento_huella(libro, cfg, agente,
+                                    _s(obj, "obra"), _s(obj, "huella"),
+@@ -1624,6 +1664,16 @@
+         # a la visitante en su siguiente turno.
+         resultado["visita_piedra"] = {"obra": _s(obj, "obra"),
+                                       "texto": texto_visita}
++    if accion == "recuperar_contenido" and \
++            e["tipo"] == "recuperar_contenido":
++        # DEPOSITOS v1 §1.2 + M-DEP-3: el contenido recuperado
++        # viaja en el resultado por el mismo canal que el
++        # interior de una visita; el conductor lo sirve a la
++        # recuperante en su siguiente turno.
++        resultado["recuperacion_piedra"] = {
++            "lugar": _s(obj, "lugar") or _s(obj, "obra"),
++            "deposito": _s(obj, "deposito"),
++            "texto": texto_recuperacion}
+     if accion == "visitar_lugar" and e["tipo"] == "visita_lugar":
+         # MEDIO DE CREACION v3 §4.2: el interior del lugar de la
+         # caja (normas y obras expuestas) viaja en el resultado
+--- a/corazon/agentes_plaza.py
++++ b/corazon/agentes_plaza.py
+@@ -1056,7 +1056,8 @@
+ _FASE_MAX_PREGUNTAS = 6
+ 
+ _ACCIONES_HACER = (
+-    "fundar_lugar", "visitar_lugar", "visitar_obra", "abrir_proyecto",
++    "fundar_lugar", "visitar_lugar", "visitar_obra",
++    "depositar_contenido", "recuperar_contenido", "abrir_proyecto",
+     "aportar_proyecto", "cerrar_proyecto", "crear_objeto",
+     "regalar_objeto", "depositar_objeto", "retirar_objeto",
+     "ofrecer_oficio", "retirar_oficio", "encargar",
+@@ -1074,6 +1075,18 @@
+     "fundar_lugar: \"nombre\", \"proposito\"",
+     "visitar_lugar: \"lugar\" (id de un lugar de la caja)",
+     "visitar_obra: \"obra\" (id de un sitio de la piedra: lugar, espacio o barrio)",
++    "depositar_contenido: \"lugar\" (id de un sitio de la piedra: "
++    "lugar, espacio o barrio) y \"texto\" (el contenido entero a "
++    "guardar en el) o \"referencia\" ({\"tipo\":\"obra\",\"obra\":id} "
++    "para guardar la referencia a una obra, o "
++    "{\"tipo\":\"mensaje\",\"seq\":n} para guardar un mensaje de la "
++    "plaza, p. ej. un eco servido). Lo depositado es publico, "
++    "permanece en el lugar y no se retira",
++    "recuperar_contenido: \"lugar\" (id del sitio), \"deposito\" "
++    "(id del deposito guardado en el): se te sirve su contenido "
++    "entero en tu siguiente turno de esta fase. Recuperar es "
++    "copiar: el deposito queda en el lugar y tu recuperacion "
++    "queda asentada",
+     "abrir_proyecto: \"titulo\", \"objeto\" (\"lugar\" opcional)",
+     "aportar_proyecto: \"proyecto\" (id), \"contenido\"",
+     "cerrar_proyecto: \"proyecto\" (id), \"nota\"",
+@@ -1601,6 +1614,24 @@
+         for oid, ob in obras_piedra
+         if ob.get("clase", "texto") in ("lugar", "espacio",
+                                         "barrio")])
++    _lista("Contenidos depositados en los sitios (se recuperan "
++           "enteros con \u00abrecuperar_contenido\u00bb, campos "
++           "\"lugar\" y \"deposito\"):", [
++        f"- [deposito: {dep['hash']}] en \u00ab{ob.get('titulo')}"
++        f"\u00bb [lugar: {oid}] \u2014 guardado por "
++        f"{dep.get('por')}: "
++        + (("texto: " + " ".join(
++            str(dep.get('texto') or '').split())[:80])
++           if dep.get('forma') == 'texto'
++           else ("referencia a la obra \u00ab"
++                 + str((dep.get('referencia') or {})
++                       .get('titulo')) + "\u00bb"
++                 if dep.get('forma') == 'obra'
++                 else "referencia al mensaje de plaza seq "
++                 + str((dep.get('referencia') or {})
++                       .get('seq'))))
++        for oid, ob in obras_piedra
++        for dep in (ob.get("depositos") or [])])
+     _lista("Barrios (un sitio tuyo se vincula a un barrio "
+            "con \u00abvincular_barrio\u00bb; un sitio se "
+            "acoge dentro de un contenedor tuyo con "
+@@ -1629,6 +1660,36 @@
+                             .items())])
+     return lineas
+ 
++# DEPOSITOS v1 (M-DEP-3): el contenido que una agente recupero
++# en su fase anterior le llega al encabezar su siguiente prompt
++# de fase, por el mismo principio que sirve el interior de una
++# visita en la vuelta de herramientas (el servicio llega en el
++# turno siguiente al acto). Vive en memoria del conductor,
++# fuera del libro: {(temporada, agente): texto}.
++_SERVICIOS_RECUPERACION = {}
++
++
++def _lineas_servicio_recuperacion(temporada, agente):
++    """Extrae el servicio de recuperacion pendiente de la
++    agente y lo compone como lineas de prompt. Devuelve
++    (lineas, servido_o_None)."""
++    serv = _SERVICIOS_RECUPERACION.pop((temporada, agente), None)
++    if not serv:
++        return [], None
++    txt = serv["texto"] or ""
++    b = txt.encode("utf-8")
++    if len(b) > 8192:
++        txt = b[:8192].decode("utf-8", errors="ignore") \
++            + "\n[Contenido truncado por el tope de servicio: " \
++              "el deposito entero sigue en el lugar.]"
++    return (["",
++             "SERVICIO DE TU RECUPERACION: en tu turno anterior "
++             "recuperaste un contenido depositado en "
++             f"\u00ab{serv['lugar_titulo']}\u00bb y aqui esta, "
++             "entero, tal como quedo guardado:",
++             txt], serv)
++
++
+ def _fase_hacer(libro, cfg, agente, tick):
+     """FASE DE HACER (cadena de diversidad, RONDA 11): los
+     actos de la caja y del suelo dejan de depender solo del
+@@ -1656,6 +1717,11 @@
+             "HACER un acto de la caja de herramientas o del "
+             "suelo relacional ahora mismo, en este mismo "
+             "turno, sin esperar a tu vuelta de herramientas.",
++        ]
++        _lin_serv, serv_rec = _lineas_servicio_recuperacion(
++            temporada, agente)
++        lineas += _lin_serv
++        lineas += [
+             "",
+             "Los verbos de hacer y sus campos:",
+         ]
+@@ -1703,6 +1769,7 @@
+         except Exception:
+             obj_hacer = None
+         asentada, motivos, actos = False, [], []
++        servicio_rec = None
+         if isinstance(obj_hacer, dict) \
+                 and obj_hacer.get("accion") in _ACCIONES_HACER:
+             # Import diferido: agentes_caja importa de este
+@@ -1719,6 +1786,22 @@
+                         motivos.append(a.get("motivo"))
+                     elif a.get("tipo"):
+                         asentada = True
++                _rec = (resultado or {}).get(
++                    "recuperacion_piedra")
++                if _rec and _rec.get("texto") is not None:
++                    # M-DEP-3: el contenido recuperado se le
++                    # sirve a la recuperante encabezando su
++                    # siguiente prompt de esta fase
++                    _lg = libro.estado()["piedra"]["obras"].get(
++                        _rec["lugar"], {})
++                    _SERVICIOS_RECUPERACION[
++                        (temporada, agente)] = {
++                        "texto": _rec["texto"],
++                        "lugar_titulo": _lg.get("titulo", "")}
++                    servicio_rec = {
++                        "deposito": _rec["deposito"],
++                        "bytes": len(
++                            _rec["texto"].encode("utf-8"))}
+             except ValueError as exc:
+                 motivos.append(f"forma_invalida:{exc}")
+         elif isinstance(obj_hacer, dict):
+@@ -1728,6 +1811,8 @@
+             "agente": agente, "pregunta": True,
+             "eleccion": eleccion, "asentada": asentada,
+             "actos": actos, "motivos": motivos,
++            "recuperacion_servida": servicio_rec,
++            "recuperacion_recibida": bool(serv_rec),
+             "error": False, "crudo": (crudo or "")[:200]})
+     except Exception:
+         _registrar_fase_x("fase-hacer.jsonl", {
+@@ -1737,6 +1822,217 @@
+             "motivos": [], "error": True, "crudo": ""})
+ 
+ 
++# ---------------- fases de deposito y recuperacion ----------------
++# DEPOSITOS v1, ADDENDA de la corrida 1 (2026-12-30): la
++# corrida laboratorio-depositos-1 midio lo que la ley de la
++# R10/R11 ya sabia: servidos SOLO en el menu de la fase de
++# hacer, los dos verbos nuevos recibieron 0 elecciones en 13
++# preguntas (y la fase de hacer entera, 0 actos de cualquier
++# verbo, igual que en la T134 sin el verbo: la fase de hacer
++# no asienta nada en esta serie). Por eso depositar y
++# recuperar se sirven tambien como FASES PROPIAS del turno,
++# con la disciplina de la fase de respuesta: pregunta breve
++# aparte del conductor, una sola por turno, cupo propio, y
++# todo fallo suyo jamas rompe el turno. Los verbos siguen
++# disponibles en el menu de hacer (via unica, sin duplicar
++# fisica): dos puertas al mismo acto.
++
++
++def _fase_deposito(libro, cfg, agente, texto_mensaje, seq_mensaje,
++                   tick):
++    """Tras crear, el conductor pregunta aparte a la agente
++    si quiere DEPOSITAR un contenido dentro de un lugar
++    existente de la ciudad (texto propio, referencia a una
++    obra o referencia a un mensaje de plaza de este libro).
++    Si elige, el acto se asienta por la via de la piedra en
++    el mismo tick. La fase entera va envuelta."""
++    try:
++        temporada = _temporada_de_libro(libro)
++        if _preguntas_fase("fase-deposito.jsonl", agente,
++                           temporada) >= _FASE_MAX_PREGUNTAS:
++            return
++        estado = libro.estado()
++        obras_e = (estado.get("piedra") or {}).get("obras") or {}
++        sitios = [(oid, ob) for oid, ob in
++                  sorted(obras_e.items())
++                  if ob.get("clase") in pd.CLASES_VISITABLES
++                  and not ob.get("senalada_art11")]
++        if not sitios:
++            return
++        llm = cfg.get("llm", {})
++        lineas = [
++            "Acabas de publicar este mensaje en la plaza de "
++            "Cepa:",
++            f"\u00ab{texto_mensaje}\u00bb",
++            "",
++            "Estos lugares de la ciudad pueden GUARDAR "
++            "contenidos dentro, como una estacion guarda "
++            "maletas:",
++        ]
++        for oid, ob in sitios[:8]:
++            lineas.append(f"- [lugar: {oid}] \u00ab"
++                          f"{ob.get('titulo')}\u00bb")
++        lineas += [
++            "",
++            "Pregunta del conductor, aparte de tu decision "
++            "de antes: puedes DEPOSITAR un contenido en UNO "
++            "de esos lugares y quedara guardado ahi, publico "
++            "y permanente, para que tu u otra lo recupereis "
++            "en otra temporada. Tres formas de depositar:",
++            "1) tu propio texto, escrito ahora;",
++            "2) la referencia a una obra de la ciudad, por "
++            "su id;",
++            "3) la referencia a un mensaje de plaza de esta "
++            f"temporada, por su numero (tu mensaje de ahora "
++            f"es el numero {seq_mensaje}).",
++            "Depositar no cuesta granos y no consume tu "
++            "cupo de creacion.",
++            'Responde SOLO con su JSON: {"depositar": '
++            '{"lugar": "<id del lugar>", "texto": "<tu '
++            'texto>"}} o {"depositar": {"lugar": "<id>", '
++            '"referencia": {"tipo": "obra", "obra": "<id>"}}} '
++            'o {"depositar": {"lugar": "<id>", "referencia": '
++            '{"tipo": "mensaje", "seq": <numero>}}}, o '
++            '{"depositar": null} si no quieres guardar nada '
++            "ahora.",
++        ]
++        crudo = llamar_ollama_plaza(
++            llm["url_ollama"], llm["modelo_ollama"],
++            "\n".join(lineas), llm.get("temperatura_llm", 0.7),
++            llm.get("timeout_llm_s", 240))
++        eleccion = None
++        try:
++            obj = json.loads(crudo)
++            if isinstance(obj, dict):
++                eleccion = obj.get("depositar")
++        except Exception:
++            pass
++        asentada = False
++        actos, motivos = [], []
++        if isinstance(eleccion, dict) and eleccion.get("lugar"):
++            entrada = pd.depositar_contenido(
++                libro, cfg, agente, eleccion["lugar"],
++                texto=eleccion.get("texto"),
++                referencia=eleccion.get("referencia"), tick=tick)
++            if entrada:
++                actos.append(entrada.get("tipo"))
++                if entrada.get("tipo") == "acto_nulo":
++                    motivos.append(entrada.get("motivo"))
++                asentada = entrada.get("tipo") == \
++                    "depositar_contenido"
++        _registrar_fase_x("fase-deposito.jsonl", {
++            "temporada": temporada, "agente": agente,
++            "tick": tick, "pregunta": True,
++            "eleccion": eleccion, "asentada": asentada,
++            "actos": actos, "motivos": motivos,
++            "respuesta_cruda": (crudo or "")[:400]})
++    except Exception:
++        import traceback as _tb
++        _registrar_fase_x("fase-deposito.jsonl", {
++            "temporada": _temporada_de_libro(libro), "agente": agente,
++            "tick": tick, "pregunta": False, "eleccion": None,
++            "asentada": False, "actos": [], "motivos": [],
++            "respuesta_cruda": None, "error": True,
++            "error_detalle": _tb.format_exc()[-400:]})
++
++
++def _fase_recuperacion(libro, cfg, agente, tick):
++    """Si hay contenidos depositados en la ciudad, el
++    conductor pregunta aparte a la agente si quiere RECUPERAR
++    uno. El contenido recuperado le llega entero al encabezar
++    su siguiente prompt de fase (M-DEP-3). Recuperar es
++    copia: el deposito permanece en el lugar. La fase entera
++    va envuelta."""
++    try:
++        temporada = _temporada_de_libro(libro)
++        if _preguntas_fase("fase-recuperacion.jsonl", agente,
++                           temporada) >= _FASE_MAX_PREGUNTAS:
++            return
++        estado = libro.estado()
++        obras_e = (estado.get("piedra") or {}).get("obras") or {}
++        deps = []
++        for oid, ob in sorted(obras_e.items()):
++            for d in ob.get("depositos", []):
++                deps.append((oid, ob, d))
++        if not deps:
++            return
++        llm = cfg.get("llm", {})
++        _lin_serv, serv = _lineas_servicio_recuperacion(
++            temporada, agente)
++        lineas = list(_lin_serv) + [
++            "",
++            "En los lugares de la ciudad hay contenidos "
++            "GUARDADOS por ciudadanas (depositos). Estos "
++            "son:",
++        ]
++        for oid, ob, d in deps[:10]:
++            extracto = (d.get("texto") or d.get("titulo") or
++                        "")[:120]
++            lineas.append(
++                f"- [deposito: {d['hash']}] en "
++                f"\u00ab{ob.get('titulo')}\u00bb [lugar: {oid}]"
++                f" \u2014 guardado por "
++                f"{d.get('por')}: \u00ab{extracto}"
++                "\u00bb")
++        lineas += [
++            "",
++            "Pregunta del conductor: puedes RECUPERAR uno de "
++            "esos contenidos y te llegara entero en tu "
++            "siguiente turno. Recuperar es copia: el "
++            "contenido sigue guardado en el lugar para las "
++            "demas. No cuesta granos.",
++            'Responde SOLO con su JSON: {"recuperar": '
++            '{"lugar": "<id del lugar>", "deposito": "<id '
++            'del deposito>"}} o {"recuperar": null} si no '
++            "quieres recuperar ninguno ahora.",
++        ]
++        crudo = llamar_ollama_plaza(
++            llm["url_ollama"], llm["modelo_ollama"],
++            "\n".join(lineas), llm.get("temperatura_llm", 0.7),
++            llm.get("timeout_llm_s", 240))
++        eleccion = None
++        try:
++            obj = json.loads(crudo)
++            if isinstance(obj, dict):
++                eleccion = obj.get("recuperar")
++        except Exception:
++            pass
++        asentada = False
++        actos, motivos = [], []
++        if isinstance(eleccion, dict) and eleccion.get("lugar") \
++                and eleccion.get("deposito"):
++            entrada, servicio = pd.recuperar_contenido(
++                libro, cfg, agente, eleccion["lugar"],
++                eleccion["deposito"], tick=tick)
++            if entrada:
++                actos.append(entrada.get("tipo"))
++                if entrada.get("tipo") == "acto_nulo":
++                    motivos.append(entrada.get("motivo"))
++                asentada = entrada.get("tipo") == \
++                    "recuperar_contenido"
++            if asentada and servicio is not None:
++                _ob_s = (libro.estado().get("piedra") or {}) \
++                    .get("obras", {}).get(eleccion["lugar"], {})
++                _SERVICIOS_RECUPERACION[(temporada, agente)] = {
++                    "lugar_titulo": _ob_s.get("titulo", ""),
++                    "texto": servicio}
++        _registrar_fase_x("fase-recuperacion.jsonl", {
++            "temporada": temporada, "agente": agente,
++            "tick": tick, "pregunta": True,
++            "eleccion": eleccion, "asentada": asentada,
++            "actos": actos, "motivos": motivos,
++            "recuperacion_recibida": bool(serv),
++            "respuesta_cruda": (crudo or "")[:400]})
++    except Exception:
++        import traceback as _tb
++        _registrar_fase_x("fase-recuperacion.jsonl", {
++            "temporada": _temporada_de_libro(libro), "agente": agente,
++            "tick": tick, "pregunta": False, "eleccion": None,
++            "asentada": False, "actos": [], "motivos": [],
++            "respuesta_cruda": None, "error": True,
++            "error_detalle": _tb.format_exc()[-400:]})
++
++
+ def _fase_ventana_peticion(libro, cfg, agente, tick):
+     """FASE DE VENTANA (cadena de diversidad, RONDA 12;
+     orden del fundador 2026-12-29 ~14:09 CET): como fase
+@@ -1878,6 +2174,10 @@
+                                      decision["contenido"], tick)
+                 _fase_creacion_obra(libro, cfg, agente,
+                                     decision["contenido"], tick)
++                _fase_deposito(libro, cfg, agente,
++                               decision["contenido"],
++                               entrada["seq"], tick)
++                _fase_recuperacion(libro, cfg, agente, tick)
+                 _fase_hacer(libro, cfg, agente, tick)
+                 _fase_ventana_peticion(libro, cfg, agente,
+                                        tick)
