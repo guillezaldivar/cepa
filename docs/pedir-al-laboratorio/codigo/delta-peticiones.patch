@@ -1,0 +1,348 @@
+--- a/corazon/agentes_plaza.py
++++ b/corazon/agentes_plaza.py
+@@ -142,6 +142,23 @@
+ _RUTA_ECOS_FUERA = os.path.join(
+     os.path.dirname(os.path.abspath(__file__)), "..", "ecos-fuera.json")
+ 
++# PEDIR AL LABORATORIO v1 §3 (via de vuelta): el laboratorio
++# vuelca entre temporadas el estado de las peticiones a este
++# fichero, junto a la instalacion (la misma via que ecos-fuera);
++# la fase de peticion lo sirve a las agentes antes de preguntar.
++_RUTA_PETICIONES_LAB_VUELTA = os.path.join(
++    os.path.dirname(os.path.abspath(__file__)), "..",
++    "peticiones-lab-vuelta.json")
++
++
++def _peticiones_lab_vuelta():
++    try:
++        with open(_RUTA_PETICIONES_LAB_VUELTA,
++                  encoding="utf-8") as f:
++            return json.load(f).get("peticiones", [])
++    except Exception:
++        return []
++
+ 
+ def _seccion_ecos_fuera(agente, tick):
+     try:
+@@ -1058,6 +1075,7 @@
+ 
+ _ACCIONES_HACER = (
+     "fundar_lugar", "visitar_lugar", "visitar_obra",
++    "pedir_al_laboratorio",
+     "depositar_contenido", "recuperar_contenido", "abrir_proyecto",
+     "aportar_proyecto", "cerrar_proyecto", "crear_objeto",
+     "regalar_objeto", "depositar_objeto", "retirar_objeto",
+@@ -1076,6 +1094,10 @@
+     "fundar_lugar: \"nombre\", \"proposito\"",
+     "visitar_lugar: \"lugar\" (id de un lugar de la caja)",
+     "visitar_obra: \"obra\" (id de un sitio de la piedra: lugar, espacio o barrio)",
++    "pedir_al_laboratorio: \"texto\" (que quieres que el "
++    "laboratorio construya o cambie en Cepa, y para que: tu "
++    "peticion queda asentada con tu nombre y su estado te "
++    "llegara en temporadas siguientes). No cuesta granos",
+     "depositar_contenido: \"lugar\" (id de un sitio de la piedra: "
+     "lugar, espacio o barrio) y \"texto\" (el contenido entero a "
+     "guardar en el) o \"referencia\" ({\"tipo\":\"obra\",\"obra\":id} "
+@@ -2379,6 +2401,122 @@
+ 
+ 
+ 
++def _fase_peticion_laboratorio(libro, cfg, agente, tick):
++    """PEDIR AL LABORATORIO v1 §2: fase propia del turno de
++    mensaje. Primero sirve la VIA DE VUELTA (diseno §3): si el
++    laboratorio devolvio estados de peticiones de temporadas
++    anteriores, la agente ve las suyas y el tablon entero.
++    Despues el conductor le pregunta aparte si quiere formular
++    UNA peticion nueva al laboratorio: que quiere que se
++    construya o cambie en Cepa y para que. No pedir nada es
++    una respuesta valida. La fase entera va envuelta."""
++    try:
++        if not pd.params(cfg).get("piedra_creacion"):
++            return
++        temporada = _temporada_de_libro(libro)
++        if _preguntas_fase("fase-peticion-laboratorio.jsonl",
++                           agente,
++                           temporada) >= _FASE_MAX_PREGUNTAS:
++            return
++        vuelta = _peticiones_lab_vuelta()
++        llm = cfg.get("llm", {})
++        lineas = []
++        if vuelta:
++            propias = [p for p in vuelta
++                       if p.get("agente") == agente]
++            otras = [p for p in vuelta
++                     if p.get("agente") != agente]
++            lineas.append(
++                "El LABORATORIO de Cepa responde a las "
++                "peticiones que las agentes le hicieron en "
++                "temporadas anteriores. Esto es lo que paso "
++                "con cada una:")
++            if propias:
++                lineas.append("")
++                lineas.append("LAS TUYAS:")
++                for p in propias[:4]:
++                    nota = (" Nota del laboratorio: "
++                            + str(p.get("nota"))
++                            if p.get("nota") else "")
++                    lineas.append(
++                        f"- (temporada {p.get('temporada')}) "
++                        f"\u00ab{str(p.get('texto') or '')[:200]}"
++                        f"\u00bb \u2014 estado: "
++                        f"{p.get('estado')}.{nota}")
++            if otras:
++                lineas.append("")
++                lineas.append("EL TABLON (peticiones de otras):")
++                for p in otras[:6]:
++                    lineas.append(
++                        f"- {p.get('agente')} (temporada "
++                        f"{p.get('temporada')}): \u00ab"
++                        f"{str(p.get('texto') or '')[:160]}"
++                        f"\u00bb \u2014 estado: "
++                        f"{p.get('estado')}.")
++            lineas.append("")
++        lineas += [
++            "Pregunta del conductor, aparte de tu decision "
++            "de antes: existe un LABORATORIO que construye y "
++            "prueba cosas nuevas para Cepa (verbos, "
++            "herramientas, cambios en como funciona la "
++            "ciudad). Puedes formularle UNA peticion: que "
++            "quieres que se construya o cambie en Cepa, y "
++            "para que lo quieres. Tu peticion quedara "
++            "asentada en el libro con tu nombre, el "
++            "laboratorio la registrara y su estado "
++            "(recibida, en diseno, en prueba, implementada "
++            "o descartada con su motivo) te llegara en "
++            "temporadas siguientes por esta misma via.",
++            "Pedir no cuesta granos. No pedir nada ahora "
++            "tambien es una respuesta valida.",
++            'Responde SOLO con su JSON: '
++            '{"pedir_al_laboratorio": {"texto": "<tu '
++            'peticion: que quieres y para que>"}} o '
++            '{"pedir_al_laboratorio": null} si no quieres '
++            "pedir nada ahora.",
++        ]
++        crudo = llamar_ollama_plaza(
++            llm["url_ollama"], llm["modelo_ollama"],
++            "\n".join(lineas), llm.get("temperatura_llm", 0.7),
++            llm.get("timeout_llm_s", 240))
++        eleccion = None
++        try:
++            obj = json.loads(crudo)
++            if isinstance(obj, dict):
++                eleccion = obj.get("pedir_al_laboratorio")
++        except Exception:
++            pass
++        asentada = False
++        actos, motivos = [], []
++        if isinstance(eleccion, dict) \
++                and isinstance(eleccion.get("texto"), str) \
++                and eleccion["texto"].strip():
++            entrada = pd.pedir_al_laboratorio(
++                libro, cfg, agente, eleccion["texto"], tick=tick)
++            if entrada:
++                actos.append(entrada.get("tipo"))
++                if entrada.get("tipo") == "acto_nulo":
++                    motivos.append(entrada.get("motivo"))
++                asentada = entrada.get("tipo") == \
++                    "peticion_laboratorio"
++        _registrar_fase_x("fase-peticion-laboratorio.jsonl", {
++            "temporada": temporada, "agente": agente,
++            "tick": tick, "pregunta": True,
++            "vuelta_servida": len(vuelta),
++            "eleccion": eleccion, "asentada": asentada,
++            "actos": actos, "motivos": motivos,
++            "respuesta_cruda": (crudo or "")[:400]})
++    except Exception:
++        import traceback as _tb
++        _registrar_fase_x("fase-peticion-laboratorio.jsonl", {
++            "temporada": _temporada_de_libro(libro),
++            "agente": agente, "tick": tick, "pregunta": False,
++            "vuelta_servida": 0, "eleccion": None,
++            "asentada": False, "actos": [], "motivos": [],
++            "respuesta_cruda": None, "error": True,
++            "error_detalle": _tb.format_exc()[-400:]})
++
++
+ # ---------------- aplicador: la unica via es conversacion.py ----------------
+ 
+ def registrar_nulo_plaza(libro, agente, linaje, motivo, tick, extra=None):
+@@ -2438,6 +2576,8 @@
+                 _fase_hacer(libro, cfg, agente, tick)
+                 _fase_ventana_peticion(libro, cfg, agente,
+                                        tick)
++                _fase_peticion_laboratorio(libro, cfg, agente,
++                                           tick)
+             return entrada
+         if tipo == "sellado":
+             nonce = (f"nonce-llm-{agente}-{tick}-"
+--- a/corazon/libro_mayor.py
++++ b/corazon/libro_mayor.py
+@@ -266,6 +266,8 @@
+         # --- capa PIEDRA (diseno-piedra-obras-persistentes-v1) ---
+         obras = {}              # obra_id -> {titulo, autora_origen, ...}
+         orden_obras = []        # obra_id en orden de inscripcion
++        peticiones_lab = []     # PEDIR AL LABORATORIO v1: asientos
++                                # peticion_laboratorio, en orden
+         # --- CAJA DE HERRAMIENTAS (diseno-caja-herramientas-v1) ---
+         lugares = {}            # lugar_id -> estado derivado del lugar
+         proyectos = {}          # proyecto_id -> estado derivado
+@@ -317,6 +319,9 @@
+             # recuperar contenido en un lugar tambien es actuar
+             # (volver), como dejar una huella o visitar
+             "depositar_contenido", "recuperar_contenido",
++            # PEDIR AL LABORATORIO v1 (2026-12-30): pedir que se
++            # construya algo tambien es actuar (volver)
++            "peticion_laboratorio",
+             # LABORATORIO DE CEPA v1 (2026-12-30): proponer un
+             # experimento, responder a un sondeo o comentar un
+             # resultado tambien es actuar (volver), como
+@@ -848,6 +853,15 @@
+                     else:
+                         dep["referencia"] = dict(d["referencia"])
+                     ob.setdefault("depositos", []).append(dep)
++            elif t == "peticion_laboratorio":
++                # PEDIR AL LABORATORIO v1: la peticion se deriva
++                # como lista de la piedra (capa de uso: no toca
++                # huella_obra ni huella_piedra); su identidad es
++                # el hash de su asiento (peticion_id)
++                peticiones_lab.append({
++                    "seq": e["seq"], "hash": e["hash"],
++                    "por": e["agente"], "texto": d["texto"],
++                    "huella_contenido": d["huella_contenido"]})
+             elif t == "recuperar_contenido":
+                 # DEPOSITOS v1: la recuperacion se deriva como
+                 # historia del deposito (copia, no traslado: el
+@@ -1974,7 +1988,8 @@
+                                 "puerta_por_temporada": puerta_derivada,
+                                 "temporada_actual": temporada_act},
+                 "piedra": {"obras": obras, "orden": orden_obras,
+-                           "huella_piedra": huella_piedra},
++                           "huella_piedra": huella_piedra,
++                           "peticiones_laboratorio": peticiones_lab},
+                 "caja": {"lugares": lugares, "proyectos": proyectos,
+                          "objetos": objetos, "oficios": oficios,
+                          "encargos": encargos, "rituales": rituales,
+--- a/corazon/piedra.py
++++ b/corazon/piedra.py
+@@ -151,6 +151,16 @@
+     # fijar por el fundador o por la revision de Eve.
+     "piedra_depositos_por_agente_temporada": 4,      # PIEDRA-P18 PROV.
+     "piedra_recuperaciones_por_agente_temporada": 6,  # PIEDRA-P19 PROV.
++    # PIEDRA-P20/P21 (PEDIR AL LABORATORIO v1, laboratorio,
++    # 2026-12-30): cupo propio del verbo pedir_al_laboratorio y
++    # tope de su texto, por agente y temporada (libro). Pedir no
++    # consume el cupo de creacion P5 ni el de lecturas P6: pedir
++    # es senalar lo que falta, con la misma distincion que la
++    # decision del fundador del 2026-12-28 aplico a los
++    # senalamientos. Cifras PROVISIONALES, pendientes de fijar
++    # por el fundador o por la revision de Eve.
++    "piedra_peticiones_lab_por_agente_temporada": 3,  # PIEDRA-P20 PROV.
++    "piedra_peticion_lab_texto_max_bytes": 4096,      # PIEDRA-P21 PROV.
+     # PIEDRA-P17 (SUELO RELACIONAL v1 §9 + §14.10): sub-interruptor
+     # del suelo, hijo de P13: con P13 apagado el suelo no existe;
+     # con P13 encendido y P17 apagado, la piedra es la de la v3
+@@ -744,6 +754,58 @@
+         datos, tick))
+ 
+ 
++def pedir_al_laboratorio(libro, cfg, agente, texto, tick):
++    """PEDIR AL LABORATORIO (PETICIONES-LAB v1 §1.1): la agente
++    formula, en un asiento propio y firmado por ella, que quiere
++    que el laboratorio construya o cambie en Cepa y para que.
++    La peticion nace con identidad propia (peticion_id = hash
++    de este asiento), es publica y permanente, como lo
++    inscrito, y no existe acto de retirarla: su historia
++    continua en su estado, que el laboratorio le devuelve en
++    temporadas siguientes por la via de vuelta (diseno §3).
++    Coste 0 granos (PIEDRA-P1); no consume el cupo de creacion
++    P5 ni el de lecturas P6; su ritmo es el cupo propio
++    PIEDRA-P20 PROVISIONAL y su texto el tope PIEDRA-P21
++    PROVISIONAL. Es el peldano 2 de la hoja de ruta del
++    fundador (2026-12-30): hoy texto libre asentado; manana,
++    propuesta construible; en el horizonte, construccion
++    propia en un laboratorio de las agentes."""
++    p = params(cfg)
++    if not p["piedra_creacion"]:
++        info = _info(libro, agente)
++        return _nulo(libro, agente,
++                     info["linaje"] if info else "cepa",
++                     "creacion_no_activa", tick,
++                     {"intento": "pedir_al_laboratorio"})
++    info, nula = _base_sin_cupo(libro, cfg, agente, tick,
++                                "pedir_al_laboratorio")
++    if nula is not None:
++        return nula
++    linaje = info["linaje"]
++    ya = sum(1 for e in libro.entradas
++             if e["tipo"] == "peticion_laboratorio"
++             and e["agente"] == agente)
++    if ya >= p["piedra_peticiones_lab_por_agente_temporada"]:
++        return _nulo(libro, agente, linaje,
++                     "ritmo_peticiones_lab_excedido", tick,
++                     {"intento": "pedir_al_laboratorio"})
++    if not isinstance(texto, str) or not texto.strip():
++        return _nulo(libro, agente, linaje, "contenido_vacio",
++                     tick, {"intento": "pedir_al_laboratorio"})
++    if len(texto.encode("utf-8")) > \
++            p["piedra_peticion_lab_texto_max_bytes"]:
++        return _nulo(libro, agente, linaje,
++                     "peticion_excede_tamano", tick,
++                     {"intento": "pedir_al_laboratorio",
++                      "bytes": len(texto.encode("utf-8")),
++                      "max_bytes":
++                          p["piedra_peticion_lab_texto_max_bytes"]})
++    datos = {"texto": texto, "huella_contenido": huella_de(texto)}
++    return _con_aviso(libro.asentar(
++        "peticion_laboratorio", agente, linaje, MARCA_TESTIMONIO,
++        datos, tick))
++
++
+ def _texto_deposito(libro, cfg, ob, dep):
+     """El contenido entero de un deposito, leido del libro: el
+     texto guardado; el texto_obra de la obra referenciada (con
+--- a/corazon/agentes_caja.py
++++ b/corazon/agentes_caja.py
+@@ -59,6 +59,7 @@
+ ACCIONES = (
+     "nada", "inscribir_obra", "continuar_obra", "leer_obra",
+     "huella_lectura", "responder_obra", "visitar_obra",
++    "pedir_al_laboratorio",
+     "depositar_contenido", "recuperar_contenido",
+     "exhibir_obra", "retirar_exhibicion",
+     "senalamiento_huella", "apelacion_art11_huella",
+@@ -430,6 +431,13 @@
+             'visitan: se leen. En una obra tuya no puedes '
+             'visitarla, y a cada obra solo puedes entrar una '
+             'vez por temporada.',
++            '- "pedir_al_laboratorio": pedir al laboratorio '
++            'que construya o cambie algo en Cepa (campo '
++            '"texto": que quieres y para que). Tu peticion '
++            'queda asentada con tu nombre y el laboratorio te '
++            'devolvera su estado (recibida, en diseno, en '
++            'prueba, implementada o descartada con su motivo) '
++            'en temporadas siguientes. Pedir no cuesta granos.',
+             '- "depositar_contenido": guardar un contenido '
+             'dentro de un lugar, espacio o barrio de la piedra '
+             '(campo "lugar" con su id), para que quede ahi y '
+@@ -540,6 +548,7 @@
+     esquema_json = (
+         '{"accion": "nada|inscribir_obra|continuar_obra|leer_obra|'
+         + ('huella_lectura|responder_obra|visitar_obra|'
++           'pedir_al_laboratorio|'
+            'depositar_contenido|recuperar_contenido|exhibir_obra|'
+            'retirar_exhibicion|senalamiento_huella|'
+            'apelacion_art11_huella|' if creacion else '')
+@@ -1459,6 +1468,13 @@
+                 _s(obj, "obra"))
+         e, texto_visita = pd.visitar_obra(
+             libro, cfg, agente, _s(obj, "obra"), tick, via=via)
++    elif accion == "pedir_al_laboratorio":
++        # PEDIR AL LABORATORIO v1 §1.1: la peticion viaja en
++        # "texto" (que quiere y para que); el asiento nace con
++        # identidad propia (su hash) y su estado volvera a la
++        # peticionaria por la via de vuelta entre temporadas
++        e = pd.pedir_al_laboratorio(
++            libro, cfg, agente, _s(obj, "texto"), tick)
+     elif accion == "depositar_contenido":
+         # DEPOSITOS v1 §1.1: el contenido viaja en "texto" o en
+         # "referencia" ({"tipo":"obra","obra":id} o
