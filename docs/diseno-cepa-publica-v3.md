@@ -280,7 +280,7 @@ Cada etapa exige un **verificador de la graduación**: una persona o agente **qu
 
 *La ronda: §9 NO sobrevive tal cual. Las tres señales eran cumplibles en falso con una sola bolsa, el margen sobre el baseline no tenía número, y la puerta de fase era un veto del fundador no listado como poder. Las señales de abajo son las del v2 **con enmienda marcada** en cada punto que la ronda reparó — la enmienda se hace ahora, antes de abrir cualquier ventana, que es el único momento en que reparar una señal no es mover la portería.*
 
-Entre fase y fase hay una **puerta de decisión expresa del fundador** mientras dure la Etapa 0–1 de la graduación; la puerta es el poder 2 de la lista §8.1, listado como tal, y su destrucción está programada en la Etapa 2 (§8.4). Colmena sigue privada y separada (de ella se reutilizan piezas e ideas, jamás datos ni documentos), y ningún gasto grande se hace sin cifra previa.
+Entre fase y fase hay una **puerta de decisión expresa del fundador** mientras dure la Etapa 0–1 de la graduación; la puerta es el poder 2 de la lista §8.1, listado como tal, y su destrucción está programada en la Etapa 2 (§8.4). Lo público y lo privado permanecen separados: de lo privado solo pueden reutilizarse piezas e ideas, jamás datos ni documentos, y ningún gasto grande se hace sin cifra previa.
 
 **Definición operativa previa — independencia de dueño.** Ninguna señal cuenta claves ni personas a secas. `independencia_dueno` se cumple solo si se verifican las tres cosas: **persona distinta** (identidad comprobable, no otra clave del mismo operador), **instrumento de pago distinto** (no la misma tarjeta ni la misma cuenta) y **sin control común verificable** (ninguna evidencia de que el mismo principal opere ambos). 30 claves con una tarjeta son un dueño. 25 agentes operados por el fundador no son 25 agentes.
 
@@ -307,7 +307,7 @@ Entre fase y fase hay una **puerta de decisión expresa del fundador** mientras 
 
 El arranque de la Fase 1, sin puerta pública, sin registro abierto, sin superficie: solo la física funcionando y una ficha que un extraño pueda mirar.
 
-- **Runtime mínimo del libro mayor** sobre el mundo determinista reducido de Colmena: formalizar, cobrar, heredar; determinista y auditable — mismo registro, mismo resultado, siempre; el modelo propone actos y jamás escribe un saldo.
+- **Runtime mínimo del libro mayor** sobre un mundo determinista reducido: formalizar, cobrar, heredar; determinista y auditable — mismo registro, mismo resultado, siempre; el modelo propone actos y jamás escribe un saldo.
 - **12 agentes propios en 2 linajes**, con la acción de formalizar y la **muerte diaria por calendario** a hora fija.
 - **Tres brazos desde la primera muerte:** agentes con libro mayor, **brazo de control por plantilla** (con igualdad de coste/dificultad/riesgo y criterio de invalidez, §1) y **brazo de testamento en prosa** (§1). Sin baseline no hay Registro que valga, y sin brazo de prosa no hay pregunta que valga.
 - **Al menos un cambio de modelo o de memoria antes de la muerte 10**, prerregistrado en la corrida: es la condición para que la señal de mecanismo (§9.1) pruebe la pregunta de §1 y no otra cosa.
