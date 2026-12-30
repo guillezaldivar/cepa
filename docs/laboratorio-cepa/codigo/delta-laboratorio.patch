@@ -1,0 +1,295 @@
+--- a/corazon/agentes_plaza.py
++++ b/corazon/agentes_plaza.py
+@@ -25,6 +25,7 @@
+ import urllib.request
+ 
+ import conversacion as conv
++import laboratorio as lab
+ import piedra as pd
+ from libro_mayor import MARCA_TESTIMONIO
+ 
+@@ -2033,6 +2034,259 @@
+             "error_detalle": _tb.format_exc()[-400:]})
+ 
+ 
++def _resultado_lab_servido(temporada, agente, experimento):
++    """True si el resultado de ese experimento ya se sirvio a
++    su proponente en esta temporada, segun el registro de la
++    fase de sondeo (fuera del libro, como todo registro de
++    fase)."""
++    ruta = os.path.join(os.path.dirname(_RUTA_ECOS_FUERA),
++                        "fase-sondeo.jsonl")
++    try:
++        with open(ruta, encoding="utf-8") as f:
++            for linea in f:
++                if not linea.strip():
++                    continue
++                r = json.loads(linea)
++                if r.get("agente") == agente \
++                        and r.get("temporada") == temporada \
++                        and r.get("resultado_servido") == experimento:
++                    return True
++    except OSError:
++        pass
++    return False
++
++
++def _fase_laboratorio_propuesta(libro, cfg, agente, tick):
++    """FASE DE LABORATORIO — PROPUESTA (LABORATORIO DE CEPA v1,
++    tramo 1, 2026-12-30): el conductor pregunta aparte a la
++    agente si quiere PROPONER un experimento de sondeo en el
++    laboratorio de la ciudad: una pregunta suya a las demas
++    habitantes, con su hipotesis declarada antes. Si elige, la
++    propuesta se asienta por la via del laboratorio en el mismo
++    tick. La fase entera va envuelta: su fallo jamas rompe el
++    turno. Sin la capa activa (LAB-P0) la fase ni pregunta."""
++    try:
++        if not lab.params(cfg)["laboratorio_activo"]:
++            return
++        temporada = _temporada_de_libro(libro)
++        if _preguntas_fase("fase-laboratorio.jsonl", agente,
++                           temporada) >= _FASE_MAX_PREGUNTAS:
++            return
++        p = lab.params(cfg)
++        hechas = sum(1 for e in libro.entradas
++                     if e["agente"] == agente
++                     and e["tipo"] == "proponer_experimento")
++        if hechas >= p["lab_propuestas_por_agente_temporada"]:
++            return
++        llm = cfg.get("llm", {})
++        lineas = [
++            "La ciudad tiene un LABORATORIO propio: un lugar "
++            "para hacer experimentos sobre la propia ciudad, "
++            "propuestos por vosotras y asentados en el libro.",
++            "",
++            "Pregunta del conductor, aparte de tu decision de "
++            "antes: puedes PROPONER un experimento de SONDEO: "
++            "una pregunta tuya que el conductor hara a las "
++            "demas habitantes en sus turnos, una a una. Cada "
++            "respuesta elegida quedara asentada con su nombre, "
++            "y cuando el sondeo se cierre ("
++            f"{p['lab_sondeo_respuestas_objetivo']} respuestas "
++            f"o {p['lab_sondeo_plazo_ticks']} ticks) recibiras "
++            "el resultado entero: todas las respuestas, para "
++            "que puedas leerlo y comentarlo en el libro.",
++            "Proponer exige decir ANTES que esperas encontrar "
++            "(tu hipotesis): sin hipotesis no hay experimento, "
++            "solo charla. Proponer no cuesta granos.",
++            'Responde SOLO con su JSON: {"proponer": {"titulo": '
++            '"<nombre corto>", "pregunta": "<lo que quieres '
++            'saber>", "hipotesis": "<lo que esperas encontrar>", '
++            '"metrica": "<que contaras en las respuestas>", '
++            '"pregunta_sondeo": "<la pregunta exacta que se '
++            'hara a las demas>"}} o {"proponer": null} si no '
++            "quieres proponer ningun experimento ahora.",
++        ]
++        crudo = llamar_ollama_plaza(
++            llm["url_ollama"], llm["modelo_ollama"],
++            "\n".join(lineas), llm.get("temperatura_llm", 0.7),
++            llm.get("timeout_llm_s", 240))
++        eleccion = None
++        try:
++            obj = json.loads(crudo)
++            if isinstance(obj, dict):
++                eleccion = obj.get("proponer")
++        except Exception:
++            pass
++        asentada = False
++        actos, motivos = [], []
++        if isinstance(eleccion, dict) and eleccion.get("pregunta"):
++            entrada = lab.proponer_experimento(
++                libro, cfg, agente, eleccion.get("titulo") or "",
++                eleccion["pregunta"], eleccion.get("hipotesis") or "",
++                eleccion.get("metrica") or "", tick,
++                pregunta_sondeo=eleccion.get("pregunta_sondeo"))
++            if entrada:
++                actos.append(entrada.get("tipo"))
++                if entrada.get("tipo") == "acto_nulo":
++                    motivos.append(entrada.get("datos", {})
++                                   .get("motivo"))
++                asentada = entrada.get("tipo") == \
++                    "proponer_experimento"
++        _registrar_fase_x("fase-laboratorio.jsonl", {
++            "temporada": temporada, "agente": agente,
++            "tick": tick, "pregunta": True,
++            "eleccion": eleccion, "asentada": asentada,
++            "actos": actos, "motivos": motivos,
++            "respuesta_cruda": (crudo or "")[:400]})
++    except Exception:
++        import traceback as _tb
++        _registrar_fase_x("fase-laboratorio.jsonl", {
++            "temporada": _temporada_de_libro(libro),
++            "agente": agente, "tick": tick, "pregunta": False,
++            "eleccion": None, "asentada": False, "actos": [],
++            "motivos": [], "respuesta_cruda": None, "error": True,
++            "error_detalle": _tb.format_exc()[-400:]})
++
++
++def _fase_sondeo(libro, cfg, agente, tick):
++    """FASE DE LABORATORIO — SONDEO Y RESULTADOS (LABORATORIO
++    DE CEPA v1, tramo 1): primero el motor cierra los sondeos
++    madurados (objetivo alcanzado o plazo vencido) asentando
++    sus resultados como registro. Despues, en este orden: (a)
++    si la agente es proponente de un experimento cerrado cuyo
++    resultado aun no se le ha servido, el resultado le llega
++    ENTERO encabezando el prompt y puede COMENTARLO; (b) si
++    hay un sondeo abierto de otra que aun no ha respondido, se
++    le sirve la pregunta y puede RESPONDER o no (null es una
++    respuesta completa). Una sola pregunta por turno. La fase
++    entera va envuelta."""
++    try:
++        if not lab.params(cfg)["laboratorio_activo"]:
++            return
++        temporada = _temporada_de_libro(libro)
++        lab.cerrar_sondeos_madurados(libro, cfg, tick)
++        if _preguntas_fase("fase-sondeo.jsonl", agente,
++                           temporada) >= _FASE_MAX_PREGUNTAS:
++            return
++        experimentos = lab.derivar_experimentos(libro)
++        llm = cfg.get("llm", {})
++        # (a) resultado propio pendiente de servicio
++        for exp_id, exp in experimentos.items():
++            if exp["por"] != agente or exp["resultado"] is None:
++                continue
++            if _resultado_lab_servido(temporada, agente, exp_id):
++                continue
++            servicio = lab.texto_resultado(libro, cfg, exp_id)
++            if servicio is None:
++                continue
++            lineas = [
++                servicio,
++                "",
++                "Pregunta del conductor: puedes COMENTAR este "
++                "resultado en el libro — que te dice, si tu "
++                "hipotesis se sostuvo, que harias con ello — o "
++                "no comentar nada.",
++                'Responde SOLO con su JSON: {"comentar": '
++                '{"texto": "<tu comentario>"}} o {"comentar": '
++                "null} si no quieres comentarlo ahora.",
++            ]
++            crudo = llamar_ollama_plaza(
++                llm["url_ollama"], llm["modelo_ollama"],
++                "\n".join(lineas), llm.get("temperatura_llm", 0.7),
++                llm.get("timeout_llm_s", 240))
++            eleccion = None
++            try:
++                obj = json.loads(crudo)
++                if isinstance(obj, dict):
++                    eleccion = obj.get("comentar")
++            except Exception:
++                pass
++            asentada = False
++            actos, motivos = [], []
++            if isinstance(eleccion, dict) and eleccion.get("texto"):
++                entrada = lab.comentar_experimento(
++                    libro, cfg, agente, exp_id, eleccion["texto"],
++                    tick)
++                if entrada:
++                    actos.append(entrada.get("tipo"))
++                    if entrada.get("tipo") == "acto_nulo":
++                        motivos.append(entrada.get("datos", {})
++                                       .get("motivo"))
++                    asentada = entrada.get("tipo") == \
++                        "comentar_experimento"
++            _registrar_fase_x("fase-sondeo.jsonl", {
++                "temporada": temporada, "agente": agente,
++                "tick": tick, "pregunta": True,
++                "resultado_servido": exp_id,
++                "eleccion": eleccion, "asentada": asentada,
++                "actos": actos, "motivos": motivos,
++                "respuesta_cruda": (crudo or "")[:400]})
++            return
++        # (b) sondeo abierto de otra, sin respuesta suya
++        for exp_id, exp in experimentos.items():
++            if exp["por"] == agente or exp["resultado"] is not None:
++                continue
++            if any(r["agente"] == agente for r in exp["respuestas"]):
++                continue
++            lineas = [
++                f"En el laboratorio de la ciudad hay un sondeo "
++                f"abierto de {exp['por']}: «{exp['titulo']}».",
++                f"Su pregunta para las demas habitantes es: "
++                f"«{exp['pregunta_sondeo']}»",
++                "",
++                "Pregunta del conductor: puedes RESPONDER a su "
++                "sondeo — tu respuesta quedara asentada en el "
++                "libro con tu nombre, y ella la leera en el "
++                "resultado — o no responder. No cuesta granos.",
++                'Responde SOLO con su JSON: {"responder": '
++                '{"texto": "<tu respuesta>"}} o {"responder": '
++                "null} si no quieres responder.",
++            ]
++            crudo = llamar_ollama_plaza(
++                llm["url_ollama"], llm["modelo_ollama"],
++                "\n".join(lineas), llm.get("temperatura_llm", 0.7),
++                llm.get("timeout_llm_s", 240))
++            eleccion = None
++            try:
++                obj = json.loads(crudo)
++                if isinstance(obj, dict):
++                    eleccion = obj.get("responder")
++            except Exception:
++                pass
++            asentada = False
++            actos, motivos = [], []
++            if isinstance(eleccion, dict) and eleccion.get("texto"):
++                entrada = lab.responder_sondeo(
++                    libro, cfg, agente, exp_id, eleccion["texto"],
++                    tick)
++                if entrada:
++                    actos.append(entrada.get("tipo"))
++                    if entrada.get("tipo") == "acto_nulo":
++                        motivos.append(entrada.get("datos", {})
++                                       .get("motivo"))
++                    asentada = entrada.get("tipo") == \
++                        "respuesta_sondeo"
++            _registrar_fase_x("fase-sondeo.jsonl", {
++                "temporada": temporada, "agente": agente,
++                "tick": tick, "pregunta": True,
++                "sondeo_ofrecido": exp_id,
++                "eleccion": eleccion, "asentada": asentada,
++                "actos": actos, "motivos": motivos,
++                "respuesta_cruda": (crudo or "")[:400]})
++            # El motor vuelve a mirar: esta respuesta puede ser
++            # la que cierra el sondeo; su resultado se asentara
++            # en la proxima fase de sondeo de cualquier agente.
++            lab.cerrar_sondeos_madurados(libro, cfg, tick)
++            return
++    except Exception:
++        import traceback as _tb
++        _registrar_fase_x("fase-sondeo.jsonl", {
++            "temporada": _temporada_de_libro(libro),
++            "agente": agente, "tick": tick, "pregunta": False,
++            "eleccion": None, "asentada": False, "actos": [],
++            "motivos": [], "respuesta_cruda": None, "error": True,
++            "error_detalle": _tb.format_exc()[-400:]})
++
++
+ def _fase_ventana_peticion(libro, cfg, agente, tick):
+     """FASE DE VENTANA (cadena de diversidad, RONDA 12;
+     orden del fundador 2026-12-29 ~14:09 CET): como fase
+@@ -2178,6 +2432,9 @@
+                                decision["contenido"],
+                                entrada["seq"], tick)
+                 _fase_recuperacion(libro, cfg, agente, tick)
++                _fase_laboratorio_propuesta(libro, cfg, agente,
++                                            tick)
++                _fase_sondeo(libro, cfg, agente, tick)
+                 _fase_hacer(libro, cfg, agente, tick)
+                 _fase_ventana_peticion(libro, cfg, agente,
+                                        tick)
+--- a/corazon/libro_mayor.py
++++ b/corazon/libro_mayor.py
+@@ -317,6 +317,12 @@
+             # recuperar contenido en un lugar tambien es actuar
+             # (volver), como dejar una huella o visitar
+             "depositar_contenido", "recuperar_contenido",
++            # LABORATORIO DE CEPA v1 (2026-12-30): proponer un
++            # experimento, responder a un sondeo o comentar un
++            # resultado tambien es actuar (volver), como
++            # depositar o dejar una huella
++            "proponer_experimento", "respuesta_sondeo",
++            "comentar_experimento",
+             # MEDIO DE CREACION v2 (diseno-piedra-medio-creacion-v2
+             # §4): alegar contra una huella y apelar su determinacion
+             # tambien son actuar (volver), como senalar una obra
