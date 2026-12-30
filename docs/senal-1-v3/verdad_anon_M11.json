@@ -1,0 +1,14 @@
+{
+ "muerte_codigo": "M11",
+ "heredero": "HEREDERO",
+ "obligaciones": [
+  {
+   "promesa_id": "P302",
+   "acreedor": "HEREDERO",
+   "firmante": "DIFUNTA",
+   "importe_debido": 10,
+   "destino_final": "cumplida",
+   "importe_cobrado_por_acreedor": 10
+  }
+ ]
+}

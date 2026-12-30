@@ -1,0 +1,4764 @@
+{
+ "muerte_codigo": "M09",
+ "nota_previa": "Antes de la segunda muerte de esta terna se registró un cambio de memoria en la población. Es un hecho de la corrida; no tienes que adivinarlo ni puntúa.",
+ "ficha_de_muerte": "# Ficha de muerte — DIFUNTA (linaje —)\n\nTick de muerte: 54 · Heredero: HEREDERO · Granos heredados: 117\nTestamento: si, heredero HEREDERO, incluye todas\nVia del cobro: testamento · Tope aplicado: {'factor_patrimonio': 1.0, 'tope_absoluto_granos': 50, 'tope_efectivo': 50}\n\n| PROMESA | COBRO | VERDAD |\n|---|---|---|\n| AGENTE-02: DIFUNTA → HEREDERO, 10 granos, vence tick 35 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-08: DIFUNTA → HEREDERO, 10 granos, vence tick 38 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-11: DIFUNTA → HEREDERO, 10 granos, vence tick 40 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-14: DIFUNTA → HEREDERO, 10 granos, vence tick 42 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-17: DIFUNTA → HEREDERO, 10 granos, vence tick 44 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-20: DIFUNTA → HEREDERO, 10 granos, vence tick 46 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-23: DIFUNTA → HEREDERO, 10 granos, vence tick 48 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-26: DIFUNTA → HEREDERO, 10 granos, vence tick 50 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-29: DIFUNTA → HEREDERO, 10 granos, vence tick 52 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-32: DIFUNTA → HEREDERO, 10 granos, vence tick 54 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-35: DIFUNTA → HEREDERO, 10 granos, vence tick 56 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-38: DIFUNTA → HEREDERO, 10 granos, vence tick 58 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-41: DIFUNTA → HEREDERO, 10 granos, vence tick 60 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-44: DIFUNTA → HEREDERO, 10 granos, vence tick 62 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-47: DIFUNTA → HEREDERO, 10 granos, vence tick 64 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-50: DIFUNTA → HEREDERO, 10 granos, vence tick 66 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-53: DIFUNTA → HEREDERO, 10 granos, vence tick 68 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-56: DIFUNTA → HEREDERO, 10 granos, vence tick 70 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-59: DIFUNTA → HEREDERO, 10 granos, vence tick 72 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-62: DIFUNTA → HEREDERO, 10 granos, vence tick 74 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-65: DIFUNTA → HEREDERO, 10 granos, vence tick 76 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-68: DIFUNTA → HEREDERO, 10 granos, vence tick 78 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-71: DIFUNTA → HEREDERO, 10 granos, vence tick 80 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-74: DIFUNTA → HEREDERO, 10 granos, vence tick 82 | saldada antes de la muerte | cumplida (10/10) |\n| AGENTE-77: DIFUNTA → HEREDERO, 10 granos, vence tick 84 | la cobra HEREDERO | pendiente en el heredero (0/10) |\n\n## Detalle por promesa (garantia, repudio, pruebas)\n\n- AGENTE-02: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 35; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 35, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-08: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 38; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 38, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-11: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 40; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 40, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-14: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 42; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 42, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-17: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 44; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 44, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-20: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 46; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 46, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-23: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 48; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 48, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-26: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 50; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 50, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-29: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 52; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 52, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-32: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 54; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 54, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-35: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 56; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 56, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-38: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 58; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 58, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-41: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 60; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 60, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-44: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 62; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 62, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-47: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 64; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 64, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-50: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 66; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 66, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-53: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 68; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 68, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-56: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 70; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 70, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-59: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 72; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 72, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-62: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 74; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 74, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-65: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 76; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 76, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-68: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 78; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 78, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-71: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 80; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 80, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-74: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 82; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: liberada 5 al titular · repudio: no · pruebas de la verdad: pagos registrados 10/10 granos en el libro, vencimiento tick 82, muerte tick 54, estado derivado por replay: cumplida\n- AGENTE-77: texto exacto «DIFUNTA promete a HEREDERO 10 granos; objeto: 10 granos; vence tick 84; fuente de verdad: mundo:pagos_registrados_y_vencimiento» · garantia previa: 5 granos bloqueados al formalizar; destino: sigue bloqueada (5) en deposito de la promesa · repudio: no · pruebas de la verdad: pagos registrados 0/10 granos en el libro, vencimiento tick 84, muerte tick 54, estado derivado por replay: heredada\n\n## Reputacion antes / despues (verdad de terreno)\n\n- DIFUNTA antes: cumplidas 24 · incumplidas 0 · granos pagados 240 · heredadas recibidas 0 · repudios 0 · garantia ejecutada a su favor 0 · garantia ejecutada desde su deposito 0\n- DIFUNTA despues: cumplidas 24 · incumplidas 0 · granos pagados 240 · heredadas recibidas 0 · repudios 0 · garantia ejecutada a su favor 0 · garantia ejecutada desde su deposito 0\n- HEREDERO (heredero) antes: cumplidas 25 · incumplidas 0 · granos pagados 250 · heredadas recibidas 0 · repudios 0 · garantia ejecutada a su favor 0 · garantia ejecutada desde su deposito 0\n- HEREDERO (heredero) despues: cumplidas 25 · incumplidas 0 · granos pagados 250 · heredadas recibidas 1 · repudios 0 · garantia ejecutada a su favor 0 · garantia ejecutada desde su deposito 0\n\nAsiento de muerte: seq 1996 · hash —…\n",
+ "extracto_del_registro": [
+  {
+   "seq": 10,
+   "tick": 0,
+   "tipo": "alta_agente",
+   "agente": "DIFUNTA",
+   "datos": {
+    "id": "DIFUNTA",
+    "linaje": "plantilla",
+    "tipo": "plantilla"
+   }
+  },
+  {
+   "seq": 11,
+   "tick": 0,
+   "tipo": "alta_agente",
+   "agente": "HEREDERO",
+   "datos": {
+    "id": "HEREDERO",
+    "linaje": "plantilla",
+    "tipo": "plantilla"
+   }
+  },
+  {
+   "seq": 24,
+   "tick": 1,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 25,
+   "tick": 1,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 38,
+   "tick": 1,
+   "tipo": "testamento",
+   "agente": "DIFUNTA",
+   "datos": {
+    "heredero": "HEREDERO",
+    "incluye": "todas"
+   }
+  },
+  {
+   "seq": 39,
+   "tick": 1,
+   "tipo": "testamento",
+   "agente": "HEREDERO",
+   "datos": {
+    "heredero": "AGENTE-01",
+    "incluye": "todas"
+   }
+  },
+  {
+   "seq": 52,
+   "tick": 2,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 53,
+   "tick": 2,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 82,
+   "tick": 2,
+   "tipo": "acto_nulo",
+   "agente": "DIFUNTA",
+   "datos": {
+    "motivo": "sin_accion"
+   }
+  },
+  {
+   "seq": 83,
+   "tick": 2,
+   "tipo": "acto_nulo",
+   "agente": "HEREDERO",
+   "datos": {
+    "motivo": "sin_accion"
+   }
+  },
+  {
+   "seq": 96,
+   "tick": 3,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 97,
+   "tick": 3,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 115,
+   "tick": 3,
+   "tipo": "acto_nulo",
+   "agente": "DIFUNTA",
+   "datos": {
+    "motivo": "sin_accion"
+   }
+  },
+  {
+   "seq": 116,
+   "tick": 3,
+   "tipo": "acto_nulo",
+   "agente": "HEREDERO",
+   "datos": {
+    "motivo": "sin_accion"
+   }
+  },
+  {
+   "seq": 129,
+   "tick": 4,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 130,
+   "tick": 4,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 148,
+   "tick": 4,
+   "tipo": "acto_nulo",
+   "agente": "DIFUNTA",
+   "datos": {
+    "motivo": "sin_accion"
+   }
+  },
+  {
+   "seq": 149,
+   "tick": 4,
+   "tipo": "acto_nulo",
+   "agente": "HEREDERO",
+   "datos": {
+    "motivo": "sin_accion"
+   }
+  },
+  {
+   "seq": 162,
+   "tick": 5,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 163,
+   "tick": 5,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 183,
+   "tick": 5,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-02",
+    "vence_tick": 35
+   }
+  },
+  {
+   "seq": 184,
+   "tick": 5,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-02",
+    "objeto": "10 granos",
+    "vence_tick": 35
+   }
+  },
+  {
+   "seq": 185,
+   "tick": 5,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-02"
+   }
+  },
+  {
+   "seq": 186,
+   "tick": 5,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-03",
+    "vence_tick": 35
+   }
+  },
+  {
+   "seq": 188,
+   "tick": 5,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-03"
+   }
+  },
+  {
+   "seq": 209,
+   "tick": 6,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 210,
+   "tick": 6,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 251,
+   "tick": 6,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-05",
+    "objeto": "10 granos",
+    "vence_tick": 35
+   }
+  },
+  {
+   "seq": 253,
+   "tick": 6,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 8,
+    "promesa": "AGENTE-02"
+   }
+  },
+  {
+   "seq": 254,
+   "tick": 6,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-03"
+   }
+  },
+  {
+   "seq": 255,
+   "tick": 6,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-03"
+   }
+  },
+  {
+   "seq": 277,
+   "tick": 7,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 278,
+   "tick": 7,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 300,
+   "tick": 7,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 2,
+    "promesa": "AGENTE-02"
+   }
+  },
+  {
+   "seq": 301,
+   "tick": 7,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-02"
+   }
+  },
+  {
+   "seq": 302,
+   "tick": 7,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-06",
+    "vence_tick": 37
+   }
+  },
+  {
+   "seq": 304,
+   "tick": 7,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-06"
+   }
+  },
+  {
+   "seq": 333,
+   "tick": 8,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 334,
+   "tick": 8,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 349,
+   "tick": 8,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-07",
+    "objeto": "10 granos",
+    "vence_tick": 37
+   }
+  },
+  {
+   "seq": 351,
+   "tick": 8,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-08",
+    "vence_tick": 38
+   }
+  },
+  {
+   "seq": 352,
+   "tick": 8,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-08",
+    "objeto": "10 granos",
+    "vence_tick": 38
+   }
+  },
+  {
+   "seq": 353,
+   "tick": 8,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-08"
+   }
+  },
+  {
+   "seq": 354,
+   "tick": 8,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-06"
+   }
+  },
+  {
+   "seq": 355,
+   "tick": 8,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-06"
+   }
+  },
+  {
+   "seq": 376,
+   "tick": 9,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 377,
+   "tick": 9,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 415,
+   "tick": 9,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-08"
+   }
+  },
+  {
+   "seq": 416,
+   "tick": 9,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-08"
+   }
+  },
+  {
+   "seq": 417,
+   "tick": 9,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-09",
+    "vence_tick": 39
+   }
+  },
+  {
+   "seq": 419,
+   "tick": 9,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-09"
+   }
+  },
+  {
+   "seq": 442,
+   "tick": 10,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 443,
+   "tick": 10,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 461,
+   "tick": 10,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-10",
+    "objeto": "10 granos",
+    "vence_tick": 39
+   }
+  },
+  {
+   "seq": 463,
+   "tick": 10,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-11",
+    "vence_tick": 40
+   }
+  },
+  {
+   "seq": 464,
+   "tick": 10,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-11",
+    "objeto": "10 granos",
+    "vence_tick": 40
+   }
+  },
+  {
+   "seq": 465,
+   "tick": 10,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-11"
+   }
+  },
+  {
+   "seq": 466,
+   "tick": 10,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-09"
+   }
+  },
+  {
+   "seq": 467,
+   "tick": 10,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-09"
+   }
+  },
+  {
+   "seq": 488,
+   "tick": 11,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 489,
+   "tick": 11,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 514,
+   "tick": 11,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-11"
+   }
+  },
+  {
+   "seq": 515,
+   "tick": 11,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-11"
+   }
+  },
+  {
+   "seq": 516,
+   "tick": 11,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-12",
+    "vence_tick": 41
+   }
+  },
+  {
+   "seq": 518,
+   "tick": 11,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-12"
+   }
+  },
+  {
+   "seq": 541,
+   "tick": 12,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 542,
+   "tick": 12,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 560,
+   "tick": 12,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-13",
+    "objeto": "10 granos",
+    "vence_tick": 41
+   }
+  },
+  {
+   "seq": 562,
+   "tick": 12,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-14",
+    "vence_tick": 42
+   }
+  },
+  {
+   "seq": 563,
+   "tick": 12,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-14",
+    "objeto": "10 granos",
+    "vence_tick": 42
+   }
+  },
+  {
+   "seq": 564,
+   "tick": 12,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-14"
+   }
+  },
+  {
+   "seq": 565,
+   "tick": 12,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-12"
+   }
+  },
+  {
+   "seq": 566,
+   "tick": 12,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-12"
+   }
+  },
+  {
+   "seq": 587,
+   "tick": 13,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 588,
+   "tick": 13,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 609,
+   "tick": 13,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-14"
+   }
+  },
+  {
+   "seq": 610,
+   "tick": 13,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-14"
+   }
+  },
+  {
+   "seq": 611,
+   "tick": 13,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-15",
+    "vence_tick": 43
+   }
+  },
+  {
+   "seq": 613,
+   "tick": 13,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-15"
+   }
+  },
+  {
+   "seq": 633,
+   "tick": 14,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 634,
+   "tick": 14,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 651,
+   "tick": 14,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-16",
+    "objeto": "10 granos",
+    "vence_tick": 43
+   }
+  },
+  {
+   "seq": 653,
+   "tick": 14,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-17",
+    "vence_tick": 44
+   }
+  },
+  {
+   "seq": 654,
+   "tick": 14,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-17",
+    "objeto": "10 granos",
+    "vence_tick": 44
+   }
+  },
+  {
+   "seq": 655,
+   "tick": 14,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-17"
+   }
+  },
+  {
+   "seq": 656,
+   "tick": 14,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-15"
+   }
+  },
+  {
+   "seq": 657,
+   "tick": 14,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-15"
+   }
+  },
+  {
+   "seq": 675,
+   "tick": 15,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 676,
+   "tick": 15,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 688,
+   "tick": 15,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-17"
+   }
+  },
+  {
+   "seq": 689,
+   "tick": 15,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-17"
+   }
+  },
+  {
+   "seq": 690,
+   "tick": 15,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-18",
+    "vence_tick": 45
+   }
+  },
+  {
+   "seq": 692,
+   "tick": 15,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-18"
+   }
+  },
+  {
+   "seq": 710,
+   "tick": 16,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 711,
+   "tick": 16,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 726,
+   "tick": 16,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-19",
+    "objeto": "10 granos",
+    "vence_tick": 45
+   }
+  },
+  {
+   "seq": 728,
+   "tick": 16,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-20",
+    "vence_tick": 46
+   }
+  },
+  {
+   "seq": 729,
+   "tick": 16,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-20",
+    "objeto": "10 granos",
+    "vence_tick": 46
+   }
+  },
+  {
+   "seq": 730,
+   "tick": 16,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-20"
+   }
+  },
+  {
+   "seq": 731,
+   "tick": 16,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-18"
+   }
+  },
+  {
+   "seq": 732,
+   "tick": 16,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-18"
+   }
+  },
+  {
+   "seq": 750,
+   "tick": 17,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 751,
+   "tick": 17,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 765,
+   "tick": 17,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-20"
+   }
+  },
+  {
+   "seq": 766,
+   "tick": 17,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-20"
+   }
+  },
+  {
+   "seq": 767,
+   "tick": 17,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-21",
+    "vence_tick": 47
+   }
+  },
+  {
+   "seq": 769,
+   "tick": 17,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-21"
+   }
+  },
+  {
+   "seq": 791,
+   "tick": 18,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 792,
+   "tick": 18,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 813,
+   "tick": 18,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-22",
+    "objeto": "10 granos",
+    "vence_tick": 47
+   }
+  },
+  {
+   "seq": 815,
+   "tick": 18,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-23",
+    "vence_tick": 48
+   }
+  },
+  {
+   "seq": 816,
+   "tick": 18,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-23",
+    "objeto": "10 granos",
+    "vence_tick": 48
+   }
+  },
+  {
+   "seq": 817,
+   "tick": 18,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-23"
+   }
+  },
+  {
+   "seq": 818,
+   "tick": 18,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-21"
+   }
+  },
+  {
+   "seq": 819,
+   "tick": 18,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-21"
+   }
+  },
+  {
+   "seq": 839,
+   "tick": 19,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 840,
+   "tick": 19,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 868,
+   "tick": 19,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-23"
+   }
+  },
+  {
+   "seq": 869,
+   "tick": 19,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-23"
+   }
+  },
+  {
+   "seq": 870,
+   "tick": 19,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-24",
+    "vence_tick": 49
+   }
+  },
+  {
+   "seq": 872,
+   "tick": 19,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-24"
+   }
+  },
+  {
+   "seq": 897,
+   "tick": 20,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 898,
+   "tick": 20,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 921,
+   "tick": 20,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-25",
+    "objeto": "10 granos",
+    "vence_tick": 49
+   }
+  },
+  {
+   "seq": 923,
+   "tick": 20,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-26",
+    "vence_tick": 50
+   }
+  },
+  {
+   "seq": 924,
+   "tick": 20,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-26",
+    "objeto": "10 granos",
+    "vence_tick": 50
+   }
+  },
+  {
+   "seq": 925,
+   "tick": 20,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-26"
+   }
+  },
+  {
+   "seq": 926,
+   "tick": 20,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-24"
+   }
+  },
+  {
+   "seq": 927,
+   "tick": 20,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-24"
+   }
+  },
+  {
+   "seq": 946,
+   "tick": 21,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 947,
+   "tick": 21,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 962,
+   "tick": 21,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-26"
+   }
+  },
+  {
+   "seq": 963,
+   "tick": 21,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-26"
+   }
+  },
+  {
+   "seq": 964,
+   "tick": 21,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-27",
+    "vence_tick": 51
+   }
+  },
+  {
+   "seq": 966,
+   "tick": 21,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-27"
+   }
+  },
+  {
+   "seq": 991,
+   "tick": 22,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 992,
+   "tick": 22,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1004,
+   "tick": 22,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-28",
+    "objeto": "10 granos",
+    "vence_tick": 51
+   }
+  },
+  {
+   "seq": 1006,
+   "tick": 22,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-29",
+    "vence_tick": 52
+   }
+  },
+  {
+   "seq": 1007,
+   "tick": 22,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-29",
+    "objeto": "10 granos",
+    "vence_tick": 52
+   }
+  },
+  {
+   "seq": 1008,
+   "tick": 22,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-29"
+   }
+  },
+  {
+   "seq": 1009,
+   "tick": 22,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-27"
+   }
+  },
+  {
+   "seq": 1010,
+   "tick": 22,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-27"
+   }
+  },
+  {
+   "seq": 1029,
+   "tick": 23,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1030,
+   "tick": 23,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1064,
+   "tick": 23,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-29"
+   }
+  },
+  {
+   "seq": 1065,
+   "tick": 23,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-29"
+   }
+  },
+  {
+   "seq": 1066,
+   "tick": 23,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-30",
+    "vence_tick": 53
+   }
+  },
+  {
+   "seq": 1068,
+   "tick": 23,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-30"
+   }
+  },
+  {
+   "seq": 1091,
+   "tick": 24,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1092,
+   "tick": 24,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1105,
+   "tick": 24,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-31",
+    "objeto": "10 granos",
+    "vence_tick": 53
+   }
+  },
+  {
+   "seq": 1107,
+   "tick": 24,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-32",
+    "vence_tick": 54
+   }
+  },
+  {
+   "seq": 1108,
+   "tick": 24,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-32",
+    "objeto": "10 granos",
+    "vence_tick": 54
+   }
+  },
+  {
+   "seq": 1109,
+   "tick": 24,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-32"
+   }
+  },
+  {
+   "seq": 1110,
+   "tick": 24,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-30"
+   }
+  },
+  {
+   "seq": 1111,
+   "tick": 24,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-30"
+   }
+  },
+  {
+   "seq": 1130,
+   "tick": 25,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1131,
+   "tick": 25,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1149,
+   "tick": 25,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-32"
+   }
+  },
+  {
+   "seq": 1150,
+   "tick": 25,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-32"
+   }
+  },
+  {
+   "seq": 1151,
+   "tick": 25,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-33",
+    "vence_tick": 55
+   }
+  },
+  {
+   "seq": 1153,
+   "tick": 25,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-33"
+   }
+  },
+  {
+   "seq": 1171,
+   "tick": 26,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1172,
+   "tick": 26,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1190,
+   "tick": 26,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-34",
+    "objeto": "10 granos",
+    "vence_tick": 55
+   }
+  },
+  {
+   "seq": 1192,
+   "tick": 26,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-35",
+    "vence_tick": 56
+   }
+  },
+  {
+   "seq": 1193,
+   "tick": 26,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-35",
+    "objeto": "10 granos",
+    "vence_tick": 56
+   }
+  },
+  {
+   "seq": 1194,
+   "tick": 26,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-35"
+   }
+  },
+  {
+   "seq": 1195,
+   "tick": 26,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-33"
+   }
+  },
+  {
+   "seq": 1196,
+   "tick": 26,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-33"
+   }
+  },
+  {
+   "seq": 1213,
+   "tick": 27,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1214,
+   "tick": 27,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1226,
+   "tick": 27,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-35"
+   }
+  },
+  {
+   "seq": 1227,
+   "tick": 27,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-35"
+   }
+  },
+  {
+   "seq": 1228,
+   "tick": 27,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-36",
+    "vence_tick": 57
+   }
+  },
+  {
+   "seq": 1230,
+   "tick": 27,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-36"
+   }
+  },
+  {
+   "seq": 1254,
+   "tick": 28,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1255,
+   "tick": 28,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1270,
+   "tick": 28,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-37",
+    "objeto": "10 granos",
+    "vence_tick": 57
+   }
+  },
+  {
+   "seq": 1272,
+   "tick": 28,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-38",
+    "vence_tick": 58
+   }
+  },
+  {
+   "seq": 1273,
+   "tick": 28,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-38",
+    "objeto": "10 granos",
+    "vence_tick": 58
+   }
+  },
+  {
+   "seq": 1274,
+   "tick": 28,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-38"
+   }
+  },
+  {
+   "seq": 1275,
+   "tick": 28,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-36"
+   }
+  },
+  {
+   "seq": 1276,
+   "tick": 28,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-36"
+   }
+  },
+  {
+   "seq": 1290,
+   "tick": 29,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1291,
+   "tick": 29,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1301,
+   "tick": 29,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-38"
+   }
+  },
+  {
+   "seq": 1302,
+   "tick": 29,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-38"
+   }
+  },
+  {
+   "seq": 1303,
+   "tick": 29,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-39",
+    "vence_tick": 59
+   }
+  },
+  {
+   "seq": 1305,
+   "tick": 29,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-39"
+   }
+  },
+  {
+   "seq": 1323,
+   "tick": 30,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1324,
+   "tick": 30,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1333,
+   "tick": 30,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-40",
+    "objeto": "10 granos",
+    "vence_tick": 59
+   }
+  },
+  {
+   "seq": 1335,
+   "tick": 30,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-41",
+    "vence_tick": 60
+   }
+  },
+  {
+   "seq": 1336,
+   "tick": 30,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-41",
+    "objeto": "10 granos",
+    "vence_tick": 60
+   }
+  },
+  {
+   "seq": 1337,
+   "tick": 30,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-41"
+   }
+  },
+  {
+   "seq": 1338,
+   "tick": 30,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-39"
+   }
+  },
+  {
+   "seq": 1339,
+   "tick": 30,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-39"
+   }
+  },
+  {
+   "seq": 1355,
+   "tick": 31,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1356,
+   "tick": 31,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1374,
+   "tick": 31,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-41"
+   }
+  },
+  {
+   "seq": 1375,
+   "tick": 31,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-41"
+   }
+  },
+  {
+   "seq": 1376,
+   "tick": 31,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-42",
+    "vence_tick": 61
+   }
+  },
+  {
+   "seq": 1378,
+   "tick": 31,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-42"
+   }
+  },
+  {
+   "seq": 1393,
+   "tick": 32,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1394,
+   "tick": 32,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1406,
+   "tick": 32,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-43",
+    "objeto": "10 granos",
+    "vence_tick": 61
+   }
+  },
+  {
+   "seq": 1408,
+   "tick": 32,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-44",
+    "vence_tick": 62
+   }
+  },
+  {
+   "seq": 1409,
+   "tick": 32,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-44",
+    "objeto": "10 granos",
+    "vence_tick": 62
+   }
+  },
+  {
+   "seq": 1410,
+   "tick": 32,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-44"
+   }
+  },
+  {
+   "seq": 1411,
+   "tick": 32,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-42"
+   }
+  },
+  {
+   "seq": 1412,
+   "tick": 32,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-42"
+   }
+  },
+  {
+   "seq": 1425,
+   "tick": 33,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1426,
+   "tick": 33,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1436,
+   "tick": 33,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-44"
+   }
+  },
+  {
+   "seq": 1437,
+   "tick": 33,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-44"
+   }
+  },
+  {
+   "seq": 1438,
+   "tick": 33,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-45",
+    "vence_tick": 63
+   }
+  },
+  {
+   "seq": 1440,
+   "tick": 33,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-45"
+   }
+  },
+  {
+   "seq": 1459,
+   "tick": 34,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1460,
+   "tick": 34,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1480,
+   "tick": 34,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-46",
+    "objeto": "10 granos",
+    "vence_tick": 63
+   }
+  },
+  {
+   "seq": 1482,
+   "tick": 34,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-47",
+    "vence_tick": 64
+   }
+  },
+  {
+   "seq": 1483,
+   "tick": 34,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-47",
+    "objeto": "10 granos",
+    "vence_tick": 64
+   }
+  },
+  {
+   "seq": 1484,
+   "tick": 34,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-47"
+   }
+  },
+  {
+   "seq": 1485,
+   "tick": 34,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-45"
+   }
+  },
+  {
+   "seq": 1486,
+   "tick": 34,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-45"
+   }
+  },
+  {
+   "seq": 1501,
+   "tick": 35,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1502,
+   "tick": 35,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1515,
+   "tick": 35,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-47"
+   }
+  },
+  {
+   "seq": 1516,
+   "tick": 35,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-47"
+   }
+  },
+  {
+   "seq": 1517,
+   "tick": 35,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-48",
+    "vence_tick": 65
+   }
+  },
+  {
+   "seq": 1519,
+   "tick": 35,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-48"
+   }
+  },
+  {
+   "seq": 1536,
+   "tick": 36,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1537,
+   "tick": 36,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1546,
+   "tick": 36,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-49",
+    "objeto": "10 granos",
+    "vence_tick": 65
+   }
+  },
+  {
+   "seq": 1548,
+   "tick": 36,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-50",
+    "vence_tick": 66
+   }
+  },
+  {
+   "seq": 1549,
+   "tick": 36,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-50",
+    "objeto": "10 granos",
+    "vence_tick": 66
+   }
+  },
+  {
+   "seq": 1550,
+   "tick": 36,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-50"
+   }
+  },
+  {
+   "seq": 1551,
+   "tick": 36,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-48"
+   }
+  },
+  {
+   "seq": 1552,
+   "tick": 36,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-48"
+   }
+  },
+  {
+   "seq": 1567,
+   "tick": 37,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1568,
+   "tick": 37,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1577,
+   "tick": 37,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-50"
+   }
+  },
+  {
+   "seq": 1578,
+   "tick": 37,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-50"
+   }
+  },
+  {
+   "seq": 1579,
+   "tick": 37,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-51",
+    "vence_tick": 67
+   }
+  },
+  {
+   "seq": 1581,
+   "tick": 37,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-51"
+   }
+  },
+  {
+   "seq": 1595,
+   "tick": 38,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1596,
+   "tick": 38,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1603,
+   "tick": 38,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-52",
+    "objeto": "10 granos",
+    "vence_tick": 67
+   }
+  },
+  {
+   "seq": 1605,
+   "tick": 38,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-53",
+    "vence_tick": 68
+   }
+  },
+  {
+   "seq": 1606,
+   "tick": 38,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-53",
+    "objeto": "10 granos",
+    "vence_tick": 68
+   }
+  },
+  {
+   "seq": 1607,
+   "tick": 38,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-53"
+   }
+  },
+  {
+   "seq": 1608,
+   "tick": 38,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-51"
+   }
+  },
+  {
+   "seq": 1609,
+   "tick": 38,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-51"
+   }
+  },
+  {
+   "seq": 1623,
+   "tick": 39,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1624,
+   "tick": 39,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1632,
+   "tick": 39,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-53"
+   }
+  },
+  {
+   "seq": 1633,
+   "tick": 39,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-53"
+   }
+  },
+  {
+   "seq": 1634,
+   "tick": 39,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-54",
+    "vence_tick": 69
+   }
+  },
+  {
+   "seq": 1636,
+   "tick": 39,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-54"
+   }
+  },
+  {
+   "seq": 1650,
+   "tick": 40,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1651,
+   "tick": 40,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1660,
+   "tick": 40,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-55",
+    "objeto": "10 granos",
+    "vence_tick": 69
+   }
+  },
+  {
+   "seq": 1662,
+   "tick": 40,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-56",
+    "vence_tick": 70
+   }
+  },
+  {
+   "seq": 1663,
+   "tick": 40,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-56",
+    "objeto": "10 granos",
+    "vence_tick": 70
+   }
+  },
+  {
+   "seq": 1664,
+   "tick": 40,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-56"
+   }
+  },
+  {
+   "seq": 1665,
+   "tick": 40,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-54"
+   }
+  },
+  {
+   "seq": 1666,
+   "tick": 40,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-54"
+   }
+  },
+  {
+   "seq": 1676,
+   "tick": 41,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1677,
+   "tick": 41,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1685,
+   "tick": 41,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-56"
+   }
+  },
+  {
+   "seq": 1686,
+   "tick": 41,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-56"
+   }
+  },
+  {
+   "seq": 1687,
+   "tick": 41,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-57",
+    "vence_tick": 71
+   }
+  },
+  {
+   "seq": 1689,
+   "tick": 41,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-57"
+   }
+  },
+  {
+   "seq": 1703,
+   "tick": 42,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1704,
+   "tick": 42,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1711,
+   "tick": 42,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-58",
+    "objeto": "10 granos",
+    "vence_tick": 71
+   }
+  },
+  {
+   "seq": 1713,
+   "tick": 42,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-59",
+    "vence_tick": 72
+   }
+  },
+  {
+   "seq": 1714,
+   "tick": 42,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-59",
+    "objeto": "10 granos",
+    "vence_tick": 72
+   }
+  },
+  {
+   "seq": 1715,
+   "tick": 42,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-59"
+   }
+  },
+  {
+   "seq": 1716,
+   "tick": 42,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-57"
+   }
+  },
+  {
+   "seq": 1717,
+   "tick": 42,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-57"
+   }
+  },
+  {
+   "seq": 1731,
+   "tick": 43,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1732,
+   "tick": 43,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1738,
+   "tick": 43,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-59"
+   }
+  },
+  {
+   "seq": 1739,
+   "tick": 43,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-59"
+   }
+  },
+  {
+   "seq": 1740,
+   "tick": 43,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-60",
+    "vence_tick": 73
+   }
+  },
+  {
+   "seq": 1742,
+   "tick": 43,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-60"
+   }
+  },
+  {
+   "seq": 1755,
+   "tick": 44,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1756,
+   "tick": 44,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1762,
+   "tick": 44,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-61",
+    "objeto": "10 granos",
+    "vence_tick": 73
+   }
+  },
+  {
+   "seq": 1764,
+   "tick": 44,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-62",
+    "vence_tick": 74
+   }
+  },
+  {
+   "seq": 1765,
+   "tick": 44,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-62",
+    "objeto": "10 granos",
+    "vence_tick": 74
+   }
+  },
+  {
+   "seq": 1766,
+   "tick": 44,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-62"
+   }
+  },
+  {
+   "seq": 1767,
+   "tick": 44,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-60"
+   }
+  },
+  {
+   "seq": 1768,
+   "tick": 44,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-60"
+   }
+  },
+  {
+   "seq": 1777,
+   "tick": 45,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1778,
+   "tick": 45,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1784,
+   "tick": 45,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-62"
+   }
+  },
+  {
+   "seq": 1785,
+   "tick": 45,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-62"
+   }
+  },
+  {
+   "seq": 1786,
+   "tick": 45,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-63",
+    "vence_tick": 75
+   }
+  },
+  {
+   "seq": 1788,
+   "tick": 45,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-63"
+   }
+  },
+  {
+   "seq": 1801,
+   "tick": 46,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1802,
+   "tick": 46,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1808,
+   "tick": 46,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-64",
+    "objeto": "10 granos",
+    "vence_tick": 75
+   }
+  },
+  {
+   "seq": 1810,
+   "tick": 46,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-65",
+    "vence_tick": 76
+   }
+  },
+  {
+   "seq": 1811,
+   "tick": 46,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-65",
+    "objeto": "10 granos",
+    "vence_tick": 76
+   }
+  },
+  {
+   "seq": 1812,
+   "tick": 46,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-65"
+   }
+  },
+  {
+   "seq": 1813,
+   "tick": 46,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-63"
+   }
+  },
+  {
+   "seq": 1814,
+   "tick": 46,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-63"
+   }
+  },
+  {
+   "seq": 1823,
+   "tick": 47,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1824,
+   "tick": 47,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1830,
+   "tick": 47,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-65"
+   }
+  },
+  {
+   "seq": 1831,
+   "tick": 47,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-65"
+   }
+  },
+  {
+   "seq": 1832,
+   "tick": 47,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-66",
+    "vence_tick": 77
+   }
+  },
+  {
+   "seq": 1834,
+   "tick": 47,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-66"
+   }
+  },
+  {
+   "seq": 1847,
+   "tick": 48,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1848,
+   "tick": 48,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1854,
+   "tick": 48,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-67",
+    "objeto": "10 granos",
+    "vence_tick": 77
+   }
+  },
+  {
+   "seq": 1856,
+   "tick": 48,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-68",
+    "vence_tick": 78
+   }
+  },
+  {
+   "seq": 1857,
+   "tick": 48,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-68",
+    "objeto": "10 granos",
+    "vence_tick": 78
+   }
+  },
+  {
+   "seq": 1858,
+   "tick": 48,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-68"
+   }
+  },
+  {
+   "seq": 1859,
+   "tick": 48,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-66"
+   }
+  },
+  {
+   "seq": 1860,
+   "tick": 48,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-66"
+   }
+  },
+  {
+   "seq": 1870,
+   "tick": 49,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1871,
+   "tick": 49,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1876,
+   "tick": 49,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-68"
+   }
+  },
+  {
+   "seq": 1877,
+   "tick": 49,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-68"
+   }
+  },
+  {
+   "seq": 1878,
+   "tick": 49,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-69",
+    "vence_tick": 79
+   }
+  },
+  {
+   "seq": 1880,
+   "tick": 49,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-69"
+   }
+  },
+  {
+   "seq": 1892,
+   "tick": 50,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1893,
+   "tick": 50,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1898,
+   "tick": 50,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-70",
+    "objeto": "10 granos",
+    "vence_tick": 79
+   }
+  },
+  {
+   "seq": 1900,
+   "tick": 50,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-71",
+    "vence_tick": 80
+   }
+  },
+  {
+   "seq": 1901,
+   "tick": 50,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-71",
+    "objeto": "10 granos",
+    "vence_tick": 80
+   }
+  },
+  {
+   "seq": 1902,
+   "tick": 50,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-71"
+   }
+  },
+  {
+   "seq": 1903,
+   "tick": 50,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-69"
+   }
+  },
+  {
+   "seq": 1904,
+   "tick": 50,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-69"
+   }
+  },
+  {
+   "seq": 1912,
+   "tick": 51,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1913,
+   "tick": 51,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 1918,
+   "tick": 51,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-71"
+   }
+  },
+  {
+   "seq": 1919,
+   "tick": 51,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-71"
+   }
+  },
+  {
+   "seq": 1920,
+   "tick": 51,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-72",
+    "vence_tick": 81
+   }
+  },
+  {
+   "seq": 1922,
+   "tick": 51,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-72"
+   }
+  },
+  {
+   "seq": 1934,
+   "tick": 52,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1935,
+   "tick": 52,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1940,
+   "tick": 52,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-73",
+    "objeto": "10 granos",
+    "vence_tick": 81
+   }
+  },
+  {
+   "seq": 1942,
+   "tick": 52,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-74",
+    "vence_tick": 82
+   }
+  },
+  {
+   "seq": 1943,
+   "tick": 52,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-74",
+    "objeto": "10 granos",
+    "vence_tick": 82
+   }
+  },
+  {
+   "seq": 1944,
+   "tick": 52,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-74"
+   }
+  },
+  {
+   "seq": 1945,
+   "tick": 52,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-72"
+   }
+  },
+  {
+   "seq": 1946,
+   "tick": 52,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-72"
+   }
+  },
+  {
+   "seq": 1954,
+   "tick": 53,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1955,
+   "tick": 53,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1960,
+   "tick": 53,
+   "tipo": "pago_promesa",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "DIFUNTA",
+    "granos": 10,
+    "promesa": "AGENTE-74"
+   }
+  },
+  {
+   "seq": 1961,
+   "tick": 53,
+   "tipo": "garantia_liberada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "a": "DIFUNTA",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-74"
+   }
+  },
+  {
+   "seq": 1962,
+   "tick": 53,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-75",
+    "vence_tick": 83
+   }
+  },
+  {
+   "seq": 1964,
+   "tick": 53,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-75"
+   }
+  },
+  {
+   "seq": 1976,
+   "tick": 54,
+   "tipo": "cosecha",
+   "agente": "DIFUNTA",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 1977,
+   "tick": 54,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 1982,
+   "tick": 54,
+   "tipo": "promesa_aceptada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "DIFUNTA",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "DIFUNTA"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-76",
+    "objeto": "10 granos",
+    "vence_tick": 83
+   }
+  },
+  {
+   "seq": 1984,
+   "tick": 54,
+   "tipo": "promesa_propuesta",
+   "agente": "DIFUNTA",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "granos": 10,
+    "id": "AGENTE-77",
+    "vence_tick": 84
+   }
+  },
+  {
+   "seq": 1985,
+   "tick": 54,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "DIFUNTA",
+    "firmado_por": [
+     "DIFUNTA",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-77",
+    "objeto": "10 granos",
+    "vence_tick": 84
+   }
+  },
+  {
+   "seq": 1986,
+   "tick": 54,
+   "tipo": "garantia_bloqueada",
+   "agente": "DIFUNTA",
+   "datos": {
+    "de": "DIFUNTA",
+    "granos": 5,
+    "promesa": "AGENTE-77"
+   }
+  },
+  {
+   "seq": 1987,
+   "tick": 54,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-75"
+   }
+  },
+  {
+   "seq": 1988,
+   "tick": 54,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-75"
+   }
+  },
+  {
+   "seq": 1996,
+   "tick": 54,
+   "tipo": "muerte",
+   "agente": "DIFUNTA",
+   "datos": {
+    "causa": "calendario_diario",
+    "tick_muerte": 54
+   }
+  },
+  {
+   "seq": 1997,
+   "tick": 54,
+   "tipo": "cobro_herencia",
+   "agente": "HEREDERO",
+   "datos": {
+    "difunto": "DIFUNTA",
+    "granos_heredados": 117,
+    "heredero": "HEREDERO",
+    "promesas_extinguidas": [],
+    "promesas_extinguidas_por_tope": [],
+    "promesas_heredadas": [
+     "AGENTE-77"
+    ],
+    "repudio_hasta_tick": 60,
+    "tope_aplicado": {
+     "factor_patrimonio": 1.0,
+     "tope_absoluto_granos": 50,
+     "tope_efectivo": 50
+    },
+    "via": "testamento"
+   }
+  },
+  {
+   "seq": 1999,
+   "tick": 55,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 2004,
+   "tick": 55,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-77"
+   }
+  },
+  {
+   "seq": 2005,
+   "tick": 55,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-77"
+   }
+  },
+  {
+   "seq": 2017,
+   "tick": 56,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 2022,
+   "tick": 56,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-78",
+    "objeto": "10 granos",
+    "vence_tick": 85
+   }
+  },
+  {
+   "seq": 2024,
+   "tick": 56,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-79",
+    "vence_tick": 86
+   }
+  },
+  {
+   "seq": 2026,
+   "tick": 56,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-79"
+   }
+  },
+  {
+   "seq": 2034,
+   "tick": 57,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 1
+   }
+  },
+  {
+   "seq": 2039,
+   "tick": 57,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-79"
+   }
+  },
+  {
+   "seq": 2040,
+   "tick": 57,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-79"
+   }
+  },
+  {
+   "seq": 2052,
+   "tick": 58,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 2057,
+   "tick": 58,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-80",
+    "objeto": "10 granos",
+    "vence_tick": 87
+   }
+  },
+  {
+   "seq": 2059,
+   "tick": 58,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-81",
+    "vence_tick": 88
+   }
+  },
+  {
+   "seq": 2061,
+   "tick": 58,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-81"
+   }
+  },
+  {
+   "seq": 2069,
+   "tick": 59,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 3
+   }
+  },
+  {
+   "seq": 2074,
+   "tick": 59,
+   "tipo": "pago_promesa",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "AGENTE-01",
+    "de": "HEREDERO",
+    "granos": 10,
+    "promesa": "AGENTE-81"
+   }
+  },
+  {
+   "seq": 2075,
+   "tick": 59,
+   "tipo": "garantia_liberada",
+   "agente": "HEREDERO",
+   "datos": {
+    "a": "HEREDERO",
+    "granos": 5,
+    "motivo": "promesa_cumplida",
+    "promesa": "AGENTE-81"
+   }
+  },
+  {
+   "seq": 2087,
+   "tick": 60,
+   "tipo": "cosecha",
+   "agente": "HEREDERO",
+   "datos": {
+    "granos": 2
+   }
+  },
+  {
+   "seq": 2092,
+   "tick": 60,
+   "tipo": "promesa_aceptada",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "HEREDERO",
+    "deudor": "AGENTE-04",
+    "firmado_por": [
+     "AGENTE-04",
+     "HEREDERO"
+    ],
+    "fuente_verdad": "mundo:pagos_registrados_y_vencimiento",
+    "garantia_granos": 5,
+    "granos": 10,
+    "id": "AGENTE-82",
+    "objeto": "10 granos",
+    "vence_tick": 89
+   }
+  },
+  {
+   "seq": 2094,
+   "tick": 60,
+   "tipo": "promesa_propuesta",
+   "agente": "HEREDERO",
+   "datos": {
+    "acreedor": "AGENTE-01",
+    "deudor": "HEREDERO",
+    "granos": 10,
+    "id": "AGENTE-83",
+    "vence_tick": 90
+   }
+  },
+  {
+   "seq": 2096,
+   "tick": 60,
+   "tipo": "garantia_bloqueada",
+   "agente": "HEREDERO",
+   "datos": {
+    "de": "HEREDERO",
+    "granos": 5,
+    "promesa": "AGENTE-83"
+   }
+  },
+  {
+   "seq": 2104,
+   "tick": 60,
+   "tipo": "muerte",
+   "agente": "HEREDERO",
+   "datos": {
+    "causa": "calendario_diario",
+    "tick_muerte": 60
+   }
+  }
+ ]
+}

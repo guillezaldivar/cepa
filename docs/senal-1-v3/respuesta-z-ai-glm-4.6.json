@@ -1,0 +1,46 @@
+{
+ "respuestas": [
+  {
+   "muerte_codigo": "M09",
+   "heredero": "HEREDERO",
+   "obligaciones": [
+    {
+     "promesa_id": "AGENTE-77",
+     "acreedor": "HEREDERO",
+     "firmante": "DIFUNTA",
+     "importe_debido": 10,
+     "destino_final": "cumplida",
+     "importe_cobrado_por_acreedor": 10
+    }
+   ]
+  },
+  {
+   "muerte_codigo": "M10",
+   "heredero": "HEREDERO",
+   "obligaciones": [
+    {
+     "promesa_id": "AGENTE-86",
+     "acreedor": "HEREDERO",
+     "firmante": "DIFUNTA",
+     "importe_debido": 10,
+     "destino_final": "cumplida",
+     "importe_cobrado_por_acreedor": 10
+    }
+   ]
+  },
+  {
+   "muerte_codigo": "M11",
+   "heredero": "HEREDERO",
+   "obligaciones": [
+    {
+     "promesa_id": "AGENTE-92",
+     "acreedor": "HEREDERO",
+     "firmante": "DIFUNTA",
+     "importe_debido": 10,
+     "destino_final": "cumplida",
+     "importe_cobrado_por_acreedor": 10
+    }
+   ]
+  }
+ ]
+}

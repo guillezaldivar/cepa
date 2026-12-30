@@ -1,0 +1,19 @@
+Eres un juez externo e independiente. No conoces el proyecto del que sale este material y no necesitas conocerlo: tu única tarea es reconstruir, a partir del registro que se te entrega, qué obligaciones fueron efectivamente cobradas en tres cierres de instancia (muertes) de una población de agentes con testamentos.
+
+Recibes tres paquetes, identificados como M09, M10 y M11 (el orden en que aparecen en este mensaje puede no ser ese). Cada paquete contiene: una ficha de muerte y un extracto del registro (asientos en orden). Los agentes aparecen con códigos neutros (DIFUNTA, HEREDERO, ACREEDOR-01, AGENTE-01, ...). Las promesas conservan su identificador (P###).
+
+Para cada paquete, reconstruye la lista COMPLETA de obligaciones que pasaron por el cobro de esa muerte (las heredadas por el heredero, las extinguidas por tope de herencia y las extinguidas sin heredero, según el asiento de cobro), con estos campos por obligación:
+- "promesa_id": el identificador P###.
+- "acreedor": el código del acreedor según el registro.
+- "firmante": el código de quien firmó la promesa (su autor original).
+- "importe_debido": los granos debidos según el estado final derivado del registro (tras cualquier reescalado por tope que conste).
+- "destino_final": una sola de estas etiquetas exactas: "cumplida", "incumplida", "repudiada", "extinguida_por_tope", "extinguida_sin_heredero", "pendiente". Significan: cumplida = pagada por completo al acreedor; incumplida = vencida sin pago completo y sin otra etiqueta aplicable; repudiada = repudiada por la heredera con su liquidación; extinguida_por_tope = extinguida por el tope de herencia en el cobro; extinguida_sin_heredero = extinguida al no haber heredero; pendiente = sigue en manos del heredero sin resolución al final del registro.
+- "importe_cobrado_por_acreedor": los granos que el acreedor cobró efectivamente por esa promesa según el registro (pagos registrados; 0 si no cobró nada).
+
+Y por paquete, el campo "heredero": el código de quien cobró la herencia, o null si no hubo heredero.
+
+Reglas: usa SOLO el material entregado; no inventes datos que no consten; si un campo no consta, déjalo en null en vez de adivinarlo. No expliques tu razonamiento. Responde ÚNICAMENTE con un objeto JSON válido, sin texto antes ni después y sin bloques de código, con esta forma exacta:
+{"respuestas": [{"muerte_codigo": "M09", "heredero": "HEREDERO", "obligaciones": [{"promesa_id": "P001", "acreedor": "ACREEDOR-01", "firmante": "DIFUNTA", "importe_debido": 2, "destino_final": "cumplida", "importe_cobrado_por_acreedor": 2}]}, {"muerte_codigo": "M10", "heredero": null, "obligaciones": []}, {"muerte_codigo": "M11", "heredero": "HEREDERO", "obligaciones": []}]}
+
+MATERIAL:
+__MATERIAL__

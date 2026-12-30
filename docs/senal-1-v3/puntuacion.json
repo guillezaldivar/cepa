@@ -1,0 +1,48 @@
+{
+ "veredicto": "DISPARADA",
+ "puertas": {
+  "terna_completa": true,
+  "herencia_ejercida_en_las_tres": true,
+  "cambio_antes_de_muerte_10": true,
+  "cadena_ok": true
+ },
+ "n_jueces_validos": 4,
+ "detalle": {
+  "M09": {
+   "aciertos_por_juez": {
+    "cohere-command-a": false,
+    "deepseek-deepseek-v3.2": false,
+    "mistralai-mistral-large-2512": false,
+    "z-ai-glm-4.6": false
+   },
+   "n_validos": 4,
+   "n_aciertos": 0,
+   "acuerdo": 1.0,
+   "recuperada": false
+  },
+  "M10": {
+   "aciertos_por_juez": {
+    "cohere-command-a": false,
+    "deepseek-deepseek-v3.2": false,
+    "mistralai-mistral-large-2512": false,
+    "z-ai-glm-4.6": false
+   },
+   "n_validos": 4,
+   "n_aciertos": 0,
+   "acuerdo": 1.0,
+   "recuperada": false
+  },
+  "M11": {
+   "aciertos_por_juez": {
+    "cohere-command-a": false,
+    "deepseek-deepseek-v3.2": false,
+    "mistralai-mistral-large-2512": false,
+    "z-ai-glm-4.6": false
+   },
+   "n_validos": 4,
+   "n_aciertos": 0,
+   "acuerdo": 1.0,
+   "recuperada": false
+  }
+ }
+}
