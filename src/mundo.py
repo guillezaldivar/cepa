@@ -1,6 +1,6 @@
 # © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Mundo determinista reducido de Cepa Fase 1 (patron reutilizado de las piezas de
-# Colmena: determinismo por semilla; sin datos de Colmena).
+# Mundo determinista reducido de Cepa Fase 1 (determinismo por semilla;
+# sin datos externos al proyecto).
 # La verdad de terreno es computable: conservacion de granos + vencimientos.
 import hashlib
 
