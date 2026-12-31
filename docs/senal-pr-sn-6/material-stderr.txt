@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\guill\cepa-senal-nueva-6\preparar_material_corrida_g2.py", line 202, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\guill\cepa-senal-nueva-6\preparar_material_corrida_g2.py", line 104, in main
+    assert not viol, "violaciones G2 en la sombra: %s" % viol[:5]
+           ^^^^^^^^
+AssertionError: violaciones G2 en la sombra: ['G2.4 restante mal congelado en P8']

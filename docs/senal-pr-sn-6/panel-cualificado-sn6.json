@@ -1,0 +1,227 @@
+{
+ "instrumento": "PR-SN-6",
+ "fase": "cualificacion",
+ "cualificados_3_de_3_en_orden_de_escalera": [
+  "deepseek/deepseek-v3.2",
+  "mistralai/mistral-large-2512",
+  "z-ai/glm-4.6",
+  "cohere/command-a",
+  "qwen/qwen3-235b-a22b-2507",
+  "amazon/nova-pro-v1",
+  "google/gemma-3-27b-it",
+  "openai/gpt-oss-120b"
+ ],
+ "cualificados_total": 8,
+ "detalle": {
+  "deepseek/deepseek-v3.2": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "mistralai/mistral-large-2512": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "meta-llama/llama-4-maverick": "sin respuesta de control válida",
+  "z-ai/glm-4.6": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "cohere/command-a": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "qwen/qwen3-235b-a22b-2507": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "amazon/nova-pro-v1": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "google/gemma-3-27b-it": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  },
+  "meta-llama/llama-4-scout": "sin respuesta de control válida",
+  "openai/gpt-oss-120b": {
+   "aciertos": 3,
+   "por_muerte": {
+    "M09": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M10": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    },
+    "M11": {
+     "bandeja_ok": true,
+     "asumidas_ok": true,
+     "entregadas_ok": true,
+     "acierto": true,
+     "motivos": []
+    }
+   }
+  }
+ }
+}

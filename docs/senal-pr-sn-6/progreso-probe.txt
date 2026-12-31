@@ -1,0 +1,13 @@
+escena 1: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 2: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 3: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 4: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 5: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 6: VALIDA intento 1 P=0 A=0 E=0 F=0 D=0
+escena 7: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 8: VALIDA intento 1 P=1 A=0 E=0 F=0 D=0
+escena 9: VALIDA intento 1 P=1 A=0 E=0 F=0 D=0
+escena 10: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 11: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+escena 12: VALIDA intento 1 P=1 A=1 E=1 F=1 D=0
+FIN: SUPERA_PUERTA

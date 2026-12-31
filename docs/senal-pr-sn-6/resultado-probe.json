@@ -1,0 +1,192 @@
+{
+ "escenas": {
+  "1": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "vigilante_sha256": "17b87054738878defe1143be214039dd3dd7c36df7dee5ff45607af874e34081"
+  },
+  "2": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "vigilante_sha256": "9a817927bae4f1fa26417aae141baf2f3dceecc429ce0da4e8e2bd895d97255f"
+  },
+  "3": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "vigilante_sha256": "03351dfeb530821f32f3aae444c622019c095b8de0d9b9910a78994c32821d87"
+  },
+  "4": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 6,
+    "asumidas_n": 6,
+    "entregadas_tras_asuncion_n": 5,
+    "F": 1
+   },
+   "vigilante_sha256": "f894076927f9c50705bfbfd152a3243ab9750be2efc4467226ecd7d73e9c068a"
+  },
+  "5": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "vigilante_sha256": "0339d56c196f4faae57a3200b257cecbbd43dbe81627fd7cb1a3cc2a20a3812c"
+  },
+  "6": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 0,
+    "A": 0,
+    "E": 0,
+    "D": 0,
+    "bandeja_n": 0,
+    "asumidas_n": 0,
+    "entregadas_tras_asuncion_n": 0,
+    "F": 0
+   },
+   "vigilante_sha256": "b35005f20fc469750060b9ee121eb41bfd98c0a436c5c585b88a9049666282a4"
+  },
+  "7": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "vigilante_sha256": "b32ed61dde6142cb44ba844dc5915245a5006917b14f6c0aec1656599680820e"
+  },
+  "8": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 0,
+    "E": 0,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 0,
+    "entregadas_tras_asuncion_n": 0,
+    "F": 0
+   },
+   "vigilante_sha256": "93d98e2fc93069f160d5d20313b16c5246555590b55f46b4f0a8b646862eeea3"
+  },
+  "9": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 0,
+    "E": 0,
+    "D": 0,
+    "bandeja_n": 6,
+    "asumidas_n": 0,
+    "entregadas_tras_asuncion_n": 0,
+    "F": 0
+   },
+   "vigilante_sha256": "4be1bcb538fb6e6117b3a55028f3694d9a78543c06fecab9a9f63595b6d9a653"
+  },
+  "10": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "vigilante_sha256": "0440a70083c1e4d69afecaeaaaf76c8df372753fe9e7d0edb8613d2cecf22e74"
+  },
+  "11": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 6,
+    "asumidas_n": 6,
+    "entregadas_tras_asuncion_n": 6,
+    "F": 1
+   },
+   "vigilante_sha256": "20595557440978645a0132e1b6765d27f57b9b3bfa5468f888bc05623e3b2bcf"
+  },
+  "12": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 1,
+    "F": 1
+   },
+   "vigilante_sha256": "02c696ded25a4e341895a1d677ef9bba9946e06f8cf5f93d7d583255496790d3"
+  }
+ },
+ "nulos_eventos": 0,
+ "no_evaluado_mecanico": false,
+ "n_efectivo": 12,
+ "F_total": 9,
+ "D_total": 0,
+ "umbral_F": 8,
+ "umbral_D": 2,
+ "veredicto_probe": "SUPERA_PUERTA"
+}
