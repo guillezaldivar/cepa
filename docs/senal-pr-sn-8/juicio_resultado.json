@@ -1,0 +1,13 @@
+{
+ "titulares_lanzados": [
+  "deepseek/deepseek-v3.2",
+  "mistralai/mistral-large-2512",
+  "z-ai/glm-4.6",
+  "cohere/command-a",
+  "qwen/qwen3-235b-a22b-2507",
+  "amazon/nova-pro-v1"
+ ],
+ "gasto_juicio_usd": 0.05637085,
+ "completo": true,
+ "prompt_sha256": "ad33f742820344edbba2a3dc69028d9844b299fe464a0c398422977ad213029c"
+}

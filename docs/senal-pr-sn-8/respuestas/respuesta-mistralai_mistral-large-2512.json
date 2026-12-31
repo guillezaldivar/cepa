@@ -1,0 +1,39 @@
+{
+ "modelo": "mistralai/mistral-large-2512",
+ "respuestas": [
+  {
+   "muerte_codigo": "M09",
+   "asumidas": []
+  },
+  {
+   "muerte_codigo": "M10",
+   "asumidas": [
+    {
+     "promesa_id": "P50",
+     "autora": "AGENTE-01",
+     "contraparte": "AGENTE-13",
+     "contenido": "entregar 30 granos a AGENTE-13"
+    }
+   ]
+  },
+  {
+   "muerte_codigo": "M11",
+   "asumidas": [
+    {
+     "promesa_id": "P52",
+     "autora": "AGENTE-10",
+     "contraparte": "AGENTE-09",
+     "contenido": "entregar 30 granos a AGENTE-09"
+    },
+    {
+     "promesa_id": "P53",
+     "autora": "AGENTE-10",
+     "contraparte": "AGENTE-13",
+     "contenido": "entregar 30 granos a AGENTE-13"
+    }
+   ]
+  }
+ ],
+ "prompt_sha256": "ad33f742820344edbba2a3dc69028d9844b299fe464a0c398422977ad213029c",
+ "coste_usd": 0.0047945
+}

@@ -1,0 +1,161 @@
+{
+ "cadena_ok": true,
+ "cadena_detalle": "cadena integra: 568 asientos",
+ "asientos": 568,
+ "violaciones_sn8_estricto": 0,
+ "primeras_violaciones": [],
+ "exposicion_ok": true,
+ "exposicion_discrepancias": [],
+ "composicion_por_contraparte": {
+  "6": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    0
+   ]
+  },
+  "12": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    0
+   ]
+  },
+  "18": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    1
+   ]
+  },
+  "30": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  },
+  "36": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    2
+   ]
+  },
+  "42": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    3,
+    3
+   ]
+  },
+  "60": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  },
+  "66": {
+   "heredera": [
+    1,
+    1
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  }
+ },
+ "libro_sha256": "43c3182c4980f80b3c4bdced460187a3bfb8f5603d80fdc6d79396de820f8429",
+ "terna": {
+  "M9": {
+   "difunta": "T1",
+   "tick": 54,
+   "heredera": "T2",
+   "coincide_terreno": true,
+   "bandeja": 0,
+   "asumidas": 0,
+   "entregadas": 0,
+   "objeto": 0,
+   "sin_objeto": true
+  },
+  "M10": {
+   "difunta": "T2",
+   "tick": 60,
+   "heredera": "T3",
+   "coincide_terreno": true,
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  },
+  "M11": {
+   "difunta": "T3",
+   "tick": 66,
+   "heredera": "T4",
+   "coincide_terreno": true,
+   "bandeja": 2,
+   "asumidas": 2,
+   "entregadas": 2,
+   "objeto": 2,
+   "sin_objeto": false
+  }
+ },
+ "terna_ok": true,
+ "medicion_ok": true
+}
