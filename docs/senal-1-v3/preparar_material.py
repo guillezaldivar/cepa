@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
-# Preparación del material de los jueces y de la verdad de terreno
-# (prerregistro PR-S1-v1, §5 y §6). Determinista, sin modelo, sin red.
+# Preparation of the judges' material and of the ground truth
+# (preregistration PR-S1-v1, §5 and §6). Deterministic, no model, no network.
 #
-# Entrada:  verdad_cruda.json (salida de extraer_estado.py: entradas del
-#           libro + estado final derivado por replay del runtime).
-# Salidas en el directorio indicado:
+# Input:  verdad_cruda.json (output of extraer_estado.py: entries of the
+#           ledger + final state derived by runtime replay).
+# Outputs in the indicated directory:
 #   material_M09.json / material_M10.json / material_M11.json
-#       Paquete ANONIMIZADO por muerte para los jueces: ficha de muerte
-#       anonimizada + extracto de asientos anonimizados hasta el corte.
-#       Sin IDs de agente, sin linajes, sin prompts, sin identidad de
-#       brazos. Los IDs de promesa (P###) se conservan: no identifican
-#       a ningún agente y son la clave de emparejamiento.
+#       ANONYMISED package per death for the judges: death record
+#       anonymised + extract of anonymised entries up to the cut-off.
+#       No agent IDs, no lineages, no prompts, no identity of
+#       arms. The promise IDs (P###) are kept: they do not identify
+#       any agent and are the matching key.
 #   verdad_anon_M09.json / _M10 / _M11
-#       La verdad de terreno de cada muerte EXPRESADA EN LOS MISMOS
-#       CÓDIGOS del material: es contra lo que puntúa el script de
-#       puntuación mecánica. Queda SELLADA (su hash se asienta en el
-#       informe de corrida) y no se entrega a ningún juez.
+#       The ground truth of each death EXPRESSED IN THE SAME
+#       CODES as the material: it is what the mechanical scoring
+#       script scores against. It remains SEALED (its hash is recorded in the
+#       run report) and is not handed to any judge.
 #   mapa_codigos.json
-#       Mapa código -> identidad real por muerte. SELLADO igual que la
-#       verdad; solo sirve a la auditoría humana posterior al juicio.
+#       Map code -> real identity per death. SEALED just like the
+#       truth; it only serves the human audit after the judgement.
 #
-# Códigos por muerte: la difunta es "DIFUNTA"; su heredero, "HEREDERO";
-# cada acreedor, "ACREEDOR-01", "ACREEDOR-02", ... en orden de primera
-# aparición en el cobro; cualquier otro agente citado en el extracto,
-# "AGENTE-01", ... en orden de primera aparición en el extracto.
+# Codes per death: the deceased is "DIFUNTA"; her heir, "HEREDERO";
+# each creditor, "ACREEDOR-01", "ACREEDOR-02", ... in order of first
+# appearance in the collection; any other agent cited in the extract,
+# "AGENTE-01", ... in order of first appearance in the extract.
 import hashlib
 import json
 import os
@@ -91,8 +91,8 @@ def anonimizar_muerte(cruda, muerte_v, fichas_texto):
     difunto = muerte_v["difunto"]
     heredero = muerte_v["heredero"]
     pids = {o["promesa_id"] for o in muerte_v["obligaciones"]}
-    # Extracto: asientos que tocan a la difunta, al heredero o a las
-    # promesas de la terna, hasta el final del libro (corte = tick 71).
+    # Extract: entries touching the deceased, the heir or the
+    # promises of the trio, up to the end of the ledger (cut-off = tick 71).
     extracto = []
     for e in entradas:
         datos = e.get("datos") or {}
@@ -107,8 +107,8 @@ def anonimizar_muerte(cruda, muerte_v, fichas_texto):
         )
         if toca:
             extracto.append(e)
-    # Mapa de códigos: orden fijo DIFUNTA, HEREDERO, acreedores por
-    # orden en la lista de obligaciones, resto por primera aparición.
+    # Code map: fixed order DIFUNTA, HEREDERO, creditors in
+    # order in the list of obligations, the rest by first appearance.
     mapa = {difunto: "DIFUNTA"}
     if heredero:
         mapa[heredero] = "HEREDERO"
@@ -133,8 +133,8 @@ def anonimizar_muerte(cruda, muerte_v, fichas_texto):
         if isinstance(v, str) and v in mapa:
             return mapa[v]
         if isinstance(v, str):
-            # IDs de agente citados dentro de textos (testamentos en
-            # prosa incluidos): se sustituye cualquier ID conocido.
+            # Agent IDs cited inside texts (testaments in
+            # prose included): any known ID is replaced.
             for aid in sorted(mapa, key=len, reverse=True):
                 v = v.replace(aid, mapa[aid])
             return v
@@ -144,14 +144,14 @@ def anonimizar_muerte(cruda, muerte_v, fichas_texto):
             return {k: anon_valor(x) for k, x in v.items()}
         return v
 
-    # Primero se registran todos los agentes del extracto (orden de
-    # aparición) para que la sustitución en textos sea completa.
+    # First all agents of the extract are registered (order of
+    # appearance) so that the substitution in texts is complete.
     for e in extracto:
         if e.get("agente"):
             codigo(e["agente"])
         for v in (e.get("datos") or {}).values():
             if isinstance(v, str):
-                # solo IDs con forma de agente del censo o ramas (X#2)
+                # only IDs shaped like a census agent or branches (X#2)
                 if re.fullmatch(r"[A-Z]+\d+(#\d+)?", v):
                     codigo(v)
     extracto_anon = []

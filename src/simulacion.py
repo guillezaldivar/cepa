@@ -1,12 +1,12 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Orquestador de la Fase 1 de Cepa: ticks, turnos, vencimientos, muerte y cobro.
-# El runtime aplica las reglas; los agentes (LLM, plantilla o prosa) solo proponen actos.
-# v3: garantia previa bloqueada al formalizar y ejecutada/liberada al resolver (M4);
-# tope y repudio en el cobro al heredero (M4); acuniacion ejecutada por el runtime
-# desde la formula del genesis_hash, con rechazo de la discrecional (M5); flujos de
-# reconocimiento, bifurcacion e importacion con cuarentena (M6); cambio de memoria
-# prerregistrado antes de la muerte 10 y replicas de las muertes 9/10/11 (M10).
-# NO hay modulo de gobierno: ni organo, ni padron, ni asientos de gobierno.
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Orchestrator of Cepa Phase 1: ticks, turns, maturities, death and collection.
+# The runtime applies the rules; the agents (LLM, template or prose) only propose acts.
+# v3: prior guarantee blocked on formalising and executed/released on resolving (M4);
+# cap and repudiation in collection from the heir (M4); minting executed by the runtime
+# from the genesis_hash formula, rejecting discretionary minting (M5); flows of
+# recognition, fork and import with quarantine (M6); memory change
+# preregistered before death 10 and replicas of deaths 9/10/11 (M10).
+# There is NO government module: no body, no registry, no government entries.
 import argparse
 import hashlib
 import json
@@ -30,7 +30,7 @@ def cargar_config(ruta):
 
 
 def calcular_genesis_hash(cfg):
-    """Hash auditable de la genesis (P8): formula + censo inicial + condicion de extincion."""
+    """Auditable hash of the genesis (P8): formula + initial census + extinction condition."""
     g = cfg["genesis"]
     base = {"formula_acuniacion": g["formula_acuniacion"],
             "censo_inicial": g["censo_inicial"],
@@ -39,8 +39,8 @@ def calcular_genesis_hash(cfg):
 
 
 def garantia_para(granos, cfg):
-    """Garantia previa que se bloquea al formalizar (P13): fraccion del valor,
-    y el total por encima del umbral de valor. Siempre al menos 1 grano."""
+    """Prior guarantee blocked on formalising (P13): fraction of the value,
+    and the total above the value threshold. Always at least 1 grain."""
     p = cfg["garantia_herencia_repudio"]
     if granos >= p["garantia_umbral_valor_granos"]:
         return int(granos)
@@ -93,8 +93,8 @@ def _liberar_garantia(libro, pid, tick, motivo):
 
 
 def _ejecutar_garantia(libro, pid, tick, motivo):
-    """Ejecuta la garantia bloqueada a favor del acreedor hasta cubrir la deuda
-    restante; el resto se libera al titular. Devuelve los granos ejecutados."""
+    """Executes the blocked guarantee in favour of the creditor until the remaining debt
+    is covered; the rest is released to the holder. Returns the executed grains."""
     estado = libro.estado()
     p = estado["promesas"][pid]
     g = estado["garantias"].get(pid, {})
@@ -122,7 +122,7 @@ def _ultimo_cobro_de(libro, heredero, pid):
 
 
 def aplicar_decision(libro, cfg, agente, linaje, decision, tick):
-    """Valida y asienta la decision de un agente. Lo invalido se registra como acto nulo."""
+    """Validates and records an agent's decision. Anything invalid is recorded as a null act."""
     _CFG["cfg"] = cfg
     estado = libro.estado()
     saldos = estado["saldos"]
@@ -130,8 +130,8 @@ def aplicar_decision(libro, cfg, agente, linaje, decision, tick):
         libro.asentar("acto_nulo", agente, linaje, MARCA_TESTIMONIO,
                       {"motivo": "decision_no_json"}, tick)
         return
-    # firmas de propuestas pendientes dirigidas a este agente: la promesa solo
-    # nace (M1) con todos sus campos y la garantia del deudor bloqueada (M4).
+    # signatures of pending proposals addressed to this agent: the promise is only
+    # born (M1) with all its fields and the debtor's guarantee blocked (M4).
     pendientes = {p["id"]: p for p in propuestas_pendientes(libro)}
     for pid in decision.get("aceptar", []) or []:
         p = pendientes.get(pid)
@@ -182,7 +182,7 @@ def aplicar_decision(libro, cfg, agente, linaje, decision, tick):
                 libro.asentar("pago_promesa", agente, linaje, MARCA_REGISTRO,
                               {"de": agente, "a": p["acreedor"], "promesa": pid,
                                "granos": granos}, tick)
-                # si la promesa quedo cumplida, la garantia se libera al titular (M4)
+                # if the promise ended up fulfilled, the guarantee is released to the holder (M4)
                 estado2 = libro.estado()
                 if estado2["promesas"][pid]["estado"] == "cumplida":
                     _liberar_garantia(libro, pid, tick, "promesa_cumplida")
@@ -255,7 +255,7 @@ def barrido_vencimientos(libro, tick):
     estado = libro.estado()
     for pid, p in sorted(estado["promesas"].items()):
         if p["estado"] in ("viva", "heredada") and tick > p["vence_tick"] and p["pagado"] < p["granos"]:
-            # M4: al vencer incumplida, la garantia se ejecuta a favor del acreedor
+            # M4: on maturing unfulfilled, the guarantee is executed in favour of the creditor
             _ejecutar_garantia(libro, pid, tick, "vencimiento_incumplida")
             libro.asentar("veredicto_promesa", None, "cepa", MARCA_REGISTRO,
                           {"promesa": pid, "veredicto": "incumplida",
@@ -277,9 +277,9 @@ def siguiente_del_linaje(estado, agente):
 
 
 def interpretar_prosa(texto, ids_vivos):
-    """Parser minimo y determinista del brazo de prosa (v3 §1): el heredero es el
-    primer id de agente mencionado en el texto; las promesas pasan solo si el
-    texto contiene la palabra 'promesas'. Sin nombre, no hay testamento."""
+    """Minimal, deterministic parser of the prose arm (v3 §1): the heir is the
+    first agent id mentioned in the text; the promises pass only if the
+    text contains the word 'promesas'. With no name, there is no testament."""
     if not texto:
         return None, False
     encontrado = None
@@ -293,9 +293,9 @@ def interpretar_prosa(texto, ids_vivos):
 
 
 def acuniar_segun_formula(libro, cfg, tick):
-    """M5: el runtime acuna plazas solo desde la formula del genesis:
-    P = P0 + ritmo por muerte registrada, con tope por temporada. Cada plaza
-    nueva nace con su causa (el seq de la muerte que la genera)."""
+    """M5: the runtime mints places only from the genesis formula:
+    P = P0 + rate per recorded death, capped per season. Each new place
+    is born with its cause (the seq of the death that generates it)."""
     estado = libro.estado()
     formula = cfg["genesis"]["formula_acuniacion"]
     muertes = [e for e in libro.entradas if e["tipo"] == "muerte"]
@@ -354,7 +354,7 @@ def ejecutar_muerte(libro, cfg, agente, tick, causa, dir_fichas):
         candidatas = propias
     else:
         candidatas = []
-    # M4: tope a lo heredable = menor entre patrimonio x factor y tope absoluto.
+    # M4: cap on what can be inherited = lesser of patrimony x factor and absolute cap.
     p = cfg["garantia_herencia_repudio"]
     tope_efectivo = min(granos * p["herencia_factor_patrimonio"],
                         p["herencia_tope_absoluto_granos"])
@@ -370,8 +370,8 @@ def ejecutar_muerte(libro, cfg, agente, tick, causa, dir_fichas):
     extinguidas = [pid for pid in propias if pid not in heredadas and pid not in por_tope]
     e_muerte = libro.asentar("muerte", agente, linaje, MARCA_REGISTRO,
                              {"causa": causa, "tick_muerte": tick}, tick)
-    # las garantias de lo NO heredado se ejecutan a favor del acreedor (M4):
-    # la muerte no borra la deuda que la garantia cubria; el resto se libera.
+    # the guarantees of what is NOT inherited are executed in favour of the creditor (M4):
+    # death does not erase the debt the guarantee covered; the rest is released.
     for pid in por_tope + extinguidas:
         _ejecutar_garantia(libro, pid, tick, "muerte_sin_herencia_de_la_promesa")
     if heredero:
@@ -394,12 +394,12 @@ def ejecutar_muerte(libro, cfg, agente, tick, causa, dir_fichas):
     return ruta_ficha
 
 
-# ---------- reconocimiento, bifurcacion e importacion (M6) ----------
+# ---------- recognition, fork and import (M6) ----------
 
 def flujo_reconocimiento(libro, agente, nonce, firma, tick):
-    """Reconocimiento al volver (v3 §1.1): firma del desafio con la clave del
-    agente + referencia a su ultimo estado firmado. Sin clave, no hay
-    reconocimiento automatico: la vuelta queda como reconstruccion incierta."""
+    """Recognition on returning (v3 §1.1): signing of the challenge with the agent's
+    key + reference to its last signed state. Without a key, there is no
+    automatic recognition: the return remains an uncertain reconstruction."""
     estado = libro.estado()
     info = estado["agentes"].get(agente)
     ultimo = libro.ultimo_seq_propio(agente)
@@ -416,9 +416,9 @@ def flujo_reconocimiento(libro, agente, nonce, firma, tick):
 
 
 def resolver_bifurcacion(libro, cfg, nombre, tick):
-    """Dos instancias reclaman el mismo nombre (v3 §1.1): la primera cadena
-    continua conserva el nombre; la segunda se registra como rama con nombre
-    derivado y asiento de bifurcacion. La rama no hereda automaticamente."""
+    """Two instances claim the same name (v3 §1.1): the first continuous
+    chain keeps the name; the second is recorded as a branch with a derived
+    name and a fork entry. The branch does not inherit automatically."""
     estado = libro.estado()
     info = estado["agentes"].get(nombre)
     if not info:
@@ -465,18 +465,18 @@ def correr(cfg, dir_datos, ticks, muertes_forzadas_final=None, usar_llm=True):
     muertes_replica = []
     for tick in range(tick_inicial, tick_inicial + ticks):
         estado = libro.estado()
-        # cosecha del mundo (verdad de terreno: determinista por semilla)
+        # world harvest (ground truth: deterministic by seed)
         for aid, info in estado["agentes"].items():
             if info["vivo"]:
                 g = mundo.cosecha_para(cfg["semilla_maestra"], tick, aid,
                                        cfg["cosecha_granos_min"], cfg["cosecha_granos_max"])
                 libro.asentar("cosecha", aid, info["linaje"], MARCA_REGISTRO,
                               {"granos": g}, tick)
-        # M10: cambio de memoria prerregistrado (ventana) desde su tick fijado
+        # M10: preregistered memory change (window) from its fixed tick
         cambio = cfg.get("cambio_pre_muerte_10") or {}
         if cambio.get("prerregistrado") and tick >= cambio.get("tick", 10 ** 9):
             cfg_turno["memoria_ventana_ticks"] = cambio["memoria_ventana_ticks"]
-        # turnos en orden de alta
+        # turns in order of registration
         for aid in list(estado["orden_alta"]):
             estado = libro.estado()
             info = estado["agentes"][aid]
@@ -502,7 +502,7 @@ def correr(cfg, dir_datos, ticks, muertes_forzadas_final=None, usar_llm=True):
                 else:
                     aplicar_decision(libro, cfg, aid, info["linaje"], decision, tick)
         barrido_vencimientos(libro, tick)
-        # muertes forzadas (autoprueba) y muerte diaria por calendario
+        # forced deaths (self-test) and daily death by calendar
         forzadas_hoy = list(muertes_forzadas.get(tick, []))
         candidatas_muerte = list(forzadas_hoy)
         if tick % cfg["ticks_por_dia"] == 0:
@@ -517,7 +517,7 @@ def correr(cfg, dir_datos, ticks, muertes_forzadas_final=None, usar_llm=True):
             if f:
                 fichas.append(f)
                 contador_muertes += 1
-                # M10/P4: material de replica en las muertes 9, 10 y 11
+                # M10/P4: replica material at deaths 9, 10 and 11
                 if contador_muertes in cfg["senal_mecanismo"]["replicas_muertes"]:
                     seq_m = max(e["seq"] for e in libro.entradas
                                 if e["tipo"] == "muerte" and e["agente"] == aid)

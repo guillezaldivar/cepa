@@ -1,19 +1,19 @@
-# © 2026 Guillermo Zaldívar — Proyecto Cepa Pública. Todos los derechos reservados.
-# Autoprueba de PEDIR AL LABORATORIO v1 (diseno en
-# DISENO-PETICIONES-LAB-v1.md de esta carpeta; BORRADOR PENDIENTE
-# DE REVISION DE EVE):
-#   - pedir_al_laboratorio asentado con identidad propia
-#     (peticion_id = hash del asiento) y su derivacion por
-#     replay en la lista de la piedra;
-#   - nulos honestos: texto vacio, texto excedido (P21),
-#     cupo P20 PROVISIONAL, regimen de creacion apagado;
-#   - el despacho por la via unica de la caja;
-#   - la via de vuelta: el fichero peticiones-lab-vuelta.json
-#     se lee y la fase, con el regimen apagado, no pregunta ni
-#     rompe nada;
-#   - cadena integra y replay con hash_estado identico tras
-#     recargar el libro desde el JSONL.
-# Libros de LABORATORIO; ningun proceso vivo al cerrar.
+# © 2026 Guillermo Zaldívar — Cepa Pública Project. All rights reserved.
+# Self-test of ASK THE LABORATORY v1 (design in
+# DISENO-PETICIONES-LAB-v1.md in this folder; DRAFT PENDING
+# EVE'S REVIEW):
+#   - pedir_al_laboratorio recorded with its own identity
+#     (peticion_id = hash of the entry) and its derivation by
+#     replay in the stone list;
+#   - honest nulls: empty text, exceeded text (P21),
+#     P20 quota PROVISIONAL, creation regime off;
+#   - dispatch via the box's single route;
+#   - the return route: the peticiones-lab-vuelta.json file
+#     is read and the phase, with the regime off, neither asks nor
+#     breaks anything;
+#   - intact chain and replay with identical hash_estado after
+#     reloading the ledger from the JSONL.
+# LABORATORY ledgers; no live process on closing.
 import json
 import os
 import sys
@@ -82,7 +82,7 @@ def main():
           and pets[0]["por"] == "L2"
           and pets[0]["texto"] == texto1, pets)
 
-    # Nulos honestos
+    # Honest nulls
     e_vacio = pd.pedir_al_laboratorio(libro, cfg, "L2", "   ", 3)
     check("nulo_texto_vacio", es_nulo(e_vacio, "contenido_vacio"),
           e_vacio["datos"])
@@ -92,7 +92,7 @@ def main():
           es_nulo(e_largo, "peticion_excede_tamano"),
           e_largo["datos"])
 
-    # Cupo P20 PROVISIONAL = 3: dos mas de L2 entran, la cuarta no
+    # P20 quota PROVISIONAL = 3: two more from L2 get in, the fourth does not
     e2 = pd.pedir_al_laboratorio(libro, cfg, "L2",
                                  "Segunda peticion de L2.", 4)
     e3 = pd.pedir_al_laboratorio(libro, cfg, "L2",
@@ -105,13 +105,13 @@ def main():
     check("cupo_p20_cuarta_nula",
           es_nulo(e4, "ritmo_peticiones_lab_excedido"),
           e4["datos"])
-    # El cupo es por agente: L1 aun puede pedir
+    # The quota is per agent: L1 can still ask
     e_l1 = pd.pedir_al_laboratorio(libro, cfg, "L1",
                                    "Peticion de L1.", 4)
     check("cupo_es_por_agente",
           e_l1["tipo"] == "peticion_laboratorio")
 
-    # Regimen de creacion apagado
+    # Creation regime off
     cfg_off = cargar_cfg(piedra_creacion=False)
     libro_off = nuevo_libro("apagado", cfg_off)
     e_off = pd.pedir_al_laboratorio(libro_off, cfg_off, "L1",
@@ -119,7 +119,7 @@ def main():
     check("apagado_creacion_no_activa",
           es_nulo(e_off, "creacion_no_activa"), e_off["datos"])
 
-    # Despacho por la via unica de la caja
+    # Dispatch via the box's single route
     res, _ = acaja.aplicar_decision_caja(
         libro, cfg, "L3",
         {"accion": "pedir_al_laboratorio",
@@ -127,7 +127,7 @@ def main():
     check("despacho_caja",
           res["actos"][0]["tipo"] == "peticion_laboratorio", res)
 
-    # Via de vuelta: el fichero se lee; sin fichero, lista vacia
+    # Return route: the file is read; with no file, empty list
     ruta_vuelta = aplaza._RUTA_PETICIONES_LAB_VUELTA
     if os.path.exists(ruta_vuelta):
         os.remove(ruta_vuelta)
@@ -146,11 +146,11 @@ def main():
           and vuelta[0]["peticion_id"] == e1["hash"]
           and vuelta[0]["estado"] == "recibida", vuelta)
     os.remove(ruta_vuelta)
-    # La fase con el regimen apagado no pregunta ni rompe el turno
+    # The phase with the regime off neither asks nor breaks the turn
     aplaza._fase_peticion_laboratorio(libro_off, cfg_off, "L1", 5)
     check("fase_apagada_silenciosa", True)
 
-    # Cadena y replay
+    # Chain and replay
     ok_cadena, _ = libro.verificar_cadena()
     check("cadena_integra", ok_cadena)
     h1 = libro.hash_estado()

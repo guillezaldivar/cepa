@@ -1,42 +1,42 @@
-# Ancla de la Allowlist del Paquete A — v12 (con firma DETACHED en fichero gemelo)
+# Anchor of the Package A Allowlist — v12 (with DETACHED signature in a twin file)
 
-*Pieza separada del Paquete A, creada en la pasada de cascada F1 del conjunto final corregido (fundador, 2026-12-29). Sustituye al Ancla v11, que queda superada y no se muta — y se declara expresamente: **la v11 NO se firma: se supersede sin firmar**, como antes la v10 —. Esta v12 es el ancla OPERATIVA de la allowlist v17, regenerada en la cascada de esta pasada — la decisión pasa a la v17 con el cuerpo de la v16 y las dos referencias del Faro regeneradas, el registro a la forma v11, la nota a la v17, la checklist a la v20, el procedimiento a la v13 saneada y El Faro a la v76, derivada de la v75 sin mutarla por la corrección de la frase de las dos custodias de su línea 121 (línea F1 de la auditoría de independencia Eve/Ebe), por orden expresa del fundador del 2026-12-29 (~19:16) —, nombra a su gemelo en su forma exacta en todas sus sedes, y recoge el mismo orden del paso final del veredicto de Eve a la ADENDA 7: el gemelo firmado NO se publica antes de su confirmación — la publicación de esta ancla ocurre solo tras la confirmación de Eve en el paso 0-final, bajo la excepción redefinida (publicar el ancla tras su confirmación y antes del anuncio) —. **Estado: PREPARADA, SIN FIRMAR. Su firma es el paso 0 del acto, en el PC del fundador.***
+*Separate piece of Package A, created in the F1 cascade pass of the corrected final set (founder, 2026-12-29). It replaces Anchor v11, which stands superseded and is not mutated — and it is expressly declared: **v11 is NOT signed: it is superseded unsigned**, as v10 was before it —. This v12 is the OPERATIVE anchor of allowlist v17, regenerated in the cascade of this pass — the decision moves to v17 with the body of v16 and the two regenerated references to El Faro, the record to form v11, the note to v17, the checklist to v20, the procedure to the sanitised v13 and El Faro to v76, derived from v75 without mutating it by the correction of the two-custodies sentence in its line 121 (line F1 of the Eve/Ebe independence audit), by express order of the founder of 2026-12-29 (~19:16) —, it names its twin in its exact form in all its venues, and it carries the same order from the final step of Eve's verdict to ADDENDUM 7: the signed twin is NOT published before her confirmation — publication of this anchor occurs only after Eve's confirmation in step 0-final, under the redefined exception (publish the anchor after her confirmation and before the announcement) —. **Status: PREPARED, UNSIGNED. Its signature is step 0 of the act, on the founder's PC.***
 
-## Qué es esta pieza
+## What this piece is
 
-- Es la **sede única y nombrada del hash de la allowlist** vigente del Paquete A (`allowlist-hashes-v17.md`). Fuera de ella no hay otra sede: ningún documento congelado — ni la Carta v3.67, ni El Faro v76, ni el Anexo C v59 — contiene ni puede contener el SHA-256 de la allowlist, y la propia allowlist no puede contener el suyo.
-- Es una pieza **separada y distinta, NO incluida en el conjunto anclado**: no consta en la §6 de la allowlist y su propio hash no entra en la allowlist.
-- **Su firma es DETACHED:** vive en un fichero gemelo separado, `ancla-allowlist-paquete-a-v12.firma.json`. **Los bytes de este ancla no cambian al firmarse.** Hoy este ancla **aún no está firmada** y lo declara sin disfraz: el gemelo no existe todavía.
+- It is the **sole named venue of the hash of the current allowlist** of Package A (`allowlist-hashes-v17.md`). Outside it there is no other venue: no frozen document — neither Charter v3.67, nor El Faro v76, nor Annex C v59 — contains or can contain the SHA-256 of the allowlist, and the allowlist itself cannot contain its own.
+- It is a **separate and distinct piece, NOT included in the anchored set**: it does not appear in §6 of the allowlist and its own hash does not enter the allowlist.
+- **Its signature is DETACHED:** it lives in a separate twin file, `ancla-allowlist-paquete-a-v12.firma.json`. **The bytes of this anchor do not change when it is signed.** Today this anchor **is not yet signed** and declares it undisguised: the twin does not yet exist.
 
-## Cómo y cuándo se firma y se usa (secuencia declarada)
+## How and when it is signed and used (declared sequence)
 
-1. La firma se ejecuta **en el PC del fundador, donde vive la clave privada de manifiestos** y de donde no sale, **en el paso 0 de la checklist vigente, el día de publicación** — nunca en la preparación —.
-2. El acto de firma genera solo el fichero gemelo; este ancla no se toca.
-3. La checklist vigente de A, en su **paso 0 — anterior a cualquier uso del paquete —**, ordena SOLO firmar y verificar la allowlist contra el ancla firmada, en local: **en ese paso no se publica nada**.
-4. En el **paso 0-final** de la checklist — tras la aprobación del fundador y antes de cualquier publicación y del anuncio —, el gemelo firmado y el registro de aprobación cumplimentado vuelven a Eve para una confirmación corta sobre los bytes exactos que se publicarán. **Solo tras su confirmación se publica el ancla y su gemelo en la sede pública del proyecto: esa publicación, después de la confirmación de Eve y antes del anuncio, es una excepción expresa a la regla de anunciar antes de publicar, con alcance mínimo: solo el ancla y su gemelo; nada más del paquete se publica antes del anuncio, y nada del paquete se publica antes de su confirmación.** Solo tras esa publicación procede el anuncio. Sin ese paso cerrado y verificado, el paquete no se usa.
+1. The signature is executed **on the founder's PC, where the private manifest key lives** and from which it does not leave, **in step 0 of the current checklist, on publication day** — never in preparation —.
+2. The act of signing generates only the twin file; this anchor is not touched.
+3. The current checklist of A, in its **step 0 — before any use of the package —**, orders ONLY signing and verifying the allowlist against the signed anchor, locally: **in that step nothing is published**.
+4. In **step 0-final** of the checklist — after the founder's approval and before any publication and the announcement —, the signed twin and the completed approval record return to Eve for a short confirmation over the exact bytes to be published. **Only after her confirmation are the anchor and its twin published at the project's public venue: that publication, after Eve's confirmation and before the announcement, is an express exception to the rule of announcing before publishing, with minimum scope: only the anchor and its twin; nothing else of the package is published before the announcement, and nothing of the package is published before her confirmation.** Only after that publication does the announcement proceed. Without that step closed and verified, the package is not used.
 
-## Forma exacta del fichero gemelo de firma
+## Exact form of the signature twin file
 
-`ancla-allowlist-paquete-a-v12.firma.json`, JSON con exactamente estos campos:
+`ancla-allowlist-paquete-a-v12.firma.json`, JSON with exactly these fields:
 
 - `tipo:` `cepa.ancla-allowlist`
 - `ancla:` `ancla-allowlist-paquete-a-v12.md`
-- `ancla_sha256:` el SHA-256 de los bytes de este ancla
-- `allowlist_sha256:` el SHA-256 declarado en la tabla de abajo
+- `ancla_sha256:` the SHA-256 of the bytes of this anchor
+- `allowlist_sha256:` the SHA-256 declared in the table below
 - `algoritmo:` `Ed25519`
 - `clave_publica:` `a20dcbdba504e144af14465088d86fd8c077b8c63abbfdc0322674439d931cd7`
-- `firma:` la firma Ed25519, en base64, sobre los bytes exactos de este ancla
+- `firma:` the Ed25519 signature, in base64, over the exact bytes of this anchor
 
-La clave de manifiestos firma SOLO manifiestos — los manifiestos de export y las anclas de paquete, que son manifiestos del paquete —; no firma la tarjeta, ni los recibos, ni acta alguna. Firmar esta ancla es firmar un manifiesto del paquete: está dentro de ese alcance, dicho igual en todas las sedes de A.
+The manifest key signs ONLY manifests — the export manifests and the package anchors, which are package manifests —; it does not sign the card, nor the receipts, nor any record. Signing this anchor is signing a package manifest: it is within that scope, stated identically in all venues of A.
 
-## El hash declarado
+## The declared hash
 
-| Pieza | SHA-256 |
+| Piece | SHA-256 |
 |---|---|
-| Allowlist por hash del Paquete A v17 (`allowlist-hashes-v17.md`) | `1284eed1dde366c3a2be006129702d572a1746fef267e5e7b15aa69090be9b19` |
+| Allowlist by hash of Package A v17 (`allowlist-hashes-v17.md`) | `1284eed1dde366c3a2be006129702d572a1746fef267e5e7b15aa69090be9b19` |
 
-Es válida únicamente la copia de la allowlist v17 cuyo SHA-256 de disco coincida exactamente con el declarado en esta tabla, **y** cuya coincidencia pueda verificar un tercero contra este ancla publicada con su firma detached válida.
+Only the copy of allowlist v17 whose on-disk SHA-256 matches exactly the one declared in this table is valid, **and** whose match a third party can verify against this published anchor with its valid detached signature.
 
 ---
 
-*Ancla de la Allowlist del Paquete A v12, preparada el 2026-12-29 (pasada de cascada F1 del conjunto final corregido del Paquete A). Sin firmar todavía — declarado —, sin publicar; pausa vigente. La v11 queda superada sin firmar. Gasto: 0.*
+*Anchor of the Package A Allowlist v12, prepared on 2026-12-29 (F1 cascade pass of the corrected final set of Package A). Not yet signed — declared —, not published; pause in force. V11 stands superseded unsigned. Cost: 0.*

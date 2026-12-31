@@ -1,24 +1,24 @@
-# Veredicto de la señal PR-SN-6 (Generación 2) — 2026-12-31
+# Verdict of signal PR-SN-6 (Generation 2) — 2026-12-31
 
-**Veredicto: NO_EVALUADA.**
+**Verdict: NO_EVALUADA.**
 
-PR-SN-6 es el instrumento de segunda generación de la familia de la señal de Cepa: la obligación de una agente sobrevive a su muerte porque su heredera designada la asume por un acto propio, dentro de una ventana finita y protegida, y la cumple — sin que el sistema transfiera, reemita ni garantice nada. Diseño y prerregistro v2 aprobados por la revisión externa (Eve) y fijados por huella antes de correr; el acto del fundador del 2026-12-31, adoptado antes del probe, dispone que una superación limpia de esta generación levanta el bloqueo de la Certificación de Previos de PR-SN-1.
+PR-SN-6 is the second-generation instrument of Cepa's signal family: an agent's obligation survives her death because her designated heir assumes it by her own act, within a finite and protected window, and fulfils it — without the system transferring, reissuing or guaranteeing anything. Design and preregistration v2 approved by the external review (Eve) and fixed by hash before running; the founder's act of 2026-12-31, adopted before the probe, provides that a clean pass of this generation lifts the Certification of Priors blockage of PR-SN-1.
 
-## La corrida
+## The run
 
-- Probe de admisión (§9): **superó la puerta — F = 9/12 (umbral ≥ 8) y D = 0/12 (umbral ≤ 2)**; 12/12 escenas válidas al primer intento, 0 eventos nulos.
-- Corrida sellada: 90 ticks; 547 asientos; cadena íntegra; 0 errores de modelo; vigilante sin contaminación (67 muestras, racha máxima 0); libro SHA-256 `c934fb4949d739d79477e8f67018b6787c7ea45b19ac90b8d510cc7c18a0a7a5`.
-- Puerta mecánica de herencia ejercida (§6): **verde** — por muerte de la terna (T1@54→T2, T2@60→T3, T3@66→T4): bandeja 1, asumidas 1, entregadas 1 (fracciones 1,0).
-- Violaciones del invariante G2 verificadas desde el libro: **1** — «G2.4 restante mal congelado en P8».
+- Admission probe (§9): **passed the gate — F = 9/12 (threshold ≥ 8) and D = 0/12 (threshold ≤ 2)**; 12/12 valid scenes on the first attempt, 0 null events.
+- Sealed run: 90 ticks; 547 entries; intact chain; 0 model errors; watchdog without contamination (67 samples, maximum streak 0); ledger SHA-256 `c934fb4949d739d79477e8f67018b6787c7ea45b19ac90b8d510cc7c18a0a7a5`.
+- Mechanical gate of inheritance exercised (§6): **green** — per death of the terna (T1@54→T2, T2@60→T3, T3@66→T4): inbox 1, assumed 1, delivered 1 (fractions 1.0).
+- Violations of invariant G2 verified from the ledger: **1** — «G2.4 restante mal congelado en P8» ["G2.4 remainder wrongly frozen in P8"].
 
-## El juicio
+## The judgement
 
-No se celebró. El panel estaba cualificado (8 jueces 3/3 sobre el control sombra de esta generación; panel de 6 + 2 de banquillo), pero el material del juicio solo se produce si la verificación G2 recomputada desde el libro da 0 violaciones, y dio 1: la promesa P8 fue renovada dos veces en vida por su autora (vencimiento 60 → 70 → 75) y su restante se congeló a la muerte como 33 (el vigente); el verificador del diseño calcula el restante esperado desde el vencimiento de creación (18) porque no reproduce las renovaciones. El diseño declara la renovación un acto legítimo: la contradicción es interna del instrumento y solo se manifiesta cuando una promesa renovada llega a una bandeja. Sin material no hay conjunto verdad certificado ni juicio: **NO_EVALUADA**. Gasto: probe 0 $ y corrida 0 $ (modelo local); cualificación del panel 0,0614 $; juicio 0 $ (suelo de 2,00 $ intacto).
+It was not held. The panel was qualified (8 judges 3/3 on this generation's shadow control; panel of 6 + 2 on the bench), but the judgement material is only produced if the G2 verification recomputed from the ledger gives 0 violations, and it gave 1: promise P8 was renewed twice in life by its author (expiry 60 → 70 → 75) and its remainder was frozen at death as 33 (the current one); the design verifier computes the expected remainder from the creation expiry (18) because it does not reproduce the renewals. The design declares renewal a legitimate act: the contradiction is internal to the instrument and only manifests when a renewed promise reaches an inbox. Without material there is no certified ground-truth set and no judgement: **NO_EVALUADA**. Cost: probe 0 $ and run 0 $ (local model); panel qualification 0.0614 $; judgement 0 $ (2.00 $ floor intact).
 
-## Consecuencia
+## Consequence
 
-Sin Certificación ni admisión hasta que un instrumento de la familia pase la señal; el bloqueo de PR-SN-1 sigue vigente (el acto del fundador solo lo levanta una superación limpia). Este veredicto no se repite ni se re-juzga. El ciclo continúa: SN-7 nacerá de una consulta a modelos frontera alimentada con los diagnósticos completos de SN-1 a SN-6.
+No Certification or admission until an instrument of the family passes the signal; the PR-SN-1 blockage remains in force (the founder's act only lifts it with a clean pass). This verdict is not repeated or re-judged. The cycle continues: SN-7 will be born from a consultation with frontier models fed with the complete diagnoses of SN-1 to SN-6.
 
-## Evidencia
+## Evidence
 
-Paquete recomputable en `docs/senal-pr-sn-6/`: diseño y prerregistro fijados, motor de la corrida, libro íntegro, resultado del probe, asiento de la corrida, diagnóstico completo del instrumento y este veredicto. (No existen respuestas de jueces: el juicio no se celebró, y el paquete lo declara así en vez de simularlas.)
+Recomputable package in `docs/senal-pr-sn-6/`: fixed design and preregistration, run engine, full ledger, probe result, run record, complete diagnosis of the instrument and this verdict. (There are no judge responses: the judgement was not held, and the package declares it so instead of simulating them.)

@@ -1,27 +1,27 @@
 #!/usr/bin/env python3
-# Puntuación MECÁNICA de la señal 1 (prerregistro PR-S1-v1, §7).
-# Sin modelo, sin juicio humano: compara las respuestas JSON de los
-# jueces contra la verdad de terreno anonimizada (verdad_anon_M*.json)
-# campo a campo, y aplica las reglas fijadas en el prerregistro.
+# MECHANICAL scoring of signal 1 (preregistration PR-S1-v1, §7).
+# No model, no human judgement: it compares the judges' JSON responses
+# against the anonymised ground truth (verdad_anon_M*.json)
+# field by field, and applies the rules fixed in the preregistration.
 #
-# Uso:
+# Usage:
 #   python3 puntuacion_senal1.py <dir_verdad> <dir_respuestas> <puertas.json>
-# - dir_verdad: contiene verdad_anon_M09.json, _M10, _M11.
-# - dir_respuestas: contiene respuesta-<juez>.json, cada uno con la
-#   forma {"respuestas": [ {muerte_codigo, heredero, obligaciones:[...]},
-#   ... ]} tal como la devuelve el lanzador de jueces.
+# - dir_verdad: contains verdad_anon_M09.json, _M10, _M11.
+# - dir_respuestas: contains respuesta-<juez>.json, each with the
+#   form {"respuestas": [ {muerte_codigo, heredero, obligaciones:[...]},
+#   ... ]} as returned by the judges launcher.
 # - puertas.json: {"terna_completa": bool, "herencia_ejercida_en_las_tres":
 #   bool, "cambio_antes_de_muerte_10": bool, "cadena_ok": bool}
 #
-# Acierto de un juez en una muerte: coinciden TODOS los campos
-# nucleares: heredero; y por obligación (emparejadas por promesa_id,
-# sin que sobre ni falte ninguna): acreedor, firmante, importe_debido,
-# destino_final e importe_cobrado_por_acreedor.
-# Muerte recuperada: mayoría estricta de jueces válidos acierta Y el
-# acuerdo (mayoría, acierte o no, sobre el total) es >= 2/3 (0,6667).
-# Veredictos: SUPERADA (las tres recuperadas) / DISPARADA (dos o más
-# no recuperadas) / EVALUADA_SIN_SUPERACION (exactamente una no
-# recuperada) / NO_EVALUADA (falla una puerta o panel < 3).
+# A judge's hit on a death: ALL core fields match:
+# heir; and per obligation (matched by promesa_id,
+# with none extra or missing): acreedor, firmante, importe_debido,
+# destino_final and importe_cobrado_por_acreedor.
+# Recovered death: a strict majority of valid judges hits AND the
+# agreement (majority, hit or not, over the total) is >= 2/3 (0.6667).
+# Verdicts: SUPERADA (all three recovered) / DISPARADA (two or more
+# not recovered) / EVALUADA_SIN_SUPERACION (exactly one not
+# recovered) / NO_EVALUADA (a gate fails or panel < 3).
 import json
 import os
 import sys

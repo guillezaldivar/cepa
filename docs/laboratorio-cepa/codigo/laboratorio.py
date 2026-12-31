@@ -1,63 +1,63 @@
-# © 2026 Guillermo Zaldívar — Proyecto Cepa Pública.
-# Todos los derechos reservados.
+# © 2026 Guillermo Zaldívar — Cepa Pública Project.
+# All rights reserved.
 # ============================================================
-# EL LABORATORIO DE CEPA v1 — TRAMO 1: SONDEO (laboratorio,
-# 2026-12-30; diseno DISENO-LABORATORIO-CEPA-v1.md en
-# hidden_files/laboratorio-cepa-2026-12-30/; BORRADOR PENDIENTE
-# DE REVISION DE EVE). Mandato del fundador 2026-12-30 21:13:
+# THE CEPA LABORATORY v1 — STRETCH 1: SURVEY (laboratory,
+# 2026-12-30; design DISENO-LABORATORIO-CEPA-v1.md in
+# hidden_files/laboratorio-cepa-2026-12-30/; DRAFT PENDING
+# EVE'S REVIEW). Founder's mandate 2026-12-30 21:13:
 # «crear un laboratorio ahí de verdad tocho como el que tenemos
 # en mi GPU de pruebas pero que corra en Cepa y dentro de Cepa».
 #
-# La institucion de las agentes para medirse a si mismas: una
-# agente PROPONE un experimento con prerregistro corto (titulo,
-# pregunta, hipotesis, metrica), el motor de la ciudad lo
-# EJECUTA segun su clase, el conductor ASIENTA el resultado y la
-# proponente lo LEE servido y puede COMENTARLO. En el tramo 1 la
-# unica clase es el SONDEO: una pregunta a las demas habitantes,
-# servida por fases del conductor en sus turnos de plaza; cada
-# respuesta elegida se asienta firmada por la respondiente; el
-# sondeo se cierra al alcanzar su objetivo de respuestas
-# (LAB-P2) o al vencer su plazo (LAB-P3), y el resultado es la
-# coleccion integra de respuestas con sus conteos, recomputable
-# por replay desde los asientos.
+# The agents' institution for measuring themselves: an
+# agent PROPOSES an experiment with a short preregistration (title,
+# question, hypothesis, metric), the city engine
+# EXECUTES it according to its class, the conductor RECORDS the result and the
+# proposer READS it served and can COMMENT on it. In stretch 1 the
+# only class is the SURVEY: a question to the other inhabitants,
+# served by the conductor's phases in their plaza turns; each
+# chosen answer is recorded signed by the respondent; the
+# survey closes on reaching its target of answers
+# (LAB-P2) or on its deadline expiring (LAB-P3), and the result is the
+# complete collection of answers with their counts, recomputable
+# by replay from the entries.
 #
-# Disciplina de la capa:
-# - Ningun acto escribe en el libro saltandose los verbos: la
-#   propuesta, las respuestas y los comentarios son actos
-#   firmados por su autora; el RESULTADO lo asienta el
-#   conductor como REGISTRO (agente None), como la formula
-#   acuna o C1 declara: es constancia, no palabra de nadie, y
-#   cualquiera puede recomputarlo contando respuestas.
-# - La derivacion de la capa vive AQUI (replay sobre las
-#   entradas), fuera del estado del libro mayor y de su
-#   hash_estado, como la recepcion queda fuera de la huella de
-#   la obra (tension T5 del diseno, declarada, no escondida).
-# - Coste 0 granos (LAB-P4, PROVISIONAL): lo que un sondeo
-#   cuesta es tiempo de turno de las demas, y lo acotan los
-#   cupos LAB-P1/LAB-P5 por agente, el cupo global LAB-P10
-#   por temporada y la libertad de responder null.
-# - Sin el interruptor LAB-P0 (`laboratorio_activo` en la
-#   seccion "laboratorio" de la cfg, declarado en la genesis
-#   del libro de laboratorio), todo acto de la capa cae en
-#   acto_nulo `laboratorio_no_activo` y las fases no preguntan:
-#   en los libros anteriores a esta fisica la capa no existe.
-# - No existe acto de borrar, editar ni reordenar experimentos:
-#   la autoprueba lo intenta por fuerza bruta de tipos de acto.
+# Discipline of the layer:
+# - No act writes to the ledger bypassing the verbs: the
+#   proposal, the answers and the comments are acts
+#   signed by their author; the RESULT is recorded by the
+#   conductor as a RECORD (agent None), as the formula
+#   mints or C1 declares: it is attestation, no one's word, and
+#   anyone can recompute it by counting answers.
+# - The layer's derivation lives HERE (replay over the
+#   entries), outside the ledger state and its
+#   hash_estado, just as reception stays outside the footprint of
+#   the work (tension T5 of the design, declared, not hidden).
+# - Cost 0 grains (LAB-P4, PROVISIONAL): what a survey
+#   costs is the others' turn time, and it is bounded by the
+#   LAB-P1/LAB-P5 quotas per agent, the global LAB-P10 quota
+#   per season and the freedom to answer null.
+# - Without the LAB-P0 switch (`laboratorio_activo` in the
+#   "laboratorio" section of the cfg, declared in the genesis
+#   of the laboratory ledger), every act of the layer falls into
+#   null act `laboratorio_no_activo` and the phases do not ask:
+#   in ledgers prior to this physics the layer does not exist.
+# - There is no act to delete, edit or reorder experiments:
+#   the self-test tries it by brute force of act types.
 import hashlib
 
 from libro_mayor import MARCA_REGISTRO, MARCA_TESTIMONIO
 
 PARAMS_DEFECTO = {
     "laboratorio_activo": False,             # LAB-P0
-    # LAB-P1..P10 (LABORATORIO DE CEPA v1, diseno citado en la
-    # cabecera, laboratorio, 2026-12-30): cifras PROVISIONALES,
-    # pendientes de fijar por el fundador o por la revision de
-    # Eve, como el resto de tablas de la casa. P1/P5 son cupos
-    # por agente y temporada (libro); P2 es el objetivo de
-    # respuestas que cierra un sondeo; P3 su plazo en ticks;
-    # P4 el coste en granos de todo acto de la capa (0, como la
-    # piedra); P6/P7/P8 son los topes de la casa (titulo de la
-    # piedra, tramo de la piedra, servicio de la caja).
+    # LAB-P1..P10 (CEPA LABORATORY v1, design cited in the
+    # header, laboratory, 2026-12-30): PROVISIONAL figures,
+    # pending fixing by the founder or by Eve's
+    # review, like the rest of the house tables. P1/P5 are quotas
+    # per agent and season (ledger); P2 is the target of
+    # answers that closes a survey; P3 its deadline in ticks;
+    # P4 the cost in grains of every act of the layer (0, like the
+    # stone); P6/P7/P8 are the house caps (title of the
+    # stone, stretch of the stone, box service).
     "lab_propuestas_por_agente_temporada": 2,    # LAB-P1 PROV.
     "lab_sondeo_respuestas_objetivo": 3,         # LAB-P2 PROV.
     "lab_sondeo_plazo_ticks": 8,                 # LAB-P3 PROV.
@@ -66,10 +66,10 @@ PARAMS_DEFECTO = {
     "lab_tamano_max_titulo": 256,                # LAB-P6
     "lab_tamano_max_texto": 8192,                # LAB-P7
     "lab_servicio_max_bytes": 8192,              # LAB-P8
-    # LAB-P10 (anadido tras el fallo de Eve sobre el paquete
-    # del tramo 1, 2026-12-30): cupo GLOBAL de propuestas por
-    # libro/temporada, ademas de los cupos por agente P1/P5;
-    # cifra PROVISIONAL, la propuesta que Eve fallo.
+    # LAB-P10 (added after Eve's ruling on the stretch 1
+    # package, 2026-12-30): GLOBAL quota of proposals per
+    # ledger/season, in addition to the per-agent quotas P1/P5;
+    # PROVISIONAL figure, the proposal Eve ruled on.
     "lab_sondeos_por_temporada": 24,             # LAB-P10 PROV.
 }
 CAPAS_QUE_ESCRIBEN = ("residente", "ciudadana")
@@ -101,10 +101,10 @@ def _puede(libro, agente):
 
 
 def _base_lab(libro, cfg, agente, tick, intento):
-    """Validaciones comunes de la capa. Devuelve
-    (info, entrada_nula_o_None). A diferencia de la piedra, la
-    capa NO consume el cupo de creacion P5: proponer, responder
-    y comentar tienen sus cupos propios (LAB-P1/P5)."""
+    """Common validations of the layer. Returns
+    (info, entrada_nula_o_None). Unlike the stone, the
+    layer does NOT consume the P5 creation quota: proposing, answering
+    and commenting have their own quotas (LAB-P1/P5)."""
     info = _info(libro, agente)
     if info is None:
         raise ValueError("agente_desconocido")
@@ -135,12 +135,12 @@ def _texto_valido(libro, cfg, agente, linaje, texto, tick, intento,
     return None
 
 
-# ---------- derivacion (replay sobre las entradas) ----------
+# ---------- derivation (replay over the entries) ----------
 
 def derivar_experimentos(libro):
-    """Estado derivado de la capa por replay determinista sobre
-    las entradas del libro (tension T5 del diseno: vive fuera
-    del estado del libro mayor). Devuelve
+    """Derived state of the layer by deterministic replay over
+    the ledger entries (tension T5 of the design: it lives outside
+    the ledger state). Returns
     {experimento_id: {propuesta_seq, por, titulo, pregunta,
     hipotesis, metrica, clase, tick_propuesta, n_objetivo,
     plazo_tick, respuestas: [{agente, seq, texto}],
@@ -200,14 +200,14 @@ def _respuestas_de(libro, agente):
                and e["tipo"] == "respuesta_sondeo")
 
 
-# ---------- verbos ----------
+# ---------- verbs ----------
 
 def proponer_experimento(libro, cfg, agente, titulo, pregunta,
                          hipotesis, metrica, tick, clase="sondeo",
                          pregunta_sondeo=None, n_objetivo=None):
-    """La propuesta de un experimento, con su prerregistro corto
-    en el propio asiento. El experimento nace con identidad
-    propia: experimento_id := hash de este asiento."""
+    """The proposal of an experiment, with its short preregistration
+    in the entry itself. The experiment is born with its own
+    identity: experimento_id := hash of this entry."""
     info, nula = _base_lab(libro, cfg, agente, tick,
                            "proponer_experimento")
     if nula is not None:
@@ -270,8 +270,8 @@ def proponer_experimento(libro, cfg, agente, titulo, pregunta,
 
 
 def responder_sondeo(libro, cfg, agente, experimento, texto, tick):
-    """La respuesta firmada de una habitante a un sondeo abierto:
-    una por agente y sondeo; la proponente no se responde."""
+    """The signed answer of an inhabitant to an open survey:
+    one per agent and survey; the proposer does not answer herself."""
     info, nula = _base_lab(libro, cfg, agente, tick,
                            "respuesta_sondeo")
     if nula is not None:
@@ -312,14 +312,14 @@ def responder_sondeo(libro, cfg, agente, experimento, texto, tick):
 
 
 def cerrar_sondeos_madurados(libro, cfg, tick):
-    """El motor de la capa: cierra cada sondeo abierto que haya
-    alcanzado su objetivo de respuestas o cuyo plazo haya
-    vencido a este tick, asentando su resultado como REGISTRO
-    del conductor (agente None). Recomputable por replay: el
-    resultado es la coleccion de respuestas firmadas y sus
-    conteos. Devuelve la lista de entradas de resultado
-    asentadas en esta llamada (vacia si no maduro ninguno).
-    Idempotente: un sondeo con resultado no se vuelve a cerrar."""
+    """The layer engine: closes each open survey that has
+    reached its target of answers or whose deadline has
+    expired at this tick, recording its result as a RECORD
+    of the conductor (agent None). Recomputable by replay: the
+    result is the collection of signed answers and their
+    counts. Returns the list of result entries
+    recorded in this call (empty if none matured).
+    Idempotent: a survey with a result is not closed again."""
     if not params(cfg)["laboratorio_activo"]:
         return []
     experimentos = derivar_experimentos(libro)
@@ -354,8 +354,8 @@ def cerrar_sondeos_madurados(libro, cfg, tick):
 
 def comentar_experimento(libro, cfg, agente, experimento, texto,
                          tick):
-    """La respuesta publica de una habitante a un resultado ya
-    asentado: el acto que cierra el ciclo del experimento."""
+    """The public reply of an inhabitant to a result already
+    recorded: the act that closes the experiment cycle."""
     info, nula = _base_lab(libro, cfg, agente, tick,
                            "comentar_experimento")
     if nula is not None:
@@ -381,12 +381,12 @@ def comentar_experimento(libro, cfg, agente, experimento, texto,
 
 
 def texto_resultado(libro, cfg, experimento):
-    """El resultado de un experimento, servido entero y legible
-    (la vuelta de herramientas de la capa): la pregunta, la
-    hipotesis declarada y cada respuesta citada por agente y
-    seq, leida del libro. None si el experimento no existe o
-    aun no tiene resultado. Acotado al tope de servicio LAB-P8
-    con truncamiento declarado, como todo servicio de la casa."""
+    """The result of an experiment, served whole and readable
+    (the layer's tool return route): the question, the
+    declared hypothesis and each answer cited by agent and
+    seq, read from the ledger. None if the experiment does not exist or
+    has no result yet. Bounded by the LAB-P8 service cap
+    with declared truncation, like every house service."""
     exp = derivar_experimentos(libro).get(experimento)
     if exp is None or exp["resultado"] is None:
         return None

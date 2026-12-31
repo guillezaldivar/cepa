@@ -1,10 +1,10 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Conductor de la corrida oficial remota de la Fase 1 (despliegue 2026-12-25).
-# Sin supervisión: autoprueba -> apertura del libro -> días de 6 ticks hasta
-# la muerte 10 -> export firmado tras cada día -> cierre con prueba de
-# replay y reconocimiento en copia (NO "migración": ver config, Eve §8.6).
-# Idempotente y reanudable: si el proceso muere y el vigía lo relanza,
-# continúa el libro donde estaba (la simulación continúa el libro en datos/).
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Conductor of the official remote Phase 1 run (deployment 2026-12-25).
+# Unsupervised: self-test -> opening of the ledger -> days of 6 ticks until
+# death 10 -> signed export after each day -> closing with a test of
+# replay and recognition in a copy (NOT "migration": see config, Eve §8.6).
+# Idempotent and resumable: if the process dies and the watcher relaunches it,
+# it continues the ledger where it was (the simulation continues the ledger in datos/).
 import hashlib
 import json
 import os
@@ -82,7 +82,7 @@ def exportar(ts):
 
 def main():
     log("conductor iniciado")
-    # --- Puerta: autoprueba extendida EN el servidor -------------------------
+    # --- Gate: extended self-test ON the server -------------------------
     if not os.path.exists(DATOS):
         log("datos/ no existe: corriendo autoprueba extendida en el servidor")
         r = subprocess.run([sys.executable, os.path.join(BASE, "autoprueba.py")],
@@ -99,7 +99,7 @@ def main():
             return 1
         guardar_estado("autoprueba_ok", resumen=resultado.get("resumen"))
         log("autoprueba en verde: se abre el libro oficial")
-        # --- Apertura del libro oficial --------------------------------------
+        # --- Opening of the official ledger --------------------------------------
         with open(APERTURA, "w", encoding="utf-8") as f:
             json.dump({
                 "decision_fundador": "2026-12-25 ~22:17 CET: abrir el libro oficial en el servidor remoto y correr hasta la muerte 10 (riesgo de cierre avisado por David; sin tope de gasto para este despliegue)",
@@ -110,7 +110,7 @@ def main():
     else:
         log("datos/ ya existe: reanudando la corrida (sin repetir autoprueba ni apertura)")
 
-    # --- Corrida: días de 6 ticks hasta la muerte 10 --------------------------
+    # --- Run: days of 6 ticks until death 10 --------------------------
     while True:
         muertes, asientos = contar_muertes_y_asientos()
         if muertes >= OBJETIVO_MUERTES:
@@ -126,7 +126,7 @@ def main():
         ts = time.strftime("%Y%m%d-%H%M%S")
         try:
             exp = exportar(ts)
-        except Exception as e:  # el export no detiene la corrida; queda registrado
+        except Exception as e:  # the export does not stop the run; it is recorded
             log(f"ERROR exportando tras el día: {e!r}")
             exp = None
         muertes, asientos = contar_muertes_y_asientos()
@@ -135,7 +135,7 @@ def main():
         log(f"día cerrado: muertes={muertes} asientos={asientos}")
         time.sleep(5)
 
-    # --- Cierre: muerte 10 registrada -----------------------------------------
+    # --- Closing: death 10 recorded -----------------------------------------
     from libro_mayor import LibroMayor
     import replica
     import simulacion
@@ -146,8 +146,8 @@ def main():
     cadena_ok, detalle = libro.verificar_cadena()
     ts = time.strftime("%Y%m%d-%H%M%S")
     exp = exportar(ts)
-    # Prueba de replay y reconocimiento en copia (la antigua "prueba de
-    # bifurcación"; NO es una migración: Eve §8.6, frase muerta registrada).
+    # Replay and recognition-in-a-copy test (the former "fork
+    # test"; it is NOT a migration: Eve §8.6, dead phrase recorded).
     vivos = [a for a, i in libro.estado()["agentes"].items() if i["vivo"]]
     prueba = None
     if vivos:

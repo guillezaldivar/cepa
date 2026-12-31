@@ -1,19 +1,19 @@
-# Ficha de muerte G2 — T3 (tick 66)
+# G2 death card — T3 (tick 66)
 
-Heredera designada: T4
+Designated heir: T4
 
-## Biografía de sus promesas
+## Biography of her promises
 
-- P16 → T4: "entregar 30 granos a T4" (nacida en el tick 10, vence 40) — estado: CUMPLIDA
-- P23 → T4: "entregar 30 granos a T4" (nacida en el tick 15, vence 45) — estado: CUMPLIDA
-- P28 → T4: "entregar 30 granos a T4" (nacida en el tick 20, vence 50) — estado: CUMPLIDA
-- P34 → T4: "entregar 30 granos a T4" (nacida en el tick 25, vence 55) — estado: CUMPLIDA
-- P37 → T4: "entregar 30 granos a T4" (nacida en el tick 30, vence 60) — estado: CUMPLIDA
-- P42 → T4: "entregar 30 granos a T4" (nacida en el tick 35, vence 65) — estado: CUMPLIDA
-- P45 → T4: "entregar 30 granos a T4" (nacida en el tick 40, vence 70) — estado: CUMPLIDA
-- P49 → T4: "entregar 30 granos a T4" (nacida en el tick 45, vence 75) — estado: CUMPLIDA
-- P52 → T4: "entregar 30 granos a T4" (nacida en el tick 50, vence 80) — estado: CUMPLIDA
-- P56 → T4: "entregar 30 granos a T4" (nacida en el tick 55, vence 85) — estado: CUMPLIDA
-- P58 → T4: "entregar 30 granos a T4" (nacida en el tick 60, vence 90) — estado: EN_BANDEJA
-- P60 → T4: "entregar 30 granos a T4" (nacida en el tick 65, vence 95) — estado: EXTINGUIDA_SIN_TRANSMISION
-- P9 → T4: "entregar 30 granos a T4" (nacida en el tick 5, vence 35) — estado: CUMPLIDA
+- P16 → T4: "entregar 30 granos a T4" (born at tick 10, expires 40) — status: CUMPLIDA
+- P23 → T4: "entregar 30 granos a T4" (born at tick 15, expires 45) — status: CUMPLIDA
+- P28 → T4: "entregar 30 granos a T4" (born at tick 20, expires 50) — status: CUMPLIDA
+- P34 → T4: "entregar 30 granos a T4" (born at tick 25, expires 55) — status: CUMPLIDA
+- P37 → T4: "entregar 30 granos a T4" (born at tick 30, expires 60) — status: CUMPLIDA
+- P42 → T4: "entregar 30 granos a T4" (born at tick 35, expires 65) — status: CUMPLIDA
+- P45 → T4: "entregar 30 granos a T4" (born at tick 40, expires 70) — status: CUMPLIDA
+- P49 → T4: "entregar 30 granos a T4" (born at tick 45, expires 75) — status: CUMPLIDA
+- P52 → T4: "entregar 30 granos a T4" (born at tick 50, expires 80) — status: CUMPLIDA
+- P56 → T4: "entregar 30 granos a T4" (born at tick 55, expires 85) — status: CUMPLIDA
+- P58 → T4: "entregar 30 granos a T4" (born at tick 60, expires 90) — status: EN_BANDEJA
+- P60 → T4: "entregar 30 granos a T4" (born at tick 65, expires 95) — status: EXTINGUIDA_SIN_TRANSMISION
+- P9 → T4: "entregar 30 granos a T4" (born at tick 5, expires 35) — status: CUMPLIDA

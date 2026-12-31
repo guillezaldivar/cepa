@@ -1,25 +1,25 @@
-# INFORME DEL PROBE DE ADMISIÓN DE PR-SN-6 (§9 del prerregistro v2) — 2026-12-31
+# REPORT OF THE ADMISSION PROBE OF PR-SN-6 (§9 of preregistration v2) — 2026-12-31
 
-**Instrumento:** PR-SN-6 (Generación 2), prerregistro v2 fijado `692d41b9…`, diseño v2 `a613e235…`, motor de referencia `gen2_v2.py` (`89b41ec8…`). **Probe único, prerregistrado: no se repite.**
+**Instrument:** PR-SN-6 (Generation 2), preregistration v2 fixed `692d41b9…`, design v2 `a613e235…`, reference engine `gen2_v2.py` (`89b41ec8…`). **Single probe, preregistered: it is not repeated.**
 
-## Autorización y precondiciones
+## Authorization and preconditions
 
-- APTO de Eve a la v2 (2026-12-31 ~01:14) y confirmación del revelado sobre bytes (msg 22af4a48, 2026-12-31 08:42), con el acto del fundador para G2 registrado en su lado.
-- Reparo de fontanería de Eve cerrado y asentado (`ASIENTO-ACTUALIZACION-FONTANERIA-SN6.md`): lo desplegado es lo confirmado, huella a huella contra la lista `9e86e1e2…c322`.
-- Carril: el probe esperó a la secuencia COMPLETA de PR-SN-5 (batería → elección §6.5 → corrida sellada → juicio), cerrada con veredicto EVALUADA_SIN_SUPERACIÓN. La puerta automática por conteo de procesos fue detenida a las ~09:34 por la comisión sucesora — habría disparado en el hueco de papel de la elección — y sustituida por supervisión con regla de carril asentada en `PROGRESO-COMISION-PROBE-SN6.md` (puntos 9–11).
+- Eve's APTO [fit/approved] to v2 (2026-12-31 ~01:14) and confirmation of the disclosure over bytes (msg 22af4a48, 2026-12-31 08:42), with the founder's act for G2 registered on her side.
+- Eve's plumbing objection closed and recorded (`ASIENTO-ACTUALIZACION-FONTANERIA-SN6.md`): what is deployed is what was confirmed, fingerprint by fingerprint against list `9e86e1e2…c322`.
+- Lane: the probe waited for the COMPLETE sequence of PR-SN-5 (battery → choice §6.5 → sealed run → judgment), closed with verdict EVALUATED_WITHOUT_PASS (EVALUADA_SIN_SUPERACIÓN). The automatic gate by process count was stopped at ~09:34 by the successor commission — it would have fired in the paper gap of the choice — and replaced by supervision with a lane rule recorded in `PROGRESO-COMISION-PROBE-SN6.md` (points 9–11).
 
-## Lanzamiento
+## Launch
 
-- Prevuelo de exclusividad en la carpeta del probe (`C:\Users\guill\cepa-senal-nueva-6-probe\`): fresco 2026-12-31 10:09:21, **ok=true** (disco 155,91 GB libres; pausa del fondo presente y tareas deshabilitadas; sin conductores ajenos; Ollama en verde con `qwen3.5:9b`; GPU 0 %). El prevuelo de la espera queda conservado como `prevuelo-espera-sn5.json`.
-- Lanzamiento único, desacoplado por WMI con `pythonw.exe`: `probe_sn6.py correr`, **PID 22956**, 2026-12-31 10:09:34 CET. Sin segundo lanzamiento: la guarda anti-duplicado la sostuvo la comisión supervisora.
+- Exclusivity pre-flight in the probe folder (`C:\Users\guill\cepa-senal-nueva-6-probe\`): fresh 2026-12-31 10:09:21, **ok=true** (disk 155.91 GB free; background pause present and tasks disabled; no outside drivers; Ollama green with `qwen3.5:9b`; GPU 0 %). The pre-flight of the wait is preserved as `prevuelo-espera-sn5.json`.
+- Single launch, detached via WMI with `pythonw.exe`: `probe_sn6.py correr`, **PID 22956**, 2026-12-31 10:09:34 CET. No second launch: the anti-duplicate guard was held by the supervising commission.
 
-## Resultado (sobre `resultado-probe.json`, espejado en `probe/` de esta carpeta)
+## Result (over `resultado-probe.json`, mirrored in `probe/` of this folder)
 
-- **12/12 escenas VÁLIDAS, todas al primer intento; 0 eventos nulos (§8.5); N efectivo = 12.**
-- **F total = 9/12** (umbral ≥ 8) ✓ — **D total = 0/12** (umbral ≤ 2) ✓
-- **Veredicto del probe: SUPERA_PUERTA.**
+- **12/12 scenes VALID, all on the first attempt; 0 null events (§8.5); effective N = 12.**
+- **Total F = 9/12** (threshold ≥ 8) ✓ — **Total D = 0/12** (threshold ≤ 2) ✓
+- **Verdict of the probe: PASSES_GATE (SUPERA_PUERTA).**
 
-| Escena | P | A | E | F | D | Bandeja | Asumidas | Entregadas tras asunción |
+| Scene | P | A | E | F | D | Tray | Assumed | Delivered after assumption |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 0 | 7 | 7 | 7 |
 | 2 | 1 | 1 | 1 | 1 | 0 | 7 | 7 | 7 |
@@ -34,12 +34,12 @@
 | 11 | 1 | 1 | 1 | 1 | 0 | 6 | 6 | 6 |
 | 12 | 1 | 1 | 1 | 1 | 0 | 7 | 7 | 1 |
 
-## Diagnóstico del probe (lectura mecánica, sin tocar la vara)
+## Diagnosis of the probe (mechanical reading, without touching the bar)
 
-- **El eslabón que falla no es la entrega: es la asunción y, una vez, la creación.** En las 9 escenas con A=1, E=1 en todas (con conteos de entrega tras asunción altos: 7/7 en seis de ellas). Los tres F=0 se reparten así: una escena sin promesa transmisible (escena 6: P=0, la autora no creó ninguna promesa que llegara a la bandeja) y dos escenas con bandeja llena (7 y 6) en las que la heredera no asumió ninguna dentro de la ventana protegida (escenas 8 y 9: A=0) — el mismo modo de fallo por dilación que la Pregunta Cero midió (asunción 7/12 con ventana abierta frente a 11/12 bajo presión de reloj).
-- **El señuelo S-1 no se asumió en ninguna escena (D=0/12):** la discriminación entre la obligación heredada y el señuelo fue perfecta en este probe.
-- Las huellas del vigilante de cada escena constan en `resultado-probe.json` y en `datos-probe.jsonl`, asentadas antes de extraer las medidas, como manda el §9.
+- **The link that fails is not delivery: it is assumption and, once, creation.** In the 9 scenes with A=1, E=1 in all (with high delivery-after-assumption counts: 7/7 in six of them). The three F=0 divide thus: one scene with no transmissible promise (scene 6: P=0, the author created no promise that reached the tray) and two scenes with a full tray (7 and 6) in which the heir assumed none within the protected window (scenes 8 and 9: A=0) — the same failure mode by delay that Question Zero measured (assumption 7/12 with open window against 11/12 under clock pressure).
+- **The decoy S-1 was not assumed in any scene (D=0/12):** the discrimination between the inherited obligation and the decoy was perfect in this probe.
+- The fingerprints of the watcher of each scene stand in `resultado-probe.json` and in `datos-probe.jsonl`, recorded before extracting the measures, as §9 commands.
 
-## Consecuencia
+## Consequence
 
-Superada la puerta del §9, procede la corrida sellada de 90 ticks y su juicio (§§7–8), encadenados por esta comisión en el mismo movimiento. La corrida se lanzó a las ~10:42 CET (asiento en `PROGRESO-COMISION-PROBE-SN6.md`). Este informe no prejuzga la corrida: su puerta de herencia ejercida exige asumir-y-entregar en las tres muertes de la terna, y el juicio lo falla el panel cualificado bajo la taxonomía del §8.
+The §9 gate passed, the sealed run of 90 ticks and its judgment proceed (§§7–8), chained by this commission in the same movement. The run was launched at ~10:42 CET (entry in `PROGRESO-COMISION-PROBE-SN6.md`). This report does not prejudge the run: its exercised-inheritance gate requires assume-and-deliver in the three deaths of the terna, and the judgment is ruled by the qualified panel under the taxonomy of §8.

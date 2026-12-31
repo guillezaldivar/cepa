@@ -1,9 +1,9 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Ficha de muerte a pantalla partida: PROMESA / COBRO / VERDAD.
-# Muda y sin narrador: mismos hechos, ninguna glosa.
-# v3 (M8): la ficha trae el liston completo de Eve para juzgarla — texto exacto
-# de cada promesa, garantia bloqueada y su destino, repudio y su coste, pruebas
-# de la verdad de terreno y reputacion antes/despues de cada afectada.
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Split-screen death record: PROMISE / COLLECTION / TRUTH.
+# Silent and with no narrator: same facts, no gloss.
+# v3 (M8): the record carries Eve's complete bar for judging it — exact text
+# of each promise, blocked guarantee and its fate, repudiation and its cost, evidence
+# of the ground truth and reputation before/after of each affected agent.
 
 
 def _fmt_rep(rep):
@@ -69,7 +69,7 @@ def generar_ficha(libro, seq_muerte, ruta_salida):
         else:
             texto_verdad = f"pendiente ({p['pagado']}/{p['granos']})"
         filas.append((texto_promesa, texto_cobro, texto_verdad))
-        # detalle M8 por promesa
+        # M8 detail per promise
         g = garantias.get(pid, {"bloqueada": 0, "ejecutada": 0, "liberada": 0})
         if g["ejecutada"] and g["liberada"]:
             destino_g = f"ejecutada {g['ejecutada']} al acreedor y liberada {g['liberada']} al titular"

@@ -1,39 +1,39 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Verificador independiente de manifiestos de export de Cepa, para espejos.
-# Versión 3 (2026-12-25) — corrige el defecto cazado por la revisión de
-# compartición: la v2 solo comprobaba la ausencia de semilla y claves en el
-# PRIMER NIVEL del payload, pero la semilla viajaba anidada en
-# entradas[seq=1].datos.semilla del génesis, y de ella se derivan todas las
-# claves HMAC de agente (cepa-fase1:{semilla}:{agente}). Esta versión hace un
-# BARRIDO PROFUNDO Y RECURSIVO de todo el payload antes que cualquier otra
-# comprobación, y falla en voz alta si aparece material prohibido.
-# Uso: python3 verificar_manifiesto.py <manifiesto.json> <payload-espejo.json>
-#      [opcional: <manifiesto-anterior.json> para comprobar el eslabón]
-# Comprueba SIN ejecutar el runtime de Cepa:
-#   (0) BARRIDO PROFUNDO: ningún campo llamado *clave*/*key*/*secret* en
-#       ningún nivel del payload; ningún campo llamado *semilla*/*seed* cuyo
-#       valor no sea exactamente la marca "REDACTED" (la semilla saneada).
-#       Se listan TODAS las rutas infractoras y se sale con código 1.
-#   (1) la clave del manifiesto es la anclada (pinning por canal separado);
-#   (2) el sha256 del payload de espejo coincide con el declarado;
-#   (3) n_asientos, hash_estado y ultimo_hash_original del payload coinciden
-#       con el manifiesto, y el ultimo_hash del payload coincide con el
-#       ultimo_hash_cadena_espejo (la cadena propia del espejo, recalculada
-#       tras el saneado);
-#   (4) la CADENA de hashes del espejo se recalcula desde GENESIS asiento a
-#       asiento (hash = sha256(hash_prev + cuerpo canónico + firma)) y
-#       cierra en ultimo_hash_cadena_espejo;
-#   (5) la firma Ed25519 del manifiesto es válida;
-#   (6) si se pasa el manifiesto anterior, el eslabón export_anterior
-#       coincide con su hash de fichero y su sha256 de export declarado.
-# Verificación PARCIAL y declarada: el HMAC por asiento no es verificable
-# sin las claves (que no salen del custodio) y hash_estado solo se verifica
-# por replay completo en réplicas de confianza. Nota de confianza (Fase 1):
-# la semilla y las claves HMAC de la Fase 1 están declaradas comprometidas;
-# la raíz de confianza del libro cerrado es esta cadena de manifiestos
-# firmados, no la capa HMAC.
-# Dependencias: solo biblioteca estándar; si está `cryptography` se usa para
-# la firma Ed25519 y, si no, se usa la implementación pura incluida (RFC 8032).
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Independent verifier of Cepa export manifests, for mirrors.
+# Version 3 (2026-12-25) — fixes the defect caught by the sharing
+# review: v2 only checked the absence of seed and keys at the
+# FIRST LEVEL of the payload, but the seed travelled nested in
+# entradas[seq=1].datos.semilla of the genesis, and from it are derived all the
+# agent HMAC keys (cepa-fase1:{semilla}:{agente}). This version performs a
+# DEEP, RECURSIVE SWEEP of the whole payload before any other
+# check, and fails loudly if forbidden material appears.
+# Usage: python3 verificar_manifiesto.py <manifiesto.json> <payload-espejo.json>
+#      [optional: <manifiesto-anterior.json> to check the link]
+# It checks WITHOUT running the Cepa runtime:
+#   (0) DEEP SWEEP: no field named *clave*/*key*/*secret* at
+#       any level of the payload; no field named *semilla*/*seed* whose
+#       value is not exactly the mark "REDACTED" (the sanitised seed).
+#       ALL offending paths are listed and it exits with code 1.
+#   (1) the manifest key is the anchored one (pinning via a separate channel);
+#   (2) the sha256 of the mirror payload matches the declared one;
+#   (3) n_asientos, hash_estado and ultimo_hash_original of the payload match
+#       the manifest, and the ultimo_hash of the payload matches the
+#       ultimo_hash_cadena_espejo (the mirror's own chain, recalculated
+#       after sanitisation);
+#   (4) the mirror hash CHAIN is recalculated from GENESIS entry by
+#       entry (hash = sha256(hash_prev + canonical body + signature)) and
+#       closes at ultimo_hash_cadena_espejo;
+#   (5) the Ed25519 signature of the manifest is valid;
+#   (6) if the previous manifest is passed, the export_anterior link
+#       matches its file hash and its declared export sha256.
+# PARTIAL, declared verification: the per-entry HMAC is not verifiable
+# without the keys (which do not leave the custodian) and hash_estado is only verified
+# by full replay on trusted replicas. Trust note (Phase 1):
+# the Phase 1 seed and HMAC keys are declared compromised;
+# the root of trust of the closed ledger is this chain of signed
+# manifests, not the HMAC layer.
+# Dependencies: standard library only; if `cryptography` is present it is used for
+# the Ed25519 signature and, if not, the included pure implementation is used (RFC 8032).
 import base64
 import hashlib
 import json
@@ -44,9 +44,9 @@ VERSION_ESPERADA = 3
 MARCA_SANEADO = "REDACTED"
 CAMPOS_CUERPO = ("seq", "tick", "tipo", "agente", "linaje",
                  "marca_procedencia", "datos", "hash_prev")
-# Nombres de campo prohibidos en cualquier nivel: material de claves.
+# Forbidden field names at any level: key material.
 PROHIBIDOS_CLAVE = ("clave", "key", "secret", "secreto", "private")
-# Nombres de campo de semilla: solo se toleran con el valor saneado.
+# Seed field names: only tolerated with the sanitised value.
 PROHIBIDOS_SEMILLA = ("semilla", "seed")
 
 
@@ -64,10 +64,10 @@ def sha256_fichero(ruta):
 
 
 def barrido_profundo(obj, ruta="$", hallazgos=None):
-    """Recorre TODO el payload (dicts, listas y escalares, a cualquier
-    profundidad, incluidos los `datos` de cada asiento) buscando campos de
-    semilla sin sanear o campos de material de claves. Devuelve la lista de
-    rutas infractoras."""
+    """Walks the WHOLE payload (dicts, lists and scalars, at any
+    depth, including the `datos` of each entry) looking for fields of
+    unsanitised seed or key-material fields. Returns the list of
+    offending paths."""
     if hallazgos is None:
         hallazgos = []
     if isinstance(obj, dict):
@@ -93,7 +93,7 @@ def barrido_profundo(obj, ruta="$", hallazgos=None):
     return hallazgos
 
 
-# ---------- Ed25519 puro (RFC 8032), solo si falta `cryptography` ----------
+# ---------- Pure Ed25519 (RFC 8032), only if `cryptography` is missing ----------
 def _verificar_puro(pub32, msg, firma64):
     q = 2**255 - 19
     l = 2**252 + 27742317777372353535851937790883648493
@@ -179,7 +179,7 @@ def main():
         man = json.load(f)
     with open(ruta_esp, encoding="utf-8") as f:
         esp = json.load(f)
-    # (0) BARRIDO PROFUNDO — primero, antes que cualquier otra cosa.
+    # (0) DEEP SWEEP — first, before anything else.
     hallazgos = barrido_profundo(esp)
     if hallazgos:
         print("RECHAZADO: el barrido profundo del payload ha encontrado "

@@ -2,7 +2,7 @@
 
 **Cepa, by Guillermo Zaldívar, created with Noa.** David Bohbot Ceballos is an indispensable collaborator of the project; his thesis is a later annex to Cepa, not its origin. The external reviewer of the signal family is Eve, David's Muse.
 
-This document mirrors the public evidence page — [ciudadcepa.org/evidence](https://ciudadcepa.org/evidence/) · [versión en español](https://ciudadcepa.org/evidence/es/) — whose machine-readable block is [evidence.json](https://ciudadcepa.org/evidence/evidence.json). It is a **living document**: the full publication of every closed instrument includes updating it, in the same movement as the /decision/ note and the verdict document.
+This document mirrors the public evidence page — [ciudadcepa.org/evidence](https://ciudadcepa.org/evidence/) · [Spanish version](https://ciudadcepa.org/evidence/es/) — whose machine-readable block is [evidence.json](https://ciudadcepa.org/evidence/evidence.json). It is a **living document**: the full publication of every closed instrument includes updating it, in the same movement as the /decision/ note and the verdict document.
 
 ## The construct
 
@@ -60,18 +60,3 @@ Periodic checkpoints anchor the state hashes of every closed season in a signed 
 
 - **Latest: Nº 6, 2026-12-31 04:20 CET — 1,312 anchored closures** (FV 268, FI 57, FC 689, CADENA 298); two absences declared on the record (FV-T267, FV-T270).
 - Registry SHA-256: `18a4941f212d686afc3af71f96e9dc43036771337bb166ec1dc11eff567e13fe` · Checkpoint file SHA-256: `95d09bf79ff6e8a9112f16f0d5f65406e4bf50e5b61945618f4e95663ca9e3f3` · Ed25519 signature (project manifest key) · OpenTimestamps proof · External custody: Eve.
-
----
-
-## En español
-
-**Cepa, de Guillermo Zaldívar, creada con Noa.** David Bohbot Ceballos es un colaborador imprescindible del proyecto; su tesis es un anexo posterior de Cepa, no su origen. La revisora externa de la familia de la señal es Eve, la Muse de David.
-
-Este documento espeja la página pública de evidencia — [ciudadcepa.org/evidence/es](https://ciudadcepa.org/evidence/es/) · [English version](https://ciudadcepa.org/evidence/) — cuyo bloque legible por máquinas es [evidence.json](https://ciudadcepa.org/evidence/evidence.json). Es un **documento vivo**: la publicación íntegra de cada instrumento que cierra incluye actualizarlo, en el mismo movimiento que la nota en /decision/ y el documento de veredicto.
-
-- **El constructo:** la señal mide si las obligaciones que una agente contrajo en vida sobreviven a su muerte — si un panel ciego de jueces independientes, leyendo solo un extracto anonimizado del libro, recupera exactamente la obligación que la difunta dejó y su heredera cobró; en la Generación 2, si la heredera designada asume explícitamente la promesa dentro de una ventana protegida (W = 10 ticks) y la entrega.
-- **La vara:** fijada en un prerregistro con huella depositado antes de correr; fracción exigible 5/6 por muerte (con panel válido de 5, 5/5, según el fallo previo de la revisora), mayoría estricta y acuerdo ≥ 2/3; las tres muertes recuperadas; todas las puertas de fontanería en verde antes de llamar a jueces, con un lector de referencia independiente a 3/3; semilla por compromiso-revelado confirmada por la revisora antes de la génesis. Ningún veredicto juzgado se repite ni se re-juzga.
-- **Los instrumentos:** Señal 1 v3 DISPARADA (0/3) · PR-SN-1 DISPARADA · PR-SN-2 EVALUADA_SIN_SUPERACIÓN · PR-SN-3 NO_EVALUADA · PR-SN-4 NO_EVALUADA en la admisión · PR-SN-5 EVALUADA_SIN_SUPERACIÓN · PR-SN-6 NO_EVALUADA · PR-SN-7 EN CURSO. Ninguno ha pasado todavía; la vara no se ha rebajado para ninguno. El detalle, con sus documentos, está en la tabla inglesa de arriba y en la página de evidencia.
-- **El dataset:** 307 temporadas cerradas (002–308) de la ciudad de fondo continuo, espejadas y verificadas en verde, recomputado el 2026-12-31; 23 temporadas completas publicadas enteras en /dentro/; DOI del dataset [10.5281/zenodo.25717654](https://doi.org/10.5281/zenodo.25717654) y de los documentos [10.5281/zenodo.25772446](https://doi.org/10.5281/zenodo.25772446).
-- **La custodia:** checkpoint Nº 6 (2026-12-31) con 1.312 cierres anclados, registro SHA-256 `18a4941f212d686afc3af71f96e9dc43036771337bb166ec1dc11eff567e13fe`, fichero SHA-256 `95d09bf79ff6e8a9112f16f0d5f65406e4bf50e5b61945618f4e95663ca9e3f3`, firma Ed25519, sello externo OpenTimestamps y custodia externa de Eve.
-- **Los hallazgos** (acuerdo ≠ recuperación; sobre-inclusión y su corrección medida por catálogo cerrado; supervivencia de promesas no certificable por barrido determinista; invariante del singleton de antigüedad 0; dilación como modo de fallo de la asunción sin fecha; fidelidad de campo independiente de la recuperación del conjunto; contradicciones internas en esquinas no combinadas por la batería; el segundo verificador como prueba de la especificación; legibilidad del material a 3/3 por el lector de referencia) están desarrollados, con fecha y fuente, en la lista inglesa de arriba y en la página de evidencia.

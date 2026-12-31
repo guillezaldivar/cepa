@@ -1,9 +1,9 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Replica de Cepa (M9) [Eve (l), adoptado sin contraste]: export firmado del
-# libro completo e importacion con verificacion de cadena y de hash de estado.
-# La prueba de bifurcacion mide la salida del fundador: exportar, importar en
-# un entorno limpio, replay con hash de estado identico y reconocimiento de
-# una agente en la copia. Resucitar y bifurcar son la misma operacion.
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Cepa replica (M9) [Eve (l), adopted without cross-check]: signed export of the
+# complete ledger and import with chain and state-hash verification.
+# The fork test measures the founder's exit: export, import into
+# a clean environment, replay with identical state hash and recognition of
+# an agent in the copy. Resurrecting and forking are the same operation.
 import json
 import os
 import sys
@@ -13,7 +13,7 @@ from libro_mayor import LibroMayor, _canonico  # noqa: E402
 
 
 def exportar(libro, ruta_salida):
-    """Export firmado: libro completo + claves + hash de estado derivado."""
+    """Signed export: complete ledger + keys + derived state hash."""
     payload = {
         "version": 1,
         "semilla": libro.semilla,
@@ -30,8 +30,8 @@ def exportar(libro, ruta_salida):
 
 
 def importar(ruta_export, dir_destino):
-    """Importa un export en una carpeta limpia: escribe libro y claves,
-    verifica la cadena asiento a asiento y compara el hash de estado."""
+    """Imports an export into a clean folder: writes ledger and keys,
+    verifies the chain entry by entry and compares the state hash."""
     with open(ruta_export, "r", encoding="utf-8") as f:
         payload = json.load(f)
     os.makedirs(dir_destino, exist_ok=True)
@@ -50,9 +50,9 @@ def importar(ruta_export, dir_destino):
 
 
 def prueba_bifurcacion(libro_origen, dir_destino, agente):
-    """Prueba completa (v3 §8.6): export -> carpeta limpia -> replay -> hash
-    identico -> una agente reconocida en la copia por su clave y su historia."""
-    import simulacion  # importacion diferida: evita el ciclo replica<->simulacion
+    """Full test (v3 §8.6): export -> clean folder -> replay -> identical
+    hash -> an agent recognised in the copy by her key and her history."""
+    import simulacion  # deferred import: avoids the replica<->simulacion cycle
     ruta_export = os.path.join(dir_destino, "export-bifurcacion.json")
     os.makedirs(dir_destino, exist_ok=True)
     exp = exportar(libro_origen, ruta_export)

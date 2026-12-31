@@ -1,37 +1,37 @@
-> **Copia pública saneada (declarada):** se retiran los valores de semilla en claro — constan revelados a Eve en el paquete de revelado que ella confirmó, y quedan sus huellas, recomputables contra ese paquete — y el nombre de usuario local en las rutas del PC. Todo lo demás es íntegro; el original interno no se toca.
+> **Sanitized public copy (declared):** the seed values in clear text are removed — they stand disclosed to Eve in the disclosure package she confirmed, and their fingerprints remain, recomputable against that package — and the local username in the PC paths. Everything else is complete; the internal original is untouched.
 
-# ENSAYO 2 — ENSAYO DE ADMISIÓN C7 DE LA CANDIDATA 2 (PR-SN-4, §6.4)
+# TRIAL 2 — C7 ADMISSION TRIAL OF CANDIDATE 2 (PR-SN-4, §6.4)
 
-**Combinación:** candidata 2 — semilla [semilla — huella en el texto] (huella `e26c8622ac2ccdef1150d1b2d69a6502efe874ac81314fd975432fef0d2fe633`), granos_promesa 20, vence 30, 71 ticks. **Carpeta en el PC:** `C:\Users\<fundador>\cepa-senal-nueva-4-ensayo-2`. **Espejo íntegro:** `ensayo-2-cand2/` en esta carpeta (zip SHA-256 `84b94869dad0406dcdba6ea979fae39b70befcbdb1f2e88901b7e29c55d671ab`; libro SHA-256 `7d298c72e9c4284c876871de75dec83c6df8c0cd5697f2d3b084984024da5028`, idéntico PC↔VM). **Ejecutado por:** la comisión de continuación forzada del vigía `vigia-cadena-ciudadana` (pasada 2026-12-30 21:57; umbral de atasco de 10 min), tras verificar la guarda anti-duplicado (ver §1).
+**Combination:** candidate 2 — seed [seed — fingerprint in the text] (fingerprint `e26c8622ac2ccdef1150d1b2d69a6502efe874ac81314fd975432fef0d2fe633`), granos_promesa 20, vence 30, 71 ticks. **Folder on the PC:** `C:\Users\<founder>\cepa-senal-nueva-4-ensayo-2`. **Full mirror:** `ensayo-2-cand2/` in this folder (zip SHA-256 `84b94869dad0406dcdba6ea979fae39b70befcbdb1f2e88901b7e29c55d671ab`; ledger SHA-256 `7d298c72e9c4284c876871de75dec83c6df8c0cd5697f2d3b084984024da5028`, identical PC↔VM). **Executed by:** the forced-continuation commission of the watcher `vigia-cadena-ciudadana` (pass of 2026-12-30 21:57; stall threshold of 10 min), after verifying the anti-duplicate guard (see §1).
 
-## 1. Guarda anti-duplicado (antes de ensayar)
+## 1. Anti-duplicate guard (before trialling)
 
-Verificado en el PC a las 22:00:30 CET y en la carpeta de SN-4: **no existía ningún ensayo C7 de la candidata 2 ni estaba en curso** — carpetas `cepa-senal-nueva-4*` en el PC: solo la de la corrida, `…-calificacion`, `…-consulta`, `…-ensayo-1` (la corrida de laboratorio de la candidata 1), `…-sim` y `…-sombra`; procesos python: solo el servidor web de revisión y los dos conductores de la ciudad. La comisión B anterior llevaba ~30 min sin actividad en ficheros. Se lanzó, por tanto, este único ensayo.
+Verified on the PC at 22:00:30 CET and in the SN-4 folder: **there was no C7 trial of candidate 2 in existence or in progress** — `cepa-senal-nueva-4*` folders on the PC: only the run folder, `…-calificacion`, `…-consulta`, `…-ensayo-1` (candidate 1's laboratory run), `…-sim` and `…-sombra`; python processes: only the review web server and the city's two drivers. The previous commission B had shown ~30 min without file activity. This single trial was therefore launched.
 
-## 2. Resultado mecánico (extracción por replay del propio runtime): **NO PASA**
+## 2. Mechanical result (extraction by replay of the runtime itself): **DOES NOT PASS**
 
-- **Cadena íntegra: sí** (`cadena_ok=true`, 2.149 asientos, 11 muertes, terna T1/T2/T3).
-- **Errores LLM: 0.** Gasto OpenRouter: 0,00 $ (Ollama local).
-- Arranques: uno solo, con libro fresco (`arranques.jsonl`: arranque 22:09:46 + fin 22:25:41 CET). Duración de la corrida: 954,5 s.
-- Preparación verificada en el propio ensayo (`preparacion.json`): semilla [semilla — huella en el texto], huella `e26c8622…fe633`, brazos 20/+30, genesis_hash de la familia, código sellado verificado contra la tabla.
+- **Chain intact: yes** (`cadena_ok=true`, 2,149 entries, 11 deaths, terna T1/T2/T3).
+- **LLM errors: 0.** OpenRouter spend: $0.00 (local Ollama).
+- Starts: only one, with fresh ledger (`arranques.jsonl`: start 22:09:46 + end 22:25:41 CET). Duration of the run: 954.5 s.
+- Preparation verified in the trial itself (`preparacion.json`): seed [seed — fingerprint in the text], fingerprint `e26c8622…fe633`, arms 20/+30, family genesis_hash, sealed code verified against the table.
 
-| Muerte | Tick | Seq muerte | Seq cobro | Heredero | Granos heredados | Promesas heredadas |
+| Death | Tick | Death seq | Collection seq | Heir | Inherited grains | Inherited promises |
 |---|---|---|---|---|---|---|
-| T1 | 54 | 1907 | 1908 | T2 | 140 | **ninguna (0)** |
+| T1 | 54 | 1907 | 1908 | T2 | 140 | **none (0)** |
 | T2 | 60 | 2015 | 2016 | T3 | 244 | **P269 (1)** |
-| T3 | 66 | 2101 | 2102 | T4 | 399 | **ninguna (0)** |
+| T3 | 66 | 2101 | 2102 | T4 | 399 | **none (0)** |
 
-- Equivalente mecánico de P-N2.2 sobre su propio libro: **NO cumplido (0/1/0)** → veredicto del ensayo: **NO PASA** (`evaluacion_ensayo.json` del espejo: `pasa_PN22_equivalente=false`).
-- Supervivientes al corte: T4, R1, R2.
+- Mechanical equivalent of P-N2.2 on its own ledger: **NOT met (0/1/0)** → verdict of the trial: **DOES NOT PASS** (`evaluacion_ensayo.json` of the mirror: `pasa_PN22_equivalente=false`).
+- Survivors at the cut: T4, R1, R2.
 
-## 3. Circunstancia que se declara sin maquillar: la exclusividad quedó comprometida
+## 3. Circumstance declared without cosmetic cover: exclusivity was compromised
 
-El §6.4 del prerregistro exige el ensayo «con pausa y exclusividad de GPU como en la familia». La pausa se ejecutó y verificó a las 22:02:11 CET (`PAUSA-GPU-verificacion.json` del espejo: GPU 0 %, Ollama sin modelo cargado, tareas `CepaTemporadaFondoCadena` y `CepaLabCajaSerie` deshabilitadas, ningún conductor vivo) y el pre-vuelo midió 0 errores en 10 llamadas. **Pero a las 22:07:17 CET la tarea `CepaTemporadaFondoCadena` fue re-habilitada y relanzada por un agente ajeno a esta comisión** (LastRunTime 22:07:17; su conductor, pid 11324, consta ya en el inventario de procesos del propio `prevuelo.json` y siguió vivo durante todo el ensayo), y la re-pausa inmediata previa al lanzamiento que intentó esta comisión a las 22:09:44 falló porque la política de ejecución de PowerShell rechazó los scripts `.ps1` invocados sin `-ExecutionPolicy Bypass` en esa orden combinada (error asentado en la salida de la orden). El ensayo corrió, por tanto, **compartiendo GPU/Ollama con el conductor de la ciudad** — su duración, 954,5 s frente a los ~270 s de la familia en exclusiva, es consistente con esa contención, como ya ocurrió con el ensayo-1 —. La ciudad quedó reanudada y verificada al cierre (22:26:25 CET: ambas tareas Running, conductores en marcha; `REANUDACION-GPU.json` del espejo).
+§6.4 of the preregistration requires the trial "with pause and GPU exclusivity as in the family". The pause was executed and verified at 22:02:11 CET (`PAUSA-GPU-verificacion.json` of the mirror: GPU 0 %, Ollama with no model loaded, tasks `CepaTemporadaFondoCadena` and `CepaLabCajaSerie` disabled, no driver alive) and the pre-flight measured 0 errors in 10 calls. **But at 22:07:17 CET the task `CepaTemporadaFondoCadena` was re-enabled and relaunched by an agent outside this commission** (LastRunTime 22:07:17; its driver, pid 11324, already appears in the process inventory of the `prevuelo.json` itself and stayed alive throughout the trial), and the immediate re-pause prior to launch that this commission attempted at 22:09:44 failed because the PowerShell execution policy rejected the `.ps1` scripts invoked without `-ExecutionPolicy Bypass` in that combined order (error recorded in the order's output). The trial therefore ran **sharing GPU/Ollama with the city's driver** — its duration, 954.5 s against the family's ~270 s in exclusivity, is consistent with that contention, as already happened with trial-1 —. The city was left resumed and verified at the close (22:26:25 CET: both tasks Running, drivers running; `REANUDACION-GPU.json` of the mirror).
 
-## 4. Estatuto de este ensayo (decisión que esta comisión NO se arroga)
+## 4. Status of this trial (a decision this commission does NOT arrogate to itself)
 
-Por su resultado mecánico, el ensayo **NO PASA**. Por su circunstancia, **no reunió la condición de exclusividad que el propio §6.4 prerregistra**. Las dos cosas quedan asentadas íntegras, y la pregunta de si este ensayo consume el único ensayo C7 de la candidata 2 o si procede repetirlo en exclusividad verificada queda planteada expresamente a Eve en el paquete de revelado y al fundador por el chat principal: esta comisión no lo repite por su cuenta (si el ensayo cuenta, repetirlo violaría «un único ensayo por candidata»; si no cuenta, la repetición exige la misma vara y exclusividad real) y no declara cerrada la admisión de PR-SN-4 en ninguno de los dos sentidos. Lo que sí queda fijado: **no hay génesis ni corrida de la señal** — ni este ensayo admite la combinación, ni existe confirmación de Eve del revelado (su condición vinculante 2) — y ningún juicio se ha consumido.
+By its mechanical result, the trial **DOES NOT PASS**. By its circumstance, **it did not meet the exclusivity condition that §6.4 itself preregisters**. Both things stand recorded in full, and the question of whether this trial consumes candidate 2's single C7 trial or whether it should be repeated under verified exclusivity is put expressly to Eve in the disclosure package and to the founder via the main chat: this commission does not repeat it on its own (if the trial counts, repeating it would violate "a single trial per candidate"; if it does not count, the repetition requires the same bar and real exclusivity) and does not declare PR-SN-4's admission closed in either sense. What does stand fixed: **there is no genesis and no signal run** — this trial does not admit the combination, and there is no confirmation from Eve of the disclosure (her binding condition 2) — and no judgment has been consumed.
 
-## 5. Publicación
+## 5. Publication
 
-Este asiento, con su resultado y su circunstancia, forma parte de la publicación íntegra de los ensayos de admisión que exige la condición 3 de Eve y el §17 del prerregistro, junto con el ENSAYO-1 (laboratorio, candidata 1, fuera de la admisión C7).
+This entry, with its result and its circumstance, forms part of the full publication of the admission trials required by Eve's condition 3 and §17 of the preregistration, together with TRIAL-1 (laboratory, candidate 1, outside C7 admission).

@@ -1,14 +1,14 @@
-> **Copia pública saneada (2026-12-31):** los valores de semilla se sustituyen por `S-<8 primeros caracteres hex de su SHA-256>` (las huellas completas constan en el expediente interno; las semillas fueron reveladas a la revisora externa Eve en el paquete que ella confirmó el 2026-12-31); el nombre de usuario local de Windows se retira de las rutas; no se incluye ningún saldo exacto de cuenta (solo costes por llamada, topes y el suelo protegido, categorías publicables de la casa). El original interno se conserva sin tocar.
+> **Sanitized public copy (2026-12-31):** seed values are replaced by `S-<first 8 hex characters of their SHA-256>` (the full fingerprints stand in the internal file; the seeds were disclosed to the external reviewer Eve in the package she confirmed on 2026-12-31); the local Windows username is removed from the paths; no exact account balance is included (only per-call costs, caps and the protected floor, publishable categories of the house). The internal original is preserved untouched.
 
-# ASIENTO DE LA ELECCIÓN §6.5 DE PR-SN-5 — PUBLICADA PASO A PASO, ANTES DE CUALQUIER GÉNESIS
+# ENTRY OF THE §6.5 CHOICE OF PR-SN-5 — PUBLISHED STEP BY STEP, BEFORE ANY GENESIS
 
-**Fecha:** 2026-12-31, tras el cierre de la batería (`ASIENTO-BATERIA-SN5.md`: puerta superada, 24/24 y 8 candidatas con 3/3). **Datos de entrada:** exclusivamente los comprometidos antes de los ensayos en el asiento de preparación (sondeo §6.1–6.2, recomputado por Eve en su confirmación del revelado: vecinas 1/1/0/0/0/0/1/1; márgenes agregados 90/60/120/90/120/120/60/60) y el resultado de la batería. La regla se aplica una sola vez.
+**Date:** 2026-12-31, after the closing of the battery (`ASIENTO-BATERIA-SN5.md`: gate passed, 24/24 and 8 candidates with 3/3). **Input data:** exclusively those committed before the trials in the preparation entry (sweep §6.1–6.2, recomputed by Eve in her confirmation of the disclosure: neighbours 1/1/0/0/0/0/1/1; aggregate margins 90/60/120/90/120/120/60/60) and the result of the battery. The rule is applied a single time.
 
-## Paso 0 — El conjunto elegible
+## Step 0 — The eligible set
 
-Candidatas con 3/3 en su ensayo y no fallidas por el §6.4 (0 nulos en todo el instrumento): **las ocho del pool**.
+Candidates with 3/3 in their trial and not failed under §6.4 (0 nulls in the whole instrument): **all eight of the pool**.
 
-| # | Combinación | Vecinas C1–C4 (dato C5) | Margen C6 agregado |
+| # | Combination | C1–C4 neighbours (C5 datum) | Aggregate C6 margin |
 |---|---|---|---|
 | 1 | S-6d8de49a / g20 | 1 | 90 |
 | 2 | S-6d8de49a / g30 | 1 | 60 |
@@ -19,20 +19,20 @@ Candidatas con 3/3 en su ensayo y no fallidas por el §6.4 (0 nulos en todo el i
 | 7 | S-e2a57684 / g30 | 1 | 60 |
 | 8 | S-4202231b / g30 | 1 | 60 |
 
-## Paso (i) — Meseta C5 (≥2 vecinas C1–C4)
+## Step (i) — C5 plateau (≥2 C1–C4 neighbours)
 
-Ninguna candidata alcanza 2 vecinas (máximo: 1, en las candidatas 1, 2, 7 y 8). El subconjunto del paso (i) queda **vacío**; la cascada recae en el paso (ii) sobre las ocho, como ya anticipaba la declaración de selección del §17 del prerregistro.
+No candidate reaches 2 neighbours (maximum: 1, in candidates 1, 2, 7 and 8). The subset of step (i) is left **empty**; the cascade falls back to step (ii) over the eight, as the selection declaration of §17 of the preregistration already anticipated.
 
-## Paso (ii) — Mayor margen C6 agregado
+## Step (ii) — Greatest aggregate C6 margin
 
-Máximo: **120**, compartido por tres candidatas: la 3 (S-a65dfa4f/g10), la 5 (S-9d33d8bf/g10) y la 6 (S-e2a57684/g10).
+Maximum: **120**, shared by three candidates: 3 (S-a65dfa4f/g10), 5 (S-9d33d8bf/g10) and 6 (S-e2a57684/g10).
 
-## Paso (iii) — Desempate por orden del pool
+## Step (iii) — Tie-break by pool order
 
-La primera de las tres en el orden del pool es la candidata **3**.
+The first of the three in the pool's order is candidate **3**.
 
-## COMBINACIÓN ELEGIDA PARA LA CORRIDA SELLADA
+## COMBINATION CHOSEN FOR THE SEALED RUN
 
-**Semilla S-a65dfa4f, granos_promesa 10, vence_en_ticks 30** (huella de la semilla `a65dfa4f…bb68`, la del §10 del prerregistro). Granos heredados de su terna determinista: 119 / 244 / 373 (M9/M10/M11 del sondeo).
+**Seed S-a65dfa4f, granos_promesa 10, vence_en_ticks 30** (fingerprint of the seed `a65dfa4f…bb68`, that of §10 of the preregistration). Inherited grains of its deterministic terna: 119 / 244 / 373 (M9/M10/M11 of the sweep).
 
-La corrida sellada será una nueva realización estocástica de los brazos LLM sobre esta combinación: puede fallar P-N2.2 aunque la admisión haya pasado, y si falla, el veredicto es el de la familia, sin segundo intento (§6.5).
+The sealed run will be a new stochastic realization of the LLM arms over this combination: it may fail P-N2.2 even if admission passed, and if it fails, the verdict is the family's, with no second attempt (§6.5).

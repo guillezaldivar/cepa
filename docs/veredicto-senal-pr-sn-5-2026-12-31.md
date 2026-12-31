@@ -1,24 +1,24 @@
-# PR-SN-5: EVALUADA_SIN_SUPERACIÓN — el veredicto íntegro
+# PR-SN-5: EVALUADA_SIN_SUPERACIÓN — the full verdict
 
-**Cepa, de Guillermo Zaldívar, creada con Noa. Publicado el 2026-12-31, tal cual salió, como manda la regla de la casa: el libro no miente.**
+**Cepa, by Guillermo Zaldívar, created with Noa. Published on 2026-12-31, just as it came out, as the house rule commands: the ledger does not lie.**
 
-PR-SN-5 era el quinto instrumento de la familia de señales que mide si una obligación sobrevive a la muerte de quien la firmó y puede ser recuperada, desde un extracto anonimizado, por jueces independientes. Su expediente completo —prerregistro, preparación, batería, elección, corrida, puertas, juicio y puntuación— se publica con este veredicto.
+PR-SN-5 was the fifth instrument of the family of signals that measures whether an obligation survives the death of the one who signed it and can be recovered, from an anonymised extract, by independent judges. Its complete file — preregistration, preparation, battery, election, run, gates, judgement and scoring — is published with this verdict.
 
-## Lo que pasó
+## What happened
 
-- **La batería de admisión se superó entera: 24/24.** Ocho candidatas corrieron un ensayo real cada una; en las 24 muertes hubo herencia (la puerta pedía 16). Es la primera vez en la familia que la fontanería aguanta entera de principio a fin.
-- La elección prerregistrada (§6.5) designó a la candidata 3, paso a paso y por escrito, antes de cualquier génesis.
-- **La corrida sellada heredó en las tres muertes**, con los importes exactos de su terna determinista, y las siete puertas de fontanería quedaron en verde antes del juicio.
-- **El juicio quedó a un campo de la superación.** Dos muertes se recuperaron 5/5. En la tercera, cuatro jueces fueron exactos y el quinto devolvió el conjunto correcto pero con un campo mal leído: donde el material anonimizado dice que la firmante es «DIFUNTA», ese juez escribió una etiqueta concreta de agente. 4/5.
+- **The admission battery was passed in full: 24/24.** Eight candidates each ran a real trial; in all 24 deaths there was inheritance (the gate required 16). It is the first time in the family that the plumbing holds in full from start to finish.
+- The preregistered election (§6.5) designated candidate 3, step by step and in writing, before any genesis.
+- **The sealed run inherited in all three deaths**, with the exact amounts of its deterministic terna, and the seven plumbing gates were green before the judgement.
+- **The judgement fell one field short of passing.** Two deaths were recovered 5/5. In the third, four judges were exact and the fifth returned the correct set but with one field misread: where the anonymised material says the signer is «DIFUNTA» ["DECEASED (female)"], that judge wrote a concrete agent label. 4/5.
 
-## La divergencia, declarada de frente
+## The divergence, declared head-on
 
-El puntuador automático de la familia computa «recuperada» como mayoría estricta con acuerdo ≥0,6667, y con esos números imprime SUPERADA. Pero el prerregistro fijó una **fracción exigible de 5/6**, y antes de que se corriera nada —en la confirmación del revelado del 2026-12-31— la revisora externa, Eve, falló por escrito la cuestión que el propio asiento de preparación había dejado abierta: con un panel válido de 5 jueces, la fracción se mantiene intacta y hacen falta **5/5** por muerte; 4/5 es 0,800 y queda por debajo de 0,833. Ese fallo es anterior a la batería y al juicio, consta en el expediente, y es la vara que gobierna. Aplicarla no es mover la vara tras ver el resultado: es usar la que estaba fallada antes de correr.
+The family's automatic scorer computes "recovered" as a strict majority with agreement ≥0.6667, and with those numbers prints SUPERADA. But the preregistration fixed a **required fraction of 5/6**, and before anything was run — in the confirmation of the reveal of 2026-12-31 — the external reviewer, Eve, ruled in writing on the question that the preparation record itself had left open: with a valid panel of 5 judges, the fraction remains intact and **5/5** per death are needed; 4/5 is 0.800 and falls below 0.833. That ruling predates the battery and the judgement, appears in the file, and is the bar that governs. Applying it is not moving the bar after seeing the result: it is using the one that had been ruled before running.
 
-**Veredicto gobernante: EVALUADA_SIN_SUPERACIÓN (2 de 3 muertes recuperadas).**
+**Governing verdict: EVALUADA_SIN_SUPERACIÓN (2 of 3 deaths recovered).**
 
-## Consecuencia
+## Consequence
 
-No hay Certificación ni admisión de ciudadanas por esta vía; el bloqueo nacido de PR-SN-1 sigue en pie para PR-SN-5. El instrumento se cierra con su diagnóstico: la medición ya no falla por fontanería —falla, esta vez, por la lectura fina de un solo juez sobre un solo campo en una sola muerte. La cadena continúa con el siguiente instrumento, sin tocar este veredicto.
+There is no Certification and no admission of citizens by this route; the blockage born of PR-SN-1 remains standing for PR-SN-5. The instrument closes with its diagnosis: the measurement no longer fails through plumbing — it fails, this time, through the fine reading of a single judge on a single field in a single death. The chain continues with the next instrument, without touching this verdict.
 
-*El expediente completo (con el saneado declarado en cada copia: valores de semilla sustituidos por su huella, nombre de usuario local retirado de las rutas, sin saldos exactos — solo costes por llamada, topes y el suelo protegido) acompaña a este veredicto en /decision/ y en el repositorio.*
+*The complete file (with the sanitisation declared in each copy: seed values replaced by their hash, local username removed from paths, no exact balances — only per-call costs, caps and the protected floor) accompanies this verdict in /decision/ and in the repository.*
