@@ -1,27 +1,27 @@
-# © 2026 Guillermo Zaldívar — Proyecto Cepa Pública. Todos los derechos reservados.
-# Autoprueba de DEPOSITOS EN LUGARES v1 (diseno en
-# DISENO-DEPOSITOS-v1.md de esta carpeta; BORRADOR PENDIENTE DE
-# REVISION DE EVE):
-#   - depositar_contenido en sus tres formas (texto entero,
-#     referencia a obra, referencia a mensaje de plaza) y su
-#     derivacion por replay sobre el lugar;
-#   - recuperar_contenido como COPIA asentada: el deposito
-#     permanece, cada recuperacion es un asiento y su historia
-#     se deriva; el contenido servido es el depositado;
-#   - nulos honestos: clase no depositable, lugar/deposito
-#     inexistentes, forma invalida, texto vacio o excedido,
-#     referencia que no recomputa, cupos PIEDRA-P18/P19
-#     PROVISIONALES, regimen de creacion apagado;
-#   - el indice de contenidos del lugar (M-DEP-1) dentro de
-#     texto_obra y la cita de deposito desde una obra (M-DEP-2)
-#     asentada, derivada y servida;
-#   - el despacho por la via unica de la caja con el servicio
-#     de recuperacion en el resultado (M-DEP-3);
-#   - la herencia: los depositos viajan en la seccion de caja
-#     y se re-derivan en el libro nuevo;
-#   - cadena integra y replay con hash_estado identico tras
-#     recargar el libro desde el JSONL.
-# Libros de LABORATORIO; ningun proceso vivo al cerrar.
+# © 2026 Guillermo Zaldívar — Cepa Pública Project. All rights reserved.
+# Self-test of DEPOSITS IN PLACES v1 (design in
+# DISENO-DEPOSITOS-v1.md in this folder; DRAFT PENDING
+# EVE'S REVIEW):
+#   - depositar_contenido in its three forms (full text,
+#     reference to a work, reference to a plaza message) and its
+#     derivation by replay over the place;
+#   - recuperar_contenido as a RECORDED COPY: the deposit
+#     remains, each recovery is an entry and its history
+#     is derived; the content served is the deposited one;
+#   - honest nulls: non-depositable class, nonexistent place/deposit,
+#     invalid form, empty or exceeded text,
+#     reference that does not recompute, PIEDRA-P18/P19 quotas
+#     PROVISIONAL, creation regime off;
+#   - the place's index of contents (M-DEP-1) inside
+#     texto_obra and the deposit citation from a work (M-DEP-2)
+#     recorded, derived and served;
+#   - dispatch via the box's single route with the recovery
+#     service in the result (M-DEP-3);
+#   - inheritance: the deposits travel in the box section
+#     and are re-derived in the new ledger;
+#   - intact chain and replay with identical hash_estado after
+#     reloading the ledger from the JSONL.
+# LABORATORY ledgers; no live process on closing.
 import json
 import os
 import sys
@@ -75,7 +75,7 @@ def es_nulo(e, motivo=None):
 def main():
     cfg = cargar_cfg()
     libro = nuevo_libro("principal", cfg)
-    # Un sitio y una obra de texto, de autoras distintas
+    # A site and a text work, by different authors
     e_sitio = pd.inscribir_obra(
         libro, cfg, "L1", "La Estación de las Maletas",
         "Para guardar los ecos del exterior.", 2, clase="espacio")
@@ -91,7 +91,7 @@ def main():
         "He escuchado la lluvia torrencial de la DANA Adam.", 3)
     check("mensaje_plaza", e_msg["tipo"] == "mensaje_plaza")
 
-    # --- depositar: las tres formas ---
+    # --- deposit: the three forms ---
     texto_eco = ("Eco servido por la ventana: lluvias de la DANA "
                  "Adam sobre el distrito, 29-12-2026.")
     e_d1 = pd.depositar_contenido(libro, cfg, "L3", sitio, 4,
@@ -122,7 +122,7 @@ def main():
     check("deposito_no_toca_huella_obra",
           est["piedra"]["obras"][sitio]["n_tramos"] == 1)
 
-    # --- nulos honestos del deposito ---
+    # --- honest nulls of the deposit ---
     check("nulo_en_obra_de_texto", es_nulo(
         pd.depositar_contenido(libro, cfg, "L1", obra, 5, texto="x"),
         "clase_no_depositable"))
@@ -154,7 +154,7 @@ def main():
             referencia={"tipo": "objeto", "objeto": "x"}),
         "referencia_invalida"))
 
-    # --- recuperar: copia asentada, por otra y por la propia ---
+    # --- recover: recorded copy, by another and by the author herself ---
     e_r1, txt_r1 = pd.recuperar_contenido(libro, cfg, "L2", sitio,
                                           dep1, 6)
     check("recuperar_otra", e_r1["tipo"] == "recuperar_contenido"
@@ -185,14 +185,14 @@ def main():
     check("nulo_deposito_inexistente",
           es_nulo(e_rx, "deposito_inexistente") and txt_rx is None)
 
-    # --- el indice del lugar (M-DEP-1) ---
+    # --- the place index (M-DEP-1) ---
     vista = pd.texto_obra(libro.estado(), sitio, cfg["piedra"])
     check("indice_en_texto_obra",
           "Contenidos depositados en este lugar" in vista["texto"]
           and dep1 in vista["texto"]
           and "recuperado 2 vez/veces" in vista["texto"])
 
-    # --- la cita desde una obra (M-DEP-2) ---
+    # --- the citation from a work (M-DEP-2) ---
     e_cita = pd.inscribir_obra(
         libro, cfg, "L2", "Lo que la Estación guardaba",
         "Escribo desde lo guardado.", 7,
@@ -219,7 +219,7 @@ def main():
     check("sin_cita_asiento_de_siempre",
           "cita_deposito" not in e_obra["datos"])
 
-    # --- cupos provisionales P18/P19 ---
+    # --- provisional quotas P18/P19 ---
     libro2 = nuevo_libro("cupos", cfg)
     s2 = pd.inscribir_obra(libro2, cfg, "L1", "Sitio de cupos",
                            "Sitio.", 2, clase="lugar")["hash"]
@@ -242,7 +242,7 @@ def main():
     check("cupo_p19_septima_nula",
           es_nulo(e_r7, "ritmo_recuperaciones_excedido"))
 
-    # --- regimen apagado ---
+    # --- regime off ---
     cfg_off = cargar_cfg(piedra_creacion=False)
     libro3 = nuevo_libro("apagado", cfg_off)
     s3 = pd.inscribir_obra(libro3, cfg_off, "L1", "Sitio apagado",
@@ -252,7 +252,7 @@ def main():
     check("apagado_creacion_no_activa",
           es_nulo(e_off, "creacion_no_activa"), e_off["datos"])
 
-    # --- despacho por la via unica (M-DEP-3) ---
+    # --- dispatch via the single route (M-DEP-3) ---
     res_d, _ = acaja.aplicar_decision_caja(
         libro, cfg, "L1",
         {"accion": "depositar_contenido", "lugar": sitio,
@@ -272,7 +272,7 @@ def main():
           and res_r["recuperacion_piedra"]["texto"]
           == "Guardado por la via del despacho.", res_r)
 
-    # --- herencia: los depositos viajan y se re-derivan ---
+    # --- inheritance: the deposits travel and are re-derived ---
     ids = [a for a in libro.estado()["agentes"]]
     seccion = cont.seccion_caja(libro, ids, "libro-depositos")
     fila = [f for f in seccion["piedra_serializada"]["obras"]
@@ -290,7 +290,7 @@ def main():
           and deps4[0]["texto"] == texto_eco
           and len(deps4[0]["recuperaciones"]) == 2, deps4[:1])
 
-    # --- cadena y replay ---
+    # --- chain and replay ---
     ok_cadena, _ = libro.verificar_cadena()
     check("cadena_integra", ok_cadena)
     h1 = libro.hash_estado()
