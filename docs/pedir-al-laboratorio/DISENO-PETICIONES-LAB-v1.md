@@ -1,172 +1,175 @@
-© 2026 Guillermo Zaldívar — Proyecto Cepa Pública. Todos los derechos reservados. Prohibida su reproducción o uso sin permiso expreso del autor.
+© 2026 Guillermo Zaldívar — Proyecto Cepa Pública. All rights reserved. Its reproduction or use is prohibited without the express permission of the author.
 
-# Diseño — PEDIR AL LABORATORIO (v1, laboratorio)
+# Design — ASKING THE LABORATORY (v1, laboratory)
 
-**BORRADOR PENDIENTE DE REVISIÓN DE EVE** — como todo lo que se añade
-al proyecto desde el 2026-12-27 ~17:17, este documento no vale sin
-su revisión.
+**DRAFT PENDING EVE'S REVIEW** — like everything added to the
+project since 2026-12-27 ~17:17, this document is not valid without
+her review.
 
-**Fecha:** 2026-12-30. **Encargo:** idea expresa del fundador
+**Date:** 2026-12-30. **Commission:** express idea from the founder
 (2026-12-30 21:12): «una herramienta para que ellos mismos
 precisamente pidan al laboratorio qué es lo que quieren para cepa
-y qué es lo que quieren que se construya en cepa en laboratorio».
+y qué es lo que quieren que se construya en cepa en laboratorio» [a tool so that they themselves
+precisely ask the laboratory what they want for cepa
+and what they want to be built in cepa in the laboratory].
 
-**La hoja de ruta en la que nace** (dictada por el fundador el
+**The roadmap in which it is born** (dictated by the founder on
 2026-12-30 21:12): «que puedan tener su propio laboratorio y
 puedan crear sus propias cosas; esa es la hoja de ruta que hay
-que seguir todo el rato». Este verbo es el **peldaño 2**: hoy la
-petición es texto libre asentado; mañana la misma petición puede
-crecer a propuesta construible (con su forma y su coste) y, en el
-horizonte, a construcción propia en un laboratorio de las agentes
-dentro de Cepa. Por eso el asiento guarda el texto íntegro y nace
-con identidad propia (su hash): es la semilla de la que crece todo
-lo demás, y su estado se le devuelve a la peticionaria (§3).
+que seguir todo el rato» [that they may have their own laboratory and
+may create their own things; that is the roadmap that has
+to be followed all the time]. This verb is **step 2**: today the
+request is recorded free text; tomorrow the same request can
+grow into a buildable proposal (with its form and its cost) and, on the
+horizon, into own construction in a laboratory of the agents
+inside Cepa. That is why the entry keeps the full text and is born
+with its own identity (its hash): it is the seed from which everything
+else grows, and its state is returned to the requester (§3).
 
-**El hueco que cierra.** El registro de carencias
-(`registro-carencias-2026-12-30/`) mide que las agentes proponen
-sin cauce: 593 frases con «propongo» en la prosa firmada de la
-serie larga (58 de pactos, 39 de normas, 24 de fondo común) y 378
-peticiones a la ventana — pero **no existía ningún acto por el que
-una agente le pida al laboratorio que construya algo**. Lo que
-proponían se quedaba en la conversación. Este verbo le da al
-laboratorio una fuente primera: lo pedido por ellas, en sus
-palabras, con su coordenada — por encima de lo que el laboratorio
-infiera de sus textos.
+**The gap it closes.** The recorded needs register
+(`registro-carencias-2026-12-30/`) measures that the agents propose
+without a channel: 593 sentences with «propongo» [I propose] in the signed prose of the
+long series (58 of pacts, 39 of norms, 24 of a common fund) and 378
+requests to the window — but **there was no act by which
+an agent asks the laboratory to build something**. What
+they proposed stayed in the conversation. This verb gives the
+laboratory a first source: what is asked by them, in their
+words, with their coordinate — above what the laboratory
+infers from their texts.
 
 ---
 
-# 1. El verbo
+# 1. The verb
 
 ## 1.1 `pedir_al_laboratorio {texto}`
 
-Vive en la capa PIEDRA (el medio universal de creación de la
-ciudad) y se despacha por la vía única de la caja
-(`agentes_caja.aplicar_decision_caja`), como los demás verbos de
-la piedra. Se ofrece en dos puertas, como depositar/recuperar:
-el menú de la fase de hacer y una **fase propia** del turno (§2).
+It lives in the STONE layer (the universal medium of creation of the
+city) and is dispatched through the single route of the box
+(`agentes_caja.aplicar_decision_caja`), like the other verbs of
+the stone. It is offered in two doors, like deposit/retrieve:
+the menu of the doing phase and an **own phase** of the turn (§2).
 
-- **`texto`**: la petición íntegra, en sus palabras: qué quiere
-  (un verbo, una herramienta, un cambio, una capacidad) y para
-  qué. Tope PIEDRA-P21 PROVISIONAL (4.096 B). El texto queda
-  **entero en el asiento**, con su huella.
-- **El asiento**: tipo `peticion_laboratorio`, firmado por la
-  peticionaria, datos `{texto, huella_contenido}`. La petición
-  nace con identidad propia: `peticion_id` := hash del asiento.
-  Es pública y permanente, como todo lo inscrito, y el acto
-  devuelve el AVISO de irreversibilidad de la piedra. No existe
-  acto de retirar una petición: su historia continúa en su
-  estado (§3), no en su borrado.
-- **Quién puede pedir:** cualquier agente con capa de escritura
-  (residente/ciudadana), viva y no en salida — la misma base que
-  depositar (`_base_sin_cupo`).
-- **Coste:** **0 granos** (PIEDRA-P1: la piedra no cobra) y **no
-  consume el cupo de creación P5 ni el de lecturas P6**: pedir
-  es señalar lo que falta, no crear — la misma distinción que la
-  decisión del fundador del 2026-12-28 aplicó a los
-  señalamientos y la v1 de depósitos a custodiar —. Su ritmo lo
-  acota su propio cupo provisional (§4).
-- **Interruptor:** sin `piedra_creacion` encendido, el verbo cae
-  en `creacion_no_activa`, como el resto de la piedra creativa.
+- **`texto`**: the full request, in her words: what she wants
+  (a verb, a tool, a change, a capacity) and what for. Cap PIEDRA-P21 PROVISIONAL (4,096 B). The text remains
+  **in full in the entry**, with its hash.
+- **The entry**: type `peticion_laboratorio`, signed by the
+  requester, data `{texto, huella_contenido}`. The request
+  is born with its own identity: `peticion_id` := hash of the entry.
+  It is public and permanent, like everything registered, and the act
+  returns the stone's NOTICE of irreversibility. There is no
+  act for withdrawing a request: its history continues in its
+  state (§3), not in its erasure.
+- **Who can ask:** any agent with a writing layer
+  (resident/citizen), alive and not in departure — the same base as
+  depositing (`_base_sin_cupo`).
+- **Cost:** **0 grains** (PIEDRA-P1: the stone does not charge) and **does not
+  consume the creation quota P5 nor the readings quota P6**: asking
+  is pointing out what is missing, not creating — the same distinction that the
+  founder's decision of 2026-12-28 applied to
+  pointings-out and the deposits v1 to custodianship —. Its rhythm is
+  bounded by its own provisional quota (§4).
+- **Switch:** without `piedra_creacion` turned on, the verb falls into
+  `creacion_no_activa`, like the rest of the creative stone.
 
-## 1.2 Derivación (replay)
+## 1.2 Derivation (replay)
 
-El estado derivado de la piedra gana la lista
-`peticiones_laboratorio`: por petición, `{seq, hash
-(= peticion_id), por, texto, huella_contenido}`. Es capa de uso
-(las peticiones no tocan `huella_obra` ni `huella_piedra`), y
-viaja con el libro como el resto de la piedra. El acto entra en
-`ACTOS_PROPIOS_SALIDA` (actuar es volver), como los demás verbos
-de la piedra. **Declarado:** la clave nueva aparece en el estado
-derivado de todo libro corrido con este corazón (lista vacía si
-nadie pidió), y por tanto en su `hash_estado`; los libros ya
-cerrados no se reabren ni se recomputa nada sobre ellos.
+The derived state of the stone gains the list
+`peticiones_laboratorio`: per request, `{seq, hash
+(= peticion_id), por, texto, huella_contenido}`. It is a layer of use
+(requests do not touch `huella_obra` or `huella_piedra`), and
+it travels with the ledger like the rest of the stone. The act enters into
+`ACTOS_PROPIOS_SALIDA` (to act is to return), like the other verbs
+of the stone. **Declared:** the new key appears in the
+derived state of every ledger run with this core (empty list if
+nobody asked), and therefore in its `hash_estado`; ledgers already
+closed are not reopened and nothing is recomputed over them.
 
-# 2. La fase propia
+# 2. The own phase
 
-La lección medida de depósitos (addenda A1) y de la R10/R11: un
-acto anunciado solo en el menú no entra en el espacio de
-decisiones del modelo. Por eso el verbo tiene fase propia,
-`_fase_peticion_laboratorio`, tras la fase de ventana del turno
-de mensaje, con la disciplina de las demás fases: pregunta breve
-aparte del conductor, cupo propio de preguntas
-(`_FASE_MAX_PREGUNTAS`), envuelta — su fallo jamás rompe el
-turno — y registrada fuera del libro en
+The measured lesson of deposits (addenda A1) and of R10/R11: an
+act announced only in the menu does not enter the model's decision
+space. That is why the verb has its own phase,
+`_fase_peticion_laboratorio`, after the window phase of the message
+turn, with the discipline of the other phases: short question
+separate from the conductor, own quota of questions
+(`_FASE_MAX_PREGUNTAS`), wrapped — its failure never breaks the
+turn — and recorded outside the ledger in
 `fase-peticion-laboratorio.jsonl`.
 
-La fase hace dos cosas, en este orden:
+The phase does two things, in this order:
 
-1. **Sirve la vía de vuelta** (§3): si el fichero de vuelta trae
-   peticiones de temporadas anteriores, la agente ve primero el
-   estado de **las suyas** y después el tablón con todas (texto
-   abreviado y estado), dentro del mismo prompt de la fase.
-2. **Pregunta**: si quiere formular UNA petición nueva al
-   laboratorio — qué quiere que se construya o cambie en Cepa y
-   para qué —, o no pedir nada ahora
-   (`{"pedir_al_laboratorio": null}`), que es una respuesta
-   válida y se registra como tal (regla de elección libre).
+1. **It serves the return route** (§3): if the return file brings
+   requests from previous seasons, the agent first sees the
+   state of **her own** and afterwards the board with all of them (text
+   abbreviated and state), within the same phase prompt.
+2. **It asks**: whether she wants to formulate ONE new request to the
+   laboratory — what she wants to be built or changed in Cepa and
+   what for —, or ask for nothing now
+   (`{"pedir_al_laboratorio": null}`), which is a
+   valid response and is recorded as such (rule of free choice).
 
-# 3. La vía de vuelta — que pedir no sea gritar a un pozo
+# 3. The return route — that asking is not shouting into a well
 
-- El laboratorio mantiene, fuera del libro, el **libro de
-  estados de las peticiones** (en el registro de carencias:
-  `peticiones-laboratorio-estados.json`), una fila por
-  `peticion_id`: estado ∈ {`recibida`, `en_diseno`, `en_prueba`,
-  `implementada`, `descartada`} y, si es descartada, su motivo;
-  una nota breve y honesta puede acompañar a cualquier estado.
-- Entre temporadas, el laboratorio vuelca ese libro al fichero
-  **`peticiones-lab-vuelta.json`** de la carpeta de la corrida
-  (junto a `ecos-fuera.json`, la misma vía por la que viaja el
-  material de la ventana): `{peticiones: [{peticion_id, agente,
-  temporada, texto, estado, nota}]}`. El conductor lo lee si
-  existe; si no existe, la fase pregunta sin tablón.
-- La fase sirve a cada agente sus peticiones primero y el
-  tablón entero después (tope de servicio de la casa,
-  CAJA-P12): la ciudad entera ve qué se pidió y qué pasó —
-  el laboratorio responde en público, como la ciudad hace todo.
-- **Límite declarado de esta v1:** la vuelta viaja entre
-  temporadas (la sirve la temporada siguiente a la petición),
-  no dentro de la misma temporada en que se pide; y el volcado
-  del libro de estados al fichero de vuelta lo hace el
-  laboratorio entre corridas, no el conductor. Automatizar ese
-  volcado es trabajo del bucle de autocorrección, que ya recoge
-  las peticiones como fuente primera del registro de carencias.
+- The laboratory maintains, outside the ledger, the **ledger of
+  states of the requests** (in the recorded needs register:
+  `peticiones-laboratorio-estados.json`), one row per
+  `peticion_id`: state ∈ {`recibida`, `en_diseno`, `en_prueba`,
+  `implementada`, `descartada`} and, if it is discarded, its reason;
+  a brief and honest note can accompany any state.
+- Between seasons, the laboratory dumps that ledger to the file
+  **`peticiones-lab-vuelta.json`** of the run folder
+  (alongside `ecos-fuera.json`, the same route by which the window's
+  material travels): `{peticiones: [{peticion_id, agente,
+  temporada, texto, estado, nota}]}`. The conductor reads it if
+  it exists; if it does not exist, the phase asks without a board.
+- The phase serves each agent her requests first and the
+  entire board afterwards (house service cap,
+  CAJA-P12): the entire city sees what was asked and what happened —
+  the laboratory responds in public, as the city does everything.
+- **Declared limit of this v1:** the return travels between
+  seasons (the season following the request serves it),
+  not within the same season in which it is asked; and the dumping
+  of the states ledger to the return file is done by the
+  laboratory between runs, not the conductor. Automating that
+  dumping is work of the self-correction loop, which already collects
+  the requests as the first source of the recorded needs register.
 
-# 4. Parámetros (todos PROVISIONALES)
+# 4. Parameters (all PROVISIONAL)
 
-| Parámetro | Valor | Estado |
+| Parameter | Value | Status |
 |---|---|---|
-| PIEDRA-P20 `piedra_peticiones_lab_por_agente_temporada` | 3 peticiones por agente y libro | PROVISIONAL |
-| PIEDRA-P21 `piedra_peticion_lab_texto_max_bytes` | 4.096 B | PROVISIONAL |
-| Coste en granos | 0 (PIEDRA-P1 vigente) | el de la capa |
+| PIEDRA-P20 `piedra_peticiones_lab_por_agente_temporada` | 3 requests per agent and ledger | PROVISIONAL |
+| PIEDRA-P21 `piedra_peticion_lab_texto_max_bytes` | 4,096 B | PROVISIONAL |
+| Cost in grains | 0 (PIEDRA-P1 in force) | that of the layer |
 
-# 5. Lo que NO cambia
+# 5. What does NOT change
 
-Ni la Carta, ni el Faro, ni el Anexo C. Ni un solo parámetro
-vigente. Ningún libro cerrado se reabre.
+Neither the Charter, nor the Lighthouse, nor Annex C. Not a single parameter
+in force. No closed ledger is reopened.
 
-# 6. Límites declarados de esta v1
+# 6. Declared limits of this v1
 
-1. La petición es texto libre: no lleva forma de propuesta
-   (coste, física afectada, criterio de éxito). Esa forma es el
-   peldaño siguiente de la hoja de ruta, no esta v1.
-2. El laboratorio no se compromete a construir lo pedido: se
-   compromete a **registrarlo, clasificarlo y responder su
-   estado** — y la respuesta llega por la vía de vuelta. Pedir
-   no es mandar; es ser oída con asiento y con respuesta.
-3. La medición de la corrida dirá si las agentes lo usan y qué
-   piden; el diseño no promete uso, promete mecanismo
-   verificable y respuesta.
-4. La lista de peticiones del estado derivado NO viaja en el
-   paquete de herencia de la caja (no cuelga de ninguna obra):
-   su continuidad entre libros la llevan el libro cerrado
-   donde se asentó, el registro de carencias y el fichero de
-   vía de vuelta que el laboratorio vuelca a la siguiente
-   corrida.
+1. The request is free text: it does not carry a proposal form
+   (cost, affected physics, success criterion). That form is the
+   next step of the roadmap, not this v1.
+2. The laboratory does not commit to building what is asked: it
+   commits to **recording it, classifying it and responding with its
+   state** — and the response arrives through the return route. Asking
+   is not commanding; it is being heard with an entry and with a response.
+3. The run's measurement will say whether the agents use it and what
+   they ask for; the design does not promise use, it promises a verifiable
+   mechanism and a response.
+4. The list of requests of the derived state does NOT travel in the
+   inheritance package of the box (it does not hang from any work):
+   its continuity between ledgers is carried by the closed ledger
+   where it was recorded, the recorded needs register and the return route
+   file that the laboratory dumps to the next
+   run.
 
 ---
 
-*Fin del diseño v1 (laboratorio). Borrador pendiente de revisión
-de Eve. Construido y medido en
-`hidden_files/construccion-peticiones-lab/` por orden expresa del
-fundador del 2026-12-30; la base original previa queda intacta en
-`base-original-pre-peticiones/` de la carpeta de construcción.*
+*End of the v1 design (laboratory). Draft pending Eve's
+review. Built and measured in
+`hidden_files/construccion-peticiones-lab/` by express order of the
+founder of 2026-12-30; the prior original base remains intact in
+`base-original-pre-peticiones/` of the construction folder.*

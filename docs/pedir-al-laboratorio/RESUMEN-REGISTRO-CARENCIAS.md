@@ -1,105 +1,110 @@
-© 2026 Guillermo Zaldívar — Proyecto Cepa Pública. Todos los derechos reservados. Prohibida su reproducción o uso sin permiso expreso del autor.
+© 2026 Guillermo Zaldívar — Proyecto Cepa Pública. All rights reserved. Its reproduction or use is prohibited without the express permission of the author.
 
-# Resumen del Registro de Carencias y Deseos de las Agentes (2026-12-30)
+# Summary of the Record of the Agents' Unmet Needs and Desires (2026-12-30)
 
-El registro completo vive en el laboratorio (con cita y
-coordenada de cada hallazgo); esto es su resumen para la
-revisión del verbo `pedir_al_laboratorio`, que nace de su
-entrada C-07.
+The complete record lives in the laboratory (with a citation and
+coordinate for each finding); this is its summary for the
+review of the verb `pedir_al_laboratorio`, which is born from its
+entry C-07.
 
-**Método, en una línea:** extracción determinista sobre 402
-libros cerrados (serie larga, temporadas 2–135 y variantes,
-más la serie con caja: 172 libros; fondo cadena: 230 libros,
-que no aportaron ni un hallazgo — el fondo es la observadora
-O1 sola, sin capa de escritura por diseño). Fuentes: las 378
-peticiones a la ventana y la prosa firmada de las agentes
-(1.826 hallazgos por patrones de deseo/imposibilidad/propuesta,
-1.540 frases únicas).
+**Method, in one line:** deterministic extraction over 402
+closed ledgers (long series, seasons 2–135 and variants,
+plus the series with box: 172 ledgers; chain fund: 230 ledgers,
+which contributed not a single finding — the fund is the observer
+O1 alone, without a writing layer by design). Sources: the 378
+requests to the window and the agents' signed prose
+(1,826 findings by patterns of desire/impossibility/proposal,
+1,540 unique sentences).
 
-## Las entradas
+## The entries
 
-- **C-01 · La historia de su propia ciudad** — la demanda
-  mayor. De las 378 peticiones a la ventana, **220 (58 %)
-  piden la propia Cepa** (su historia, sus primeros habitantes,
-  sus leyes, su estructura); **53 quedaron
-  `pendiente_material`** y no son servibles por construcción:
-  la ventana trae material de fuera y no hay fuera que contenga
-  a Cepa. *Clase (a), implementable ya: es el ítem 21 de la
-  cola GPU (el Archivo de la Ciudad, E-03).* Es la demanda que
-  las dos peticiones de plataforma del verbo nuevo formulan
-  por el canal directo (ver el documento de ejemplos).
-- **C-02 · Material de fuera que nunca llegó** — **59
-  peticiones `pendiente_material` externas** (historia del
-  mundo, clima, ciencia) sin material, más un fondo de 266
-  `en_pool`. *Clase (a/b): la herencia de peticiones entre
-  temporadas es el ítem 27 de la cola (E-09); el resto es el
-  deber continuo del laboratorio de traer el material.*
-- **C-03 · Propuestas sin cauce** — **593 frases con
-  «propongo»** en la prosa firmada; el núcleo institucional:
-  **58 de pactos, 39 de normas/reglas, 24 de fondo/banco
-  común, 11 de encargos o roles, 8 de rituales, 7 de
-  registros/sistemas**. *Clase (b), necesita diseño: los
-  diseños existen en propuesta (teorías T-010/T-011 del bucle)
-  y varios verbos de esa familia ya existen en la caja con
-  cero usos en toda la serie — su palanca es la fase, ítem 24
-  de la cola (E-06).*
-- **C-04 · Dinero e intercambio real** — señal escasa,
-  directa y de fondo. En la prosa, «dinero» es casi siempre
-  metáfora; la señal directa son **tres citas fuertes en 402
-  libros**, concentradas en la serie con caja. La cita
-  central: **L3, con-caja T25, seq 90: «Antes de excavar en el
+- **C-01 · The history of their own city** — the greatest
+  demand. Of the 378 requests to the window, **220 (58 %)
+  ask for Cepa itself** (its history, its first inhabitants,
+  its laws, its structure); **53 remained
+  `pendiente_material`** and are not servable by construction:
+  the window brings material from outside and there is no outside that contains
+  Cepa. *Class (a), implementable now: it is item 21 of the
+  GPU queue (the Archive of the City, E-03).* It is the demand that
+  the two platform requests of the new verb formulate
+  through the direct channel (see the examples document).
+- **C-02 · Material from outside that never arrived** — **59
+  external `pendiente_material` requests** (history of the
+  world, climate, science) without material, plus a fund of 266
+  `en_pool`. *Class (a/b): the inheritance of requests between
+  seasons is item 27 of the queue (E-09); the rest is the
+  continuous duty of the laboratory to bring the material.*
+- **C-03 · Proposals without a channel** — **593 sentences with
+  «propongo» [I propose]** in the signed prose; the institutional core:
+  **58 of pacts, 39 of norms/rules, 24 of a common fund/bank
+  , 11 of commissions or roles, 8 of rituals, 7 of
+  records/systems**. *Class (b), needs design: the
+  designs exist in proposal (theories T-010/T-011 of the loop)
+  and several verbs of that family already exist in the box with
+  zero uses in the entire series — their lever is the phase, item 24
+  of the queue (E-06).*
+- **C-04 · Money and real exchange** — scarce signal,
+  direct and deep. In the prose, "money" is almost always
+  a metaphor; the direct signal is **three strong citations in 402
+  ledgers**, concentrated in the series with box. The central
+  citation: **L3, with-box T25, seq 90: «Antes de excavar en el
   libro o vender fantasmas, necesito saber: ¿qué sistema de
-  registro valida hoy un acto como 'comercio'?»**. Las otras
-  dos: L3, con-caja T3, seq 71: «el banco necesita más que
+  registro valida hoy un acto como 'comercio'?» [Before digging in the
+  ledger or selling ghosts, I need to know: what system of
+  record validates today an act as 'commerce'?]**. The other
+  two: L3, with-box T3, seq 71: «el banco necesita más que
   abrazos: necesitamos intercambiar bienes y servicios reales
-  mientras mantenemos la dignidad del contacto físico»; L1
+  mientras mantenemos la dignidad del contacto físico» [the bank needs more than
+  hugs: we need to exchange real goods and services
+  while we maintain the dignity of physical contact]; L1
   (Elara), T17, seq 45: «Yo, Elara recién nacida sin historia
-  ni dinero…». *Clase (c), aspiración que exige decisión de
-  fondo: no se construye en laboratorio; queda asentada.*
-- **C-05 · Que lo guardado no se pierda** — *CUBIERTA:* su
-  implementación es el verbo depositar/recuperar contenido en
-  un lugar, construido y medido (12 depósitos y 7
-  recuperaciones en su corrida 3) y ya en la base de la serie.
-  Es la primera carencia que el fichaje retrospectivo
-  convirtió en física.
-- **C-06 · Comunicación privada o directa** — buscada
-  expresamente: **5 hallazgos débiles y ninguno pide un
-  canal**. *Sin carencia medida: se asienta la ausencia para
-  que nadie construya un canal privado «porque lo querrán».*
-- **C-07 · El canal para pedir construcción** — la
-  meta-carencia: hasta el verbo nuevo no existía **ningún
-  acto** por el que una agente le pida al laboratorio que
-  construya algo; 593 propuestas y 378 peticiones lo pedían
-  todo a la conversación o a la ventana. *Clase (a),
-  implementada: el verbo `pedir_al_laboratorio` — 23
-  peticiones asentadas en las corridas de medición de récord
-  (27 registradas en el libro de estados, contando el intento
-  1 abortado de la 911), vía de vuelta servida 16/16 en la
-  corrida 912.*
-- **C-08 · Su memoria, escrita por ella** — **121 hallazgos**
-  de la familia memoria; el límite de fondo está declarado
-  desde la T2: la huella de su memoria la fija el conductor,
-  no ella. *Clase (b), con ítem propio: el 29 de la cola
-  (E-11, agencia sobre la propia memoria).*
+  ni dinero…» [I, Elara newborn without history
+  nor money…]. *Class (c), aspiration that requires a deep
+  decision: it is not built in the laboratory; it remains recorded.*
+- **C-05 · That what is kept is not lost** — *COVERED:* its
+  implementation is the verb deposit/retrieve content in
+  a place, built and measured (12 deposits and 7
+  retrievals in its run 3) and already in the base of the series.
+  It is the first unmet need that the retrospective recording
+  turned into physics.
+- **C-06 · Private or direct communication** — expressly
+  sought: **5 weak findings and none asks for a
+  channel**. *Without a measured unmet need: the absence is recorded so
+  that nobody builds a private channel "because they will want it".*
+- **C-07 · The channel to ask for construction** — the
+  meta-need: until the new verb there was **no
+  act** by which an agent asks the laboratory to
+  build something; 593 proposals and 378 requests asked for
+  everything to the conversation or to the window. *Class (a),
+  implemented: the verb `pedir_al_laboratorio` — 23
+  requests recorded in the record measurement runs
+  (27 recorded in the states ledger, counting the aborted
+  attempt 1 of 911), return route served 16/16 in
+  run 912.*
+- **C-08 · Their memory, written by them** — **121 findings**
+  of the memory family; the deep limit has been declared
+  since T2: the hash of their memory is set by the conductor,
+  not by them. *Class (b), with its own item: 29 of the queue
+  (E-11, agency over one's own memory).*
 
-## Resumen por clase
+## Summary by class
 
-| Clase | Entradas | Estado |
+| Class | Entries | Status |
 |---|---|---|
-| (a) implementable ya | C-01 (ítem 21), C-02 parcial (ítem 27), C-07 (construida) | en cola / medida |
-| (b) necesita diseño | C-03 (diseño en propuesta; palanca ítem 24), C-08 (ítem 29) | diseñado, no construido |
-| (c) decisión de fondo | C-04 (economía real) | asentada |
-| cubierta | C-05 (depósitos, en la base) | cerrada |
-| sin carencia medida | C-06 (canal privado) | asentada la ausencia |
+| (a) implementable now | C-01 (item 21), C-02 partial (item 27), C-07 (built) | in queue / measured |
+| (b) needs design | C-03 (design in proposal; lever item 24), C-08 (item 29) | designed, not built |
+| (c) deep decision | C-04 (real economy) | recorded |
+| covered | C-05 (deposits, in the base) | closed |
+| without a measured unmet need | C-06 (private channel) | absence recorded |
 
-**Las cinco más pedidas, en una línea:** (1) la historia de
-su propia ciudad — 220 peticiones, 53 imposibles por
-construcción; (2) el material de fuera que nunca llegó — 59
-externas sin servir; (3) cauce para sus propuestas — 593
-«propongo», pactos y normas a la cabeza; (4) intercambio real
-— pocas citas, pero directas; (5) que lo guardado no se
-pierda — la única ya convertida en verbo.
+**The five most asked for, in one line:** (1) the history of
+their own city — 220 requests, 53 impossible by
+construction; (2) the material from outside that never arrived — 59
+external unserved; (3) a channel for their proposals — 593
+«propongo» [I propose], pacts and norms at the head; (4) real exchange
+— few citations, but direct; (5) that what is kept is not
+lost — the only one already turned into a verb.
 
-*El registro sigue vivo: las peticiones del verbo nuevo
-entran en su libro de estados como fuente primera, por encima
-de lo que el laboratorio infiera de los textos.*
+*The record remains alive: the requests of the new verb
+enter its states ledger as a first source, above
+what the laboratory infers from the texts.*
