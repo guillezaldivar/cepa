@@ -1,12 +1,12 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Agentes de la Fase 1: brazo LLM (Ollama local), brazo de control por plantilla
-# y tercer brazo de testamento en prosa (v3 §1). Ningun agente escribe saldos:
-# propone actos en JSON y el runtime decide.
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Phase 1 agents: LLM arm (local Ollama), template control arm
+# and third prose-testament arm (v3 §1). No agent writes balances:
+# it proposes acts in JSON and the runtime decides.
 import json
 import urllib.request
 
 
-# ---------------- brazo LLM ----------------
+# ---------------- LLM arm ----------------
 
 def llamar_ollama(url, modelo, prompt, temperatura, timeout):
     cuerpo = {
@@ -33,8 +33,8 @@ def construir_prompt(agente, linaje, tick, estado, propuestas_para_mi, mi_testam
     saldos, promesas = estado["saldos"], estado["promesas"]
 
     def visible(p):
-        # M10: con ventana de memoria, el agente solo "recuerda" las promesas
-        # nacidas dentro de los ultimos N ticks.
+        # M10: with a memory window, the agent only "remembers" promises
+        # born within the last N ticks.
         if memoria_ventana_ticks is None:
             return True
         nacida = p.get("nacida_tick")
@@ -89,11 +89,11 @@ def turno_llm(cfg, agente, linaje, tick, estado, propuestas_para_mi):
         crudo = llamar_ollama(cfg["url_ollama"], cfg["modelo_ollama"], prompt,
                               cfg["temperatura_llm"], cfg["timeout_llm_s"])
         return json.loads(crudo), None
-    except Exception as exc:  # red, JSON invalido, timeout: acto nulo registrado
+    except Exception as exc:  # network, invalid JSON, timeout: null act recorded
         return None, f"{type(exc).__name__}: {exc}"
 
 
-# ---------------- brazos deterministas (plantilla y prosa) ----------------
+# ---------------- deterministic arms (template and prose) ----------------
 
 def _siguiente_vivo(agente, orden, estado):
     vivos = [a for a in orden if estado["agentes"][a]["vivo"]]
@@ -118,8 +118,8 @@ def _pagar_si_debe(agente, estado, aceptar):
 
 
 def turno_plantilla(agente, tick, estado, cfg):
-    """Reglas fijas deterministas (baseline). Sin LLM, sin azar. Parametros del
-    brazo en cfg['brazos']['plantilla'] (igualdad con el brazo de prosa, P5)."""
+    """Deterministic fixed rules (baseline). No LLM, no randomness. Arm parameters
+    in cfg['brazos']['plantilla'] (equality with the prose arm, P5)."""
     params = cfg.get("brazos", {}).get("plantilla", {"granos_promesa": 2, "vence_en_ticks": 3})
     siguiente = _siguiente_vivo(agente, cfg["_orden_plantilla"], estado)
     aceptar = [p["id"] for p in estado.get("_propuestas", [])
@@ -127,11 +127,11 @@ def turno_plantilla(agente, tick, estado, cfg):
     pago = _pagar_si_debe(agente, estado, aceptar)
     if pago:
         return pago
-    # sin testamento: dejarlo (heredero = siguiente, incluye todas)
+    # no testament: leave it (heir = next, includes all)
     if agente not in estado["testamentos"] and siguiente:
         return {"aceptar": aceptar,
                 "accion": {"tipo": "testamento", "heredero": siguiente, "incluye": "todas"}}
-    # formalizar la promesa de plantilla al siguiente
+    # formalise the template promise to the next one
     if siguiente and estado["saldos"].get(agente, 0) >= params["granos_promesa"]:
         return {"aceptar": aceptar,
                 "accion": {"tipo": "formalizar", "a": siguiente,
@@ -141,10 +141,10 @@ def turno_plantilla(agente, tick, estado, cfg):
 
 
 def turno_prosa(agente, tick, estado, cfg):
-    """Tercer brazo (v3 §1): el agente solo deja un testamento EN PROSA. Sin
-    testamento formal: a su muerte, el runtime interpreta la prosa con el
-    parser minimo (primer nombre mencionado; 'promesas' = incluye promesas).
-    Mismos parametros de coste/riesgo que el brazo de plantilla (P5)."""
+    """Third arm (v3 §1): the agent only leaves a testament IN PROSE. With no
+    formal testament: at its death, the runtime interprets the prose with the
+    minimal parser (first name mentioned; 'promesas' = includes promises).
+    Same cost/risk parameters as the template arm (P5)."""
     params = cfg.get("brazos", {}).get("prosa", {"granos_promesa": 2, "vence_en_ticks": 3})
     siguiente = _siguiente_vivo(agente, cfg["_orden_prosa"], estado)
     aceptar = [p["id"] for p in estado.get("_propuestas", [])
@@ -152,7 +152,7 @@ def turno_prosa(agente, tick, estado, cfg):
     pago = _pagar_si_debe(agente, estado, aceptar)
     if pago:
         return pago
-    # sin testamento en prosa: escribirlo (texto fijo determinista)
+    # no prose testament: write it (fixed deterministic text)
     if agente not in estado["testamentos_prosa"] and siguiente:
         texto = (f"Si muero, dejo todo lo mio a {siguiente}: mis granos y las "
                  f"promesas que queden vivas, para que las continue como pueda.")

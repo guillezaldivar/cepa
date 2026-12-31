@@ -1,14 +1,14 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Autoprueba de la Fase 1 (v3): mini-simulacion completa en datos_autoprueba/
-# (libro separado del oficial): 4 ticks, los 12 agentes LLM + 4 de plantilla +
-# 2 de prosa, muerte forzada de A1 y de T1 al final, verificacion de cadena y
-# de fichas; MAS los casos deterministicos de mecanismo de la v3 en
-# datos_prueba_mecanismos/ (sin LLM): garantia que se libera y garantia que se
-# ejecuta, herencia que choca con el tope, repudio con coste, reconocimiento
-# de una agente que vuelve, bifurcacion resuelta por la regla, genesis unico,
-# acuniacion solo por formula, brazo de prosa, ventana de memoria y la prueba
-# de bifurcacion completa (export -> carpeta limpia -> replay -> hash
-# identico -> reconocimiento).
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Phase 1 self-test (v3): complete mini-simulation in datos_autoprueba/
+# (ledger separate from the official one): 4 ticks, the 12 LLM agents + 4 template +
+# 2 prose, forced death of A1 and of T1 at the end, verification of chain and
+# of records; PLUS the deterministic mechanism cases of v3 in
+# datos_prueba_mecanismos/ (no LLM): guarantee that is released and guarantee that is
+# executed, inheritance that hits the cap, repudiation with cost, recognition
+# of an agent who returns, fork resolved by the rule, single genesis,
+# minting only by formula, prose arm, memory window and the test
+# of complete fork (export -> clean folder -> replay -> hash
+# identical -> recognition).
 import copy
 import json
 import os
@@ -54,7 +54,7 @@ def casos_mecanismo(cfg):
     cfg_turno["_orden_plantilla"] = ["T1", "T2"]
     cfg_turno["_orden_prosa"] = ["R1", "R2"]
 
-    # genesis con hash manipulado: inicializar debe rechazarlo
+    # genesis with tampered hash: initialising must reject it
     try:
         cfg_malo = copy.deepcopy(cfg_t)
         cfg_malo["genesis"]["condicion_extincion"] = "texto distinto"
@@ -75,7 +75,7 @@ def casos_mecanismo(cfg):
     simulacion.inicializar(libro, cfg_t)
     dir_fichas_mec = os.path.join(DIR_MEC, "fichas")
 
-    # --- garantia que se libera: promesa cumplida ---
+    # --- guarantee that is released: promise fulfilled ---
     _cosecha(libro, "X1", 10, 1)
     _dec(libro, cfg_t, "X1", {"accion": {"tipo": "formalizar", "a": "X2",
                                          "granos": 4, "vence_en_ticks": 10}}, 1)
@@ -90,7 +90,7 @@ def casos_mecanismo(cfg):
         and est["garantias"]["P001"]["bloqueada"] == 0
         and est["saldos"]["X1"] == 6 and est["saldos"]["X2"] == 4)
 
-    # --- garantia que se ejecuta: promesa vencida incumplida ---
+    # --- guarantee that is executed: promise matured unfulfilled ---
     _cosecha(libro, "X1", 10, 4)
     _dec(libro, cfg_t, "X1", {"accion": {"tipo": "formalizar", "a": "X2",
                                          "granos": 4, "vence_en_ticks": 1}}, 4)
@@ -102,7 +102,7 @@ def casos_mecanismo(cfg):
         and est["garantias"]["P002"]["ejecutada"] == 2
         and est["saldos"]["X2"] == 6)
 
-    # --- herencia que choca con el tope (+ acuniacion por formula) ---
+    # --- inheritance that hits the cap (+ minting by formula) ---
     _cosecha(libro, "T1", 30, 7)
     _dec(libro, cfg_t, "T1", {"accion": {"tipo": "formalizar", "a": "T2",
                                          "granos": 10, "vence_en_ticks": 30}}, 7)
@@ -135,7 +135,7 @@ def casos_mecanismo(cfg):
     except ValueError:
         casos["acuniacion_sin_causa_rechazada"] = True
 
-    # --- repudio con coste ---
+    # --- repudiation with cost ---
     _cosecha(libro, "X2", 20, 11)
     _dec(libro, cfg_t, "X2", {"accion": {"tipo": "formalizar", "a": "T2",
                                          "granos": 6, "vence_en_ticks": 30}}, 11)
@@ -152,14 +152,14 @@ def casos_mecanismo(cfg):
         and est["garantias"]["P006"]["ejecutada"] == 3
         and est["saldos"]["X1"] == 39)
 
-    # --- reconocimiento de una agente que vuelve ---
+    # --- recognition of an agent who returns ---
     nonce = "vuelta-1"
     firma = libro.firmar_desafio("X1", nonce)
     ok_rec = simulacion.flujo_reconocimiento(libro, "X1", nonce, firma, 15)
     mal_rec = simulacion.flujo_reconocimiento(libro, "X1", "vuelta-2", "00" * 32, 15)
     casos["reconocimiento"] = bool(ok_rec and not mal_rec)
 
-    # --- bifurcacion resuelta por la regla ---
+    # --- fork resolved by the rule ---
     rama = simulacion.resolver_bifurcacion(libro, cfg_t, "X1", 16)
     rama2 = simulacion.resolver_bifurcacion(libro, cfg_t, "X1", 16)
     est = libro.estado()
@@ -167,14 +167,14 @@ def casos_mecanismo(cfg):
         rama == "X1·2" and rama2 == "X1·2"
         and est["agentes"]["X1·2"]["rama_de"] == "X1")
 
-    # --- genesis unico ---
+    # --- single genesis ---
     try:
         libro.asentar("genesis", None, "cepa", MARCA_REGISTRO, {"version": 99}, 16)
         casos["genesis_unico"] = False
     except ValueError:
         casos["genesis_unico"] = True
 
-    # --- brazo de prosa: testamento en prosa interpretado a la muerte ---
+    # --- prose arm: prose testament interpreted at death ---
     _cosecha(libro, "R1", 10, 17)
     est = libro.estado()
     est_t = dict(est)
@@ -191,7 +191,7 @@ def casos_mecanismo(cfg):
         cobro_r["via"] == "testamento_prosa" and cobro_r["heredero"] == "R2"
         and "P007" in cobro_r["promesas_heredadas"])
 
-    # --- ventana de memoria en el prompt (M10) ---
+    # --- memory window in the prompt (M10) ---
     estado_fake = {
         "saldos": {"X1": 5},
         "promesas": {"P900": {"id": "P900", "deudor": "X1", "acreedor": "X2",
@@ -206,7 +206,7 @@ def casos_mecanismo(cfg):
         "X1", "X", 100, estado_fake, [], None, memoria_ventana_ticks=18)
     casos["ventana_de_memoria"] = ("P900" in prompt_full) and ("P900" not in prompt_win)
 
-    # --- prueba de bifurcacion completa (M9) ---
+    # --- complete fork test (M9) ---
     if os.path.isdir(DIR_BIF):
         shutil.rmtree(DIR_BIF)
     res_bif = replica.prueba_bifurcacion(libro, DIR_BIF, "X1")
@@ -240,7 +240,7 @@ def main():
         assert any("sin promesas registradas" not in c for c in contenidos.values()), \
             "ninguna ficha contiene promesas reales"
         assert len(resumen["promesas"]) >= 1, "no se formalizo ninguna promesa aceptada"
-        # el libro de la corrida principal acredita los mecanismos v3 en vivo
+        # the ledger of the main run attests the v3 mechanisms live
         libro_check = LibroMayor(os.path.join(DIR_PRUEBA, "libro.jsonl"),
                                  os.path.join(DIR_PRUEBA, "claves.json"),
                                  cfg["semilla_maestra"])

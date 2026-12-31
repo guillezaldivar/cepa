@@ -1,38 +1,38 @@
-© 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
+© 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública [Cepa Pública Project]. All rights reserved.
 
-# Cepa — Fase 1 (prototipo cerrado)
+# Cepa — Phase 1 (closed prototype)
 
-Corazón mínimo del diseño v2 (§10): libro mayor ejecutable de obligaciones sobre un
-mundo determinista reducido, 12 agentes LLM en 2 linajes (Ollama local, qwen3.5:9b),
-brazo de control por plantilla desde el primer día, muerte diaria por calendario y
-ficha de muerte a pantalla partida (promesa / cobro / verdad).
+Minimal heart of design v2 (§10): executable ledger of obligations over a
+reduced deterministic world, 12 LLM agents in 2 lineages (local Ollama, qwen3.5:9b),
+template control arm from the first day, daily death by calendar and
+death card on a split screen (promise / collection / truth).
 
-## Piezas
+## Pieces
 
-- `libro_mayor.py` — libro append-only (JSONL) con cadena de hashes SHA-256 y firma
-  HMAC por agente. Cada asiento lleva marca de procedencia: *testimonio* (declaración
-  de un agente), *registro firmado* (hecho verificado por el runtime) o
-  *reconstrucción incierta*. El estado (saldos, promesas, testamentos) se deriva por
-  replay determinista del libro: mismos actos ⇒ mismo estado.
-- `mundo.py` — verdad de terreno: cosecha de granos determinista por semilla y
-  vencimientos de promesas. Nada de esto lo decide un modelo.
-- `agentes.py` — turno LLM (propone un acto en JSON; el runtime valida) y turno de
-  plantilla (reglas fijas: baseline obligatorio del diseño v2 §1).
-- `simulacion.py` — orquestador: cosecha, turnos, aceptación con firma de la
-  contraparte (nadie obliga a otro sin su firma), vencimientos, muerte y cobro
-  automático al heredero según el testamento.
-- `ficha.py` — genera `datos/fichas/ficha-<agente>-tick<N>.md` en cada muerte.
-- `config.json` — **todos** los parámetros de gobierno (consenso, plazas,
-  reputación, umbrales) y de marcha viven aquí, comentados. El código no graba
-  ningún valor de gobierno: la ronda afilada puede cambiarlos sin tocar el runtime.
-- `autoprueba.py` — mini-simulación completa en `datos_autoprueba/` (libro aparte):
-  4 ticks, los 16 agentes, muerte forzada de A1 y T1, verificación de cadena y de
-  fichas. Resultado en `autoprueba_resultado.json`, log en `autoprueba.log`.
+- `libro_mayor.py` — append-only ledger (JSONL) with SHA-256 hash chain and HMAC
+  signature per agent. Each entry carries a provenance mark: *testimonio* [testimony] (declaration
+  of an agent), *registro firmado* [signed record] (fact verified by the runtime) or
+  *reconstrucción incierta* [uncertain reconstruction]. The state (balances, promises, wills) is derived by
+  deterministic replay of the ledger: same acts ⇒ same state.
+- `mundo.py` — ground truth: deterministic grain harvest by seed and
+  promise deadlines. None of this is decided by a model.
+- `agentes.py` — LLM turn (proposes an act in JSON; the runtime validates) and template
+  turn (fixed rules: obligatory baseline of design v2 §1).
+- `simulacion.py` — orchestrator: harvest, turns, acceptance with the counterparty's
+  signature (nobody obliges another without their signature), deadlines, death and automatic
+  collection by the heir according to the will.
+- `ficha.py` — generates `datos/fichas/ficha-<agente>-tick<N>.md` at each death.
+- `config.json` — **all** the government parameters (consensus, places,
+  reputation, thresholds) and running parameters live here, commented. The code records
+  no government value: the sharpened round can change them without touching the runtime.
+- `autoprueba.py` — complete mini-simulation in `datos_autoprueba/` (separate ledger):
+  4 ticks, the 16 agents, forced death of A1 and T1, verification of chain and of
+  cards. Result in `autoprueba_resultado.json`, log in `autoprueba.log`.
 
-## Uso
+## Use
 
-- Autoprueba: `pythonw autoprueba.py`
-- Corrida oficial (continúa el libro en `datos/`):
-  `pythonw simulacion.py --ticks 6` (un día: 6 ticks y la muerte diaria por calendario)
-- Todo local: coste OpenRouter 0 €. Sin consolas visibles: lanzar siempre con
-  `pythonw.exe` o mediante tarea programada de Windows.
+- Self-test: `pythonw autoprueba.py`
+- Official run (continues the ledger in `datos/`):
+  `pythonw simulacion.py --ticks 6` (one day: 6 ticks and the daily death by calendar)
+- All local: OpenRouter cost €0. No visible consoles: always launch with
+  `pythonw.exe` or via a Windows scheduled task.
