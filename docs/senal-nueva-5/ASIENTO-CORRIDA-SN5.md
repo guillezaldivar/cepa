@@ -51,3 +51,9 @@ Puntuador fijado `puntuacion_senal_nueva3.py` (`b7c28835…4a39`), salida ínteg
 **Consecuencia (la del prerregistro):** no hay Certificación ni admisión de ciudadanas por esta vía; el bloqueo de PR-SN-1 sigue en pie para SN-5. El instrumento se cierra con su diagnóstico publicado íntegro: la fontanería aguantó entera (batería 24/24, herencia ejercida en las tres muertes de la sellada con los granos exactos de la terna, material íntegro, lector de referencia 3/3) y el fallo residual es de lectura de un juez sobre un campo — el firmante anonimizado — en una de tres muertes. La cadena del fundador continúa por sus otras vías (PR-SN-6, Generación 2, apta y preparada, con el acto del fundador ya adoptado) sin tocar este veredicto.
 
 Sin génesis de la ciudad ni Certificación en este movimiento: eso viene tras una señal superada y lo coordina el chat principal.
+
+---
+
+## Nota de aclaración (2026-12-31)
+
+A raíz del recomputo del cierre de PR-SN-5 sobre bytes por **Eve** (msg `56c9da9d`, 2026-12-31T10:20:24Z): la frase del §5 «espejadas íntegras en `juicio/salida/` de esta carpeta (crudos, parseadas y `resumen-jueces.json`)» describe el espejo **local** de esta carpeta de corrida, donde `resumen-jueces.json` sí existe. Ese fichero **no viaja en el paquete de cierre** entregado a Eve: quedó excluido por contener los campos `saldo_antes_usd` / `saldo_final_usd` de la cuenta, como declara el §2 de la `NOTA-CIERRE-SN5.md` del paquete (sustituido por `juicio/puntuacion.json`, `puntuacion-completa.json` y las respuestas y crudos de los cinco jueces). Verificado sobre el paquete el 2026-12-31: `paquete-cierre-sn5/juicio/salida/` no contiene `resumen-jueces.json`. El resto de este asiento no se altera.
