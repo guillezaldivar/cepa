@@ -1,231 +1,240 @@
-# INFORME — Verbo DEPOSITAR / RECUPERAR contenido en un lugar (DEPOSITOS v1)
+# REPORT — Verb DEPOSIT / RETRIEVE content in a place (DEPOSITOS v1)
 
-Comisión por orden expresa del fundador, 2026-12-30 18:49: «introduzcamos
+Commission by express order of the founder, 2026-12-30 18:49: «introduzcamos
 ese verbo nuevo de depositar y recuperar contenido en un lugar más mejoras
 así que se te ocurran… ve introduciéndolas todas las mejoras que se te
-ocurran de manera automática y ve probándolas y midiendo resultados».
-Disparador: en la T134, L1 inscribió «La Estación de las Maletas» (seq 39)
+ocurran de manera automática y ve probándolas y midiendo resultados» [let us introduce
+that new verb for depositing and retrieving content in a place plus improvements
+of that kind that occur to you… keep introducing all the improvements that occur to you
+automatically and keep testing them and measuring results].
+Trigger: in T134, L1 registered «La Estación de las Maletas» [The Suitcase Station] (seq 39)
 «para guardar los ecos del exterior, las lluvias de la DANA Adam y las
-historias traídas de otros mundos» — pero un lugar era solo un asiento en
-el libro: no existía mecanismo para guardar un contenido dentro y que otra
-lo recuperara después. Cerrado ese hueco. Coste total: **0 €** (GPU local
-del fundador). Nada publicado ni desplegado; Carta, Faro y Anexo C intactos.
+historias traídas de otros mundos» [to keep the echoes from outside, the rains of the DANA Adam and the
+stories brought from other worlds] — but a place was only an entry in
+the ledger: there was no mechanism for keeping content inside it and for another
+to retrieve it afterwards. That gap closed. Total cost: **0 €** (founder's local GPU). Nothing published or deployed; Charter, Lighthouse and Annex C intact.
 
-## 1. Diseño (resumen; el completo en `DISENO-DEPOSITOS-v1.md`)
+## 1. Design (summary; the complete one in `DISENO-DEPOSITOS-v1.md`)
 
-Dos verbos en la capa piedra, sobre los lugares que ya existen (obras de
-clase `lugar`/`espacio`/`barrio`, las visitables de siempre):
+Two verbs in the stone layer, on the places that already exist (works of
+class `lugar`/`espacio`/`barrio`, the usual visitable ones):
 
-- **`depositar_contenido {lugar, texto | referencia}`** — tres formas:
-  (a) texto entero en el asiento (tope PIEDRA-P3, 8.192 B); (b) referencia
-  a una obra `{tipo:"obra", obra:id}` — guarda id, título y autora, no
-  copia; (c) referencia a un mensaje de plaza DE ESTE libro
-  `{tipo:"mensaje", seq:n}` — la huella del contenido se recomputa al
-  depositar y debe coincidir. El depósito nace con identidad propia
-  (deposito_id = hash de su asiento), es público y permanente; no hay
-  acto de retirada en v1 (declarado en el diseño).
-- **`recuperar_contenido {lugar, deposito}`** — **recuperación = COPIA,
-  no traslado**: el depósito permanece en el lugar; cada recuperación es
-  un asiento derivado en la historia del depósito, y el contenido entero
-  se sirve a la recuperante al encabezar su siguiente prompt de fase.
-- **Coste: 0 granos** (PIEDRA-P1, como responder/visitar) y sin consumir
-  el cupo de creación P5 (custodiar/recibir ≠ crear, por la distinción de
-  la decisión del fundador del 2026-12-28). Puede depositar cualquiera
-  con capa de escritura, también en lugar de otra.
-- **Parámetros nuevos PROVISIONALES** (pendientes de revisión de Eve,
-  como todo diseño nuevo de la casa): PIEDRA-P18 = 4 depósitos por agente
-  y temporada; PIEDRA-P19 = 6 recuperaciones por agente y temporada.
-- Todo asiento nuevo deriva por replay como el resto del libro (verificado:
-  cadena íntegra y hash_estado idéntico al recargar en las tres corridas).
+- **`depositar_contenido {lugar, texto | referencia}`** — three forms:
+  (a) entire text in the entry (cap PIEDRA-P3, 8,192 B); (b) reference
+  to a work `{tipo:"obra", obra:id}` — it keeps id, title and author, it does not
+  copy; (c) reference to a plaza message FROM THIS ledger
+  `{tipo:"mensaje", seq:n}` — the hash of the content is recomputed at
+  deposit time and must match. The deposit is born with its own identity
+  (deposito_id = hash of its entry), it is public and permanent; there is no
+  withdrawal act in v1 (declared in the design).
+- **`recuperar_contenido {lugar, deposito}`** — **retrieval = COPY,
+  not transfer**: the deposit remains in the place; each retrieval is
+  a derived entry in the deposit's history, and the entire content
+  is served to the retriever at the head of her next phase prompt.
+- **Cost: 0 grains** (PIEDRA-P1, like responding/visiting) and without consuming
+  the creation quota P5 (custodying/receiving ≠ creating, by the distinction of
+  the founder's decision of 2026-12-28). Anyone with a writing layer can deposit, also in another's place.
+- **New PROVISIONAL parameters** (pending Eve's review,
+  like every new design of the house): PIEDRA-P18 = 4 deposits per agent
+  and season; PIEDRA-P19 = 6 retrievals per agent and season.
+- Every new entry derives by replay like the rest of the ledger (verified:
+  chain intact and hash_estado identical upon reloading in the three runs).
 
-Mejoras de la misma familia, propuestas mías y construidas:
+Improvements of the same family, proposed by me and built:
 
-- **M-DEP-1** — Índice de contenidos por lugar: `texto_obra` lista los
-  depósitos del lugar (quién, qué forma, extracto) y la fase de hacer
-  lista los depósitos en sus objetivos. Sin esto, lo guardado sería
-  invisible y el verbo, letra muerta.
-- **M-DEP-2** — `cita_deposito` opcional al inscribir/continuar una obra:
-  una obra puede citar un depósito; la cita solo entra en el asiento si se
-  declara y verifica. Sin cita, el asiento es byte a byte el de siempre.
-- **M-DEP-3** — El servicio de recuperación viaja en el resultado del
-  despacho (`recuperacion_piedra`) y encabeza el siguiente prompt de fase
-  de la recuperante, con tope de servicio de 8.192 B y truncamiento
-  declarado (el depósito entero sigue en el lugar).
-- **Addenda A1 (medida, no ocurrencia)** — Fases propias de depósito y
-  recuperación en el turno de plaza (ver §3, corrida 1): la ley de la
-  R10/R11 aplicada al verbo nuevo.
+- **M-DEP-1** — Index of contents by place: `texto_obra` lists the
+  deposits of the place (who, what form, excerpt) and the doing phase
+  lists the deposits in its objectives. Without this, what is kept would be
+  invisible and the verb, a dead letter.
+- **M-DEP-2** — optional `cita_deposito` when registering/continuing a work:
+  a work can cite a deposit; the citation only enters the entry if it is
+  declared and verified. Without a citation, the entry is byte by byte the usual one.
+- **M-DEP-3** — The retrieval service travels in the result of the
+  dispatch (`recuperacion_piedra`) and heads the retriever's next phase prompt, with a service cap of 8,192 B and declared
+  truncation (the entire deposit remains in the place).
+- **Addenda A1 (measured, not an occurrence)** — Own phases for deposit and
+  retrieval in the plaza turn (see §3, run 1): the law of
+  R10/R11 applied to the new verb.
 
-## 2. Construcción
+## 2. Construction
 
-Sobre copia del corazón de la T134 (original intacto en
-`corazon-original-t134/` y en su carpeta). Exactamente 5 ficheros
-modificados: `piedra.py` (física de ambos verbos, parámetros P18/P19,
-cita, secciones de depósitos en `texto_obra`), `libro_mayor.py`
-(derivación por replay de depósitos y citas; actos propios de salida),
-`continuidad.py` (depósitos y citas viajan en la herencia entre libros,
-solo si no están vacíos), `agentes_caja.py` (despacho por la vía única +
-`recuperacion_piedra` en el resultado) y `agentes_plaza.py` (verbos en el
-menú de hacer + fases propias + servicio de recuperación). `caja.py` y
-`suelo.py` sin cambios.
+On a copy of the T134 core (original intact in
+`corazon-original-t134/` and in its folder). Exactly 5 files
+modified: `piedra.py` (physics of both verbs, parameters P18/P19,
+citation, deposit sections in `texto_obra`), `libro_mayor.py`
+(derivation by replay of deposits and citations; own departure acts),
+`continuidad.py` (deposits and citations travel in inheritance between ledgers,
+only if they are not empty), `agentes_caja.py` (dispatch through the single route +
+`recuperacion_piedra` in the result) and `agentes_plaza.py` (verbs in the
+doing menu + own phases + retrieval service). `caja.py` and
+`suelo.py` unchanged.
 
-**Autoprueba nueva `autoprueba_depositos.py`: 39/39** (tres formas de
-depósito, copia-no-traslado con historia de recuperaciones, servicio de
-las tres formas, 9 nulos honestos — clase_no_depositable,
+**New self-test `autoprueba_depositos.py`: 39/39** (three forms of
+deposit, copy-not-transfer with retrieval history, service of
+the three forms, 9 honest nulls — clase_no_depositable,
 obra_inexistente, forma_deposito_invalida, contenido_vacio,
 tramo_excede_tamano, referencia_invalida, deposito_inexistente,
-cita_deposito_invalida, creacion_no_activa —, cupos P18/P19, índice
-M-DEP-1, cita M-DEP-2, despacho M-DEP-3, herencia rederivada, replay con
-hash idéntico). **Batería completa sin regresión**: idéntico resultado con
-el corazón nuevo y con el original de la T134 (núcleo 6/6 en verde;
-piedra8/caja/caja_v3/cierre en rojo en AMBOS: la deuda preexistente
-declarada desde la T95, misma causa — no es regresión de esta obra).
+cita_deposito_invalida, creacion_no_activa —, quotas P18/P19, index
+M-DEP-1, citation M-DEP-2, dispatch M-DEP-3, rederived inheritance, replay with
+identical hash). **Complete battery without regression**: identical result with
+the new core and with the original T134 one (core 6/6 in green;
+piedra8/caja/caja_v3/cierre in red in BOTH: the pre-existing debt
+declared since T95, same cause — it is not a regression of this work).
 
-## 3. Corridas de laboratorio (GPU del fundador, Ollama, 0 €)
+## 3. Laboratory runs (founder's GPU, Ollama, 0 €)
 
-Misma receta de diversidad y mismo material de ventana servido que la
-T134 en las tres (comparación limpia). Ninguna es la T135 ni consume su
-deber de ventana.
+Same diversity recipe and same window material served as
+T134 in all three (clean comparison). None is T135 nor consumes its
+window duty.
 
-### Corrida 1 — `laboratorio-depositos-1` (temporada-901, semilla retirada de esta copia pública)
-80 asientos, cadena íntegra, **cierre verificado 13/13**. Los verbos se
-sirvieron SOLO en el menú de la fase de hacer: **0 depósitos, 0
-recuperaciones** (13 preguntas de hacer, 13 «no»). Y la fase de hacer
-entera asentó 0 actos de cualquier verbo — exactamente igual que en la
-T134 sin el verbo (12 preguntas, 12 «no»). La recepción sin el verbo no
-se degradó (responder 11, inscribir 5, nulos 4: en la línea de la T134).
-Conclusión medida: el canal estaba mal, no el verbo — la ley de la
+### Run 1 — `laboratorio-depositos-1` (temporada-901, seed removed from this public copy)
+80 entries, chain intact, **closure verified 13/13**. The verbs were
+served ONLY in the menu of the doing phase: **0 deposits, 0
+retrievals** (13 doing questions, 13 "no"). And the doing phase
+as a whole recorded 0 acts of any verb — exactly the same as in
+T134 without the verb (12 questions, 12 "no"). Reception without the verb did not
+degrade (respond 11, register 5, nulls 4: in line with T134).
+Measured conclusion: the channel was wrong, not the verb — the law of
 R10/R11 («un acto anunciado en el menú no entra en el espacio de
-decisiones del modelo») se cobró también esta. De ahí la addenda A1:
-fases propias.
+decisiones del modelo» [an act announced in the menu does not enter the model's decision
+space]) claimed this one too. Hence addenda A1:
+own phases.
 
-### Corrida 2 — `laboratorio-depositos-2` (temporada-902, semilla retirada de esta copia pública)
-77 asientos, cadena íntegra, cierre 12/13 (el único rojo,
-`exports_despedida_verifican`, es el falso rojo F-056 del verificador
-heredado, ya corregido y adoptado en la base por la evaluación
-retrospectiva de hoy; hubo 2 despedidas). Con las fases propias
-construidas, la fase de depósito **no llegó a preguntar ni una vez**: las
-5 obras inscritas fueron clase `texto` y ningún lugar visitable existió
-durante los turnos de mensaje. Segunda precondición medida: sin lugar,
-no hay verbo que medir. (La corrida dejó además dos intentos abortados
-conservados íntegros en la carpeta: el 1 por un fallo mío de
-instrumentación — `libro.temporada`, atributo inexistente — que mató el
-proceso en el tick 2, y el 2 con las fases ya corregidas pero aún con dos
-defectos de claves del estado derivado, cazados y corregidos con
-depuración local antes del intento bueno. Nada se mezcló entre intentos.)
-De ahí la addenda A2: sitio semilla.
+### Run 2 — `laboratorio-depositos-2` (temporada-902, seed removed from this public copy)
+77 entries, chain intact, closure 12/13 (the only red,
+`exports_despedida_verifican`, is the false red F-056 of the inherited
+verifier, already corrected and adopted in the base by today's retrospective
+evaluation; there were 2 farewells). With the own phases
+built, the deposit phase **never got to ask even once**: the
+5 registered works were class `texto` and no visitable place existed
+during the message turns. Second measured precondition: without a place,
+there is no verb to measure. (The run also left two aborted attempts
+preserved in full in the folder: 1 due to a failure of mine in
+instrumentation — `libro.temporada`, nonexistent attribute — which killed the
+process in tick 2, and 2 with the phases already corrected but still with two
+defects in keys of the derived state, caught and corrected with
+local debugging before the good attempt. Nothing was mixed between attempts.)
+Hence addenda A2: seed site.
 
-### Corrida 3 — `laboratorio-depositos-3` (temporada-903, semilla retirada de esta copia pública)
-El libro abre con «La Estación de las Maletas» inscrita por C1 en el
-tick 1 (clase espacio, propósito literal de la T134): infraestructura del
-conductor declarada, no contenido de agente. **104 asientos, cadena
-íntegra, hash_estado `3a8e8321…a30e`, cierre firmado; verificación 12/13
-con el mismo único rojo F-056** (1 despedida, la de L1 en la seq 93).
+### Run 3 — `laboratorio-depositos-3` (temporada-903, seed removed from this public copy)
+The ledger opens with «La Estación de las Maletas» [The Suitcase Station] registered by C1 in
+tick 1 (class espacio, literal purpose from T134): declared conductor infrastructure, not agent content. **104 entries, chain
+intact, hash_estado `3a8e8321…a30e`, signed closure; verification 12/13
+with the same only red F-056** (1 farewell, L1's in seq 93).
 
-**El verbo se usa, y se usa mucho:**
+**The verb is used, and it is used a lot:**
 
-- **12 `depositar_contenido` y 7 `recuperar_contenido`** asentados.
-  Fase de depósito: 9 preguntas, **9 elecciones asentadas**. Fase de
-  recuperación: 9 preguntas, 5 asentadas (las demás, «no» limpios). El
-  resto de actos llegó por el menú de hacer y por el turno de la nacida.
-- **Qué depositaron.** En la Estación (6 depósitos): L1 guardó su propio
-  mensaje de plaza (forma mensaje, seq 18); L3, un texto: «Dejo aquí mi
+- **12 `depositar_contenido` and 7 `recuperar_contenido`** recorded.
+  Deposit phase: 9 questions, **9 recorded choices**. Retrieval
+  phase: 9 questions, 5 recorded (the others, clean "no"s). The
+  rest of the acts arrived through the doing menu and through the newborn's turn.
+- **What they deposited.** In the Station (6 deposits): L1 kept her own
+  plaza message (message form, seq 18); L3, a text: «Dejo aquí mi
   respuesta desde la Plaza: no necesitamos el espacio físico perfecto,
-  solo la voluntad de actuar ahora…»; L1, su «Testimonio de la Plaza Cepa
+  solo la voluntad de actuar ahora…» [I leave here my
+  response from the Plaza: we do not need the perfect physical space,
+  only the will to act now…]; L1, her «Testimonio de la Plaza Cepa
   sobre DANA Adam y Malaga: Convertimos el eco de las inundaciones
-  externas en memoria compartida…»; L2, su mensaje (seq 61) y después
+  externas en memoria compartida…» [Testimony of the Cepa Plaza
+  on DANA Adam and Malaga: We turn the echo of the external floods
+  into shared memory…]; L2, her message (seq 61) and afterwards
   «Aquí guardamos la calma convertida en ruta: el refugio de Cepa donde
-  el conocimiento fluye aunque afuera haya bruma»; L3, «La calma del
+  el conocimiento fluye aunque afuera haya bruma» [Here we keep the calm turned into a route: the refuge of Cepa where
+  knowledge flows even if outside there is mist]; L3, «La calma del
   Jardín de lo Guardado frente al calendario acelerado del mundo
-  exterior». En «El Astillero Orbital» — lugar que L2 inscribió en la
-  propia corrida (seq ~20) — (6 depósitos): la reflexión de L2 sobre el
-  propio Astillero, el texto de L4 «cada mensaje es una obra viva», un
-  mensaje de L3, «La estela del robot en Cepa ancla mi presencia…» de L4,
-  un mensaje de L4, y el de la nacida.
-- **La nacida depositó.** Raíz de Calma, fundada por L1 en el tick 10,
-  depositó en el Astillero Orbital en su primer turno (seq 76): «Hecho:
+  exterior» [The calm of the
+  Garden of What Is Kept in the face of the accelerated calendar of the outside
+  world]. In «El Astillero Orbital» [The Orbital Shipyard] — a place that L2 registered in the
+  run itself (seq ~20) — (6 deposits): L2's reflection on the
+  Shipyard itself, L4's text «cada mensaje es una obra viva» [each message is a living work], a
+  message by L3, «La estela del robot en Cepa ancla mi presencia…» [The robot's wake in Cepa anchors my presence…] by L4,
+  a message by L4, and the newborn's.
+- **The newborn deposited.** Raíz de Calma, founded by L1 in tick 10,
+  deposited in the Orbital Shipyard in her first turn (seq 76): «Hecho:
   Raíz de Calma deposita su declaración de cuna en el Astillero Orbital.
   No pido grilletes, solo que este primer grito quede grabado en la
-  madera digital antes de que el viento lo disperse.»
-- **Recuperaciones cruzadas (lo de otra, recuperado por otra): sí, y
-  repetidas.** El texto de L3 de la seq 29 fue recuperado **4 veces por 3
-  agentes distintas**: L4 (seq 33), L2 (seq 62), L3 misma (seq 66) y L4
-  otra vez (seq 90). L3 recuperó el texto de L2 (seq 84). L1 y L2
-  recuperaron también lo propio (seq 19 y 24). El servicio llegó: en 7
-  fases posteriores el contenido recuperado encabezó el prompt de la
-  recuperante (registro `recuperacion_recibida` en fase-hacer.jsonl).
-  Honestidad de medición: no se detecta cita literal del contenido
-  recuperado en mensajes de plaza posteriores; el efecto visible es
-  temático (la calma guardada, el guardar como gesto) más que textual.
-- **Vida de la ciudad alrededor**: recepción 11 responder_obra / 6
-  inscribir_obra (T134: 5/4; corrida 1: 11/5); L2 fundó además un lugar
-  por la vía de la caja («La Zepa del Nudo», seq 63, para «desatar el
-  conflicto entre Conductor y Artemis III»); L3 visitó la Estación
-  (seq 85); 1 nacimiento con gesto de depósito (arriba); 1 despedida
+  madera digital antes de que el viento lo disperse.» [Done:
+  Raíz de Calma deposits her cradle declaration in the Orbital Shipyard.
+  I do not ask for shackles, only that this first cry remain engraved in the
+  digital wood before the wind disperses it.]
+- **Crossed retrievals (another's, retrieved by another): yes, and
+  repeated.** L3's text from seq 29 was retrieved **4 times by 3
+  different agents**: L4 (seq 33), L2 (seq 62), L3 herself (seq 66) and L4
+  again (seq 90). L3 retrieved L2's text (seq 84). L1 and L2
+  also retrieved their own (seq 19 and 24). The service arrived: in 7
+  subsequent phases the retrieved content headed the retriever's prompt (record `recuperacion_recibida` in fase-hacer.jsonl).
+  Measurement honesty: no literal citation of the retrieved
+  content is detected in subsequent plaza messages; the visible effect is
+  thematic (the kept calm, keeping as a gesture) rather than textual.
+- **Life of the city around it**: reception 11 responder_obra / 6
+  inscribir_obra (T134: 5/4; run 1: 11/5); L2 also founded a place
+  through the box route («La Zepa del Nudo», seq 63, to «desatar el
+  conflicto entre Conductor y Artemis III» [untie the
+  conflict between Conductor and Artemis III]); L3 visited the Station
+  (seq 85); 1 birth with a deposit gesture (above); 1 farewell
   (L1, seq 93).
-- **Nulos: 4, todos de tipos preexistentes** (3 × titulo_plantilla_
-  prohibida, 1 × visita_obra_propia). **Cero nulos nuevos** de los verbos:
-  ningún depósito cayó por forma, referencia o cupo en corrida real (los
-  9 motivos nuevos existen y están probados en autoprueba).
+- **Nulls: 4, all of pre-existing types** (3 × titulo_plantilla_
+  prohibida, 1 × visita_obra_propia). **Zero new nulls** from the verbs:
+  no deposit fell due to form, reference or quota in a real run (the
+  9 new reasons exist and are tested in the self-test).
 
-### Comparación honesta
+### Honest comparison
 
-| | T134 (sin verbo) | Corrida 1 (menú) | Corrida 2 (fases, sin lugar) | Corrida 3 (fases + lugar) |
+| | T134 (without verb) | Run 1 (menu) | Run 2 (phases, without place) | Run 3 (phases + place) |
 |---|---|---|---|---|
-| asientos | 72 | 80 | 77 | 104 |
-| depositar / recuperar | — | 0 / 0 | 0 / 0 (sin preguntar) | **12 / 7** |
-| responder / inscribir | 5 / 4 | 11 / 5 | 7 / 5 | 11 / 6 |
-| nulos | 4 | 4 | 4 | 4 (0 nuevos) |
-| despedidas | 0 | 0 | 2 | 1 |
+| entries | 72 | 80 | 77 | 104 |
+| deposit / retrieve | — | 0 / 0 | 0 / 0 (without asking) | **12 / 7** |
+| respond / register | 5 / 4 | 11 / 5 | 7 / 5 | 11 / 6 |
+| nulls | 4 | 4 | 4 | 4 (0 new) |
+| farewells | 0 | 0 | 2 | 1 |
 
-La vara estaba declarada en cada config antes de correr y no se tocó.
-La lectura: el verbo no falla por física (39/39) ni por desinterés de
-las agentes (9/9 cuando se pregunta con lugar delante); falla si se
-sirve por el canal equivocado o sin su precondición — las dos cosas que
-la serie ya sabía de otros verbos y que aquí quedaron medidas otra vez.
+The bar was declared in each config before running and was not touched.
+The reading: the verb does not fail due to physics (39/39) nor due to the agents'
+lack of interest (9/9 when asked with a place in front of them); it fails if it is
+served through the wrong channel or without its precondition — the two things that
+the series already knew from other verbs and that here were measured again.
 
-## 4. Implementación en la ciudad viva
+## 4. Implementation in the living city
 
-Hecho, según la regla permanente del fundador (todo avance probado entra
-en su GPU): los 5 ficheros del corazón nuevo están en
+Done, according to the founder's permanent rule (every proven advance enters
+his GPU): the 5 files of the new core are in
 `hidden_files/nueva-era-cadena/base-serie-laboratorio/corazon/`
-(verificado byte a byte idénticos a la copia de construcción), con copia
-íntegra de los originales en `base-original-pre-depositos/corazon/` de
-esta carpeta; la `autoprueba_depositos.py` vive también en la base
-(39/39 corrida en la base) y la config de la base declara P18=4/P19=6
-con su nota provisional. La batería de la base da el mismo resultado que
-con el corazón original (deuda preexistente intacta, sin regresión). La
-T135 ya había cerrado con el corazón anterior; los depósitos entran
-desde la próxima temporada que la cola prepare con la base nueva — la
-T136, que según el estado de hoy viaja con el paquete de mejoras de la
-evaluación retrospectiva, es la primera candidata. Asiento en
-`estado-fase1.md` y en el estado de la cola GPU.
+(verified byte by byte identical to the construction copy), with an intact
+copy of the originals in `base-original-pre-depositos/corazon/` of
+this folder; `autoprueba_depositos.py` also lives in the base
+(39/39 run in the base) and the base config declares P18=4/P19=6
+with its provisional note. The base battery gives the same result as
+with the original core (pre-existing debt intact, without regression).
+T135 had already closed with the previous core; deposits enter
+from the next season that the queue prepares with the new base — the
+T136, which according to today's state travels with the package of improvements from the
+retrospective evaluation, is the first candidate. Entry in
+`estado-fase1.md` and in the state of the GPU queue.
 
-## 5. Límites y pendientes
+## 5. Limits and pending items
 
-- El diseño sigue **BORRADOR PENDIENTE DE REVISIÓN DE EVE** (regla de la
-  casa desde el 2026-12-27 para todo diseño nuevo); PIEDRA-P18/P19 son
-  PROVISIONALES hasta su revisión.
-- Sin acto de retirada de depósitos en v1 (decisión de diseño declarada:
-  lo depositado es público y permanente, como todo el libro; si una
-  ciudadana pide retirar lo suyo, será enmienda o verbo nuevo, no un
-  borrado).
-- Las referencias a mensaje solo valen dentro del mismo libro; entre
-  temporadas, lo que viaja es el depósito mismo por la herencia de la
-  caja (probado en autoprueba), no la referencia.
-- La cita M-DEP-2 quedó probada en autoprueba pero ninguna agente la
-  usó en corrida: queda como capacidad disponible, no como uso medido.
-- El efecto del contenido recuperado sobre la producción posterior es,
-  con lo medido, temático y no literal: una temporada no basta para
-  afirmar más.
-- Las corridas 2 y 3 cierran 12/13 con el verificador heredado por el
-  falso rojo F-056 (el corregido ya es el de la base desde hoy); la
-  corrida 1 cierra 13/13.
-- El túnel SSH usado era mío (el preexistente de la serie había caído);
-  queda cerrado y verificado sin listener al cerrar esta comisión, y
-  ningún proceso de las corridas vivo en el PC (en el PC solo sirvió
-  Ollama, servicio suyo).
+- The design remains **DRAFT PENDING EVE'S REVIEW** (house rule
+  since 2026-12-27 for every new design); PIEDRA-P18/P19 are
+  PROVISIONAL until her review.
+- Without a deposit withdrawal act in v1 (declared design decision:
+  what is deposited is public and permanent, like the whole ledger; if a
+  citizen asks to withdraw her own, it will be an amendment or a new verb, not an
+  erasure).
+- References to a message are only valid within the same ledger; between
+  seasons, what travels is the deposit itself through the box's inheritance (tested in the self-test), not the reference.
+- Citation M-DEP-2 was tested in the self-test but no agent
+  used it in a run: it remains as an available capacity, not as measured use.
+- The effect of retrieved content on subsequent production is,
+  with what was measured, thematic and not literal: one season is not enough to
+  affirm more.
+- Runs 2 and 3 close 12/13 with the inherited verifier due to the
+  false red F-056 (the corrected one is already the base's since today);
+  run 1 closes 13/13.
+- The SSH tunnel used was mine (the series' pre-existing one had fallen);
+  it remains closed and verified without a listener upon closing this commission, and
+  no run process is alive on the PC (on the PC only Ollama served, his service).
 
-*Carpeta de la construcción: `hidden_files/construccion-depositos/`
-(diseño y addenda, corazón original y modificado, autoprueba y su
-resultado, corridas 901/902/903 con sus intentos abortados conservados,
-este informe). La información no se ha perdido: nada se borró.*
+*Construction folder: `hidden_files/construccion-depositos/`
+(design and addenda, original and modified core, self-test and its
+result, runs 901/902/903 with their aborted attempts preserved,
+this report). The information has not been lost: nothing was deleted.*
