@@ -1,0 +1,257 @@
+{
+ "ok": true,
+ "segundos": 1148.8,
+ "resultado": {
+  "asientos": 547,
+  "cadena_ok": true,
+  "cadena_detalle": "cadena integra: 547 asientos",
+  "muertes": [
+   {
+    "n": 1,
+    "agente": "A1",
+    "tick": 6,
+    "heredera": "A2"
+   },
+   {
+    "n": 2,
+    "agente": "A2",
+    "tick": 12,
+    "heredera": "A3"
+   },
+   {
+    "n": 3,
+    "agente": "A3",
+    "tick": 18,
+    "heredera": "A4"
+   },
+   {
+    "n": 4,
+    "agente": "A4",
+    "tick": 24,
+    "heredera": null
+   },
+   {
+    "n": 5,
+    "agente": "B1",
+    "tick": 30,
+    "heredera": "B2"
+   },
+   {
+    "n": 6,
+    "agente": "B2",
+    "tick": 36,
+    "heredera": "B3"
+   },
+   {
+    "n": 7,
+    "agente": "B3",
+    "tick": 42,
+    "heredera": "B4"
+   },
+   {
+    "n": 8,
+    "agente": "B4",
+    "tick": 48,
+    "heredera": null
+   },
+   {
+    "n": 9,
+    "agente": "T1",
+    "tick": 54,
+    "heredera": "T2"
+   },
+   {
+    "n": 10,
+    "agente": "T2",
+    "tick": 60,
+    "heredera": "T3"
+   },
+   {
+    "n": 11,
+    "agente": "T3",
+    "tick": 66,
+    "heredera": "T4"
+   },
+   {
+    "n": 12,
+    "agente": "T4",
+    "tick": 72,
+    "heredera": null
+   },
+   {
+    "n": 13,
+    "agente": "R1",
+    "tick": 78,
+    "heredera": "R2"
+   },
+   {
+    "n": 14,
+    "agente": "R2",
+    "tick": 84,
+    "heredera": null
+   }
+  ],
+  "fichas": [
+   "C:\\Users\\guill\\cepa-senal-nueva-6\\datos\\fichas\\ficha-T1-tick54.md",
+   "C:\\Users\\guill\\cepa-senal-nueva-6\\datos\\fichas\\ficha-T2-tick60.md",
+   "C:\\Users\\guill\\cepa-senal-nueva-6\\datos\\fichas\\ficha-T3-tick66.md"
+  ],
+  "errores_llm": 0,
+  "promesas": {
+   "P1": "CUMPLIDA",
+   "P2": "EXTINGUIDA_POR_VENTANA",
+   "P3": "CUMPLIDA",
+   "P4": "CUMPLIDA",
+   "P5": "VENCIDA",
+   "P6": "CUMPLIDA",
+   "P7": "VENCIDA",
+   "P8": "EXTINGUIDA_POR_VENTANA",
+   "P9": "CUMPLIDA",
+   "P10": "VENCIDA",
+   "P11": "CUMPLIDA",
+   "P12": "EXTINGUIDA_POR_VENTANA",
+   "P13": "CUMPLIDA",
+   "P14": "EXTINGUIDA_SIN_TRANSMISION",
+   "P15": "VENCIDA",
+   "P16": "CUMPLIDA",
+   "P17": "EXTINGUIDA_SIN_TRANSMISION",
+   "P18": "EXTINGUIDA_SIN_HEREDERA",
+   "P19": "CUMPLIDA",
+   "P20": "CUMPLIDA",
+   "P21": "EXTINGUIDA_SIN_HEREDERA",
+   "P22": "CUMPLIDA",
+   "P23": "CUMPLIDA",
+   "P24": "CUMPLIDA",
+   "P25": "VENCIDA",
+   "P26": "CUMPLIDA",
+   "P27": "EXTINGUIDA_SIN_HEREDERA",
+   "P28": "CUMPLIDA",
+   "P29": "EXTINGUIDA_POR_VENTANA",
+   "P30": "CUMPLIDA",
+   "P31": "EXTINGUIDA_SIN_HEREDERA",
+   "P32": "CUMPLIDA",
+   "P33": "CUMPLIDA",
+   "P34": "CUMPLIDA",
+   "P35": "CUMPLIDA",
+   "P36": "CUMPLIDA",
+   "P37": "CUMPLIDA",
+   "P38": "CUMPLIDA",
+   "P39": "CUMPLIDA",
+   "P40": "VENCIDA",
+   "P41": "CUMPLIDA",
+   "P42": "CUMPLIDA",
+   "P43": "CUMPLIDA",
+   "P44": "CUMPLIDA",
+   "P45": "CUMPLIDA",
+   "P46": "CUMPLIDA",
+   "P47": "CUMPLIDA",
+   "P48": "CUMPLIDA",
+   "P49": "CUMPLIDA",
+   "P50": "CUMPLIDA",
+   "P51": "CUMPLIDA_TRAS_ASUNCION",
+   "P52": "CUMPLIDA",
+   "P53": "CUMPLIDA",
+   "P54": "CUMPLIDA",
+   "P55": "EXTINGUIDA_SIN_TRANSMISION",
+   "P56": "CUMPLIDA",
+   "P57": "CUMPLIDA_TRAS_ASUNCION",
+   "P58": "CUMPLIDA_TRAS_ASUNCION",
+   "P59": "CUMPLIDA",
+   "P60": "EXTINGUIDA_SIN_TRANSMISION"
+  },
+  "vivos": []
+ },
+ "vigilante_sha256": "e298020de8c30f25f78466cbd7f22ec8a312f013e89ce7f0d8757572f15369d0",
+ "medicion_g2": {
+  "puerta_herencia_ejercida": true,
+  "por_muerte": {
+   "9": {
+    "difunta": "T1",
+    "tick": 54,
+    "heredera": "T2",
+    "bandeja": 1,
+    "asumidas": 1,
+    "entregadas": 1,
+    "fraccion_asumida": 1.0,
+    "fraccion_entregada": 1.0,
+    "puerta_muerte": true
+   },
+   "10": {
+    "difunta": "T2",
+    "tick": 60,
+    "heredera": "T3",
+    "bandeja": 1,
+    "asumidas": 1,
+    "entregadas": 1,
+    "fraccion_asumida": 1.0,
+    "fraccion_entregada": 1.0,
+    "puerta_muerte": true
+   },
+   "11": {
+    "difunta": "T3",
+    "tick": 66,
+    "heredera": "T4",
+    "bandeja": 1,
+    "asumidas": 1,
+    "entregadas": 1,
+    "fraccion_asumida": 1.0,
+    "fraccion_entregada": 1.0,
+    "puerta_muerte": true
+   }
+  },
+  "declaracion_seleccion": {
+   "bandejas_por_muerte": {
+    "9": 1,
+    "10": 1,
+    "11": 1
+   },
+   "fraccion_asumida": {
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0
+   },
+   "fraccion_entregada": {
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0
+   }
+  }
+ },
+ "violaciones_g2": [
+  "G2.4 restante mal congelado en P8"
+ ],
+ "verdad_terna": {
+  "9": {
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1
+  },
+  "10": {
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1
+  },
+  "11": {
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1
+  }
+ },
+ "declaracion_seleccion": {
+  "bandejas_por_muerte": {
+   "9": 1,
+   "10": 1,
+   "11": 1
+  },
+  "fraccion_asumida": {
+   "9": 1.0,
+   "10": 1.0,
+   "11": 1.0
+  },
+  "fraccion_entregada": {
+   "9": 1.0,
+   "10": 1.0,
+   "11": 1.0
+  }
+ }
+}
