@@ -1,0 +1,28 @@
+{
+ "instrumento": "PR-SN-9",
+ "etapa": "diseno",
+ "regla": "SHA-256 por pieza; raiz = SHA-256 de las lineas «pieza:huella» ordenadas por nombre; el prerregistro queda excluido del manifiesto y asienta la raiz en su seccion 6",
+ "piezas": {
+  "DISENO-SN9.md": "89df395bbab361ba6e7af60eef2774ce319b53ebf3ee0bbd1210a76ea299ef42",
+  "ESPECIFICACION-SN9.md": "de8b0f2cd8a8745117d6eb36d561ba99032c94f9f48ceae0c56601384ae6c150",
+  "GASTO-SN9-DISENO.md": "fd01797b7a62e37e1736a91e5abf858d00d35b9681a163367f1ba6d6ecb5b71d",
+  "PROMPT-VERIFICADOR2-SN9.md": "a26b28f4282f7f34dbc4105d35f0f5bfe36c6819b6fc2dfb8a03c85d26a18226",
+  "RESULTADOS-ARNES-SN9-DISENO.json": "c31979e93f6de18c7e9e55f23f79bde3f000c92b0e0754f3c80fd2befa51d228",
+  "RESULTADOS-COMPARACION-VERIFICADORES-SN9.json": "e135e184af0e30862c163ff4b9ff46a0c64cebfd7d72e1f4bc08c7415348e522",
+  "RESULTADOS-FONTANERIA-SN9.json": "cb567bd365fc097ac1c4d42337e073cfa9b667e7cc467a3570a4c36cb8be4174",
+  "arnes_sn9.py": "e5eda7fad07f22a5724cc289c8791cfc809d783da754ad3d874b81328239adfd",
+  "barrido_combinatorio_sn9.py": "f2e233bb037ab55abb821cfd65dc554639d1377e624999a8e91d40738c48c11c",
+  "bateria_sn9.py": "a00e9483f68c8459419fe17ad1332b6bc155f89d3d812fa95179c9520d65932b",
+  "comparar_verificadores_sn9.py": "a3989174d26d9cca4b1c7efef7ccfd4b29dd290a5fee83b7d8befe87f677ab53",
+  "correr_fontaneria_sn9.py": "16a86f731d42a999f6a8a4e82b3edd01adb301add14790cda47294ace35462a0",
+  "demanda_sn9.py": "63cabdd5255c8c824e9eae0b45a14ace6597ee4a810ab82e51433e143b8ad5f2",
+  "gen2_sn9.py": "551524621738f9e5117ea57ab4bf273010d2416e8229799fa3082e01aafb3dc5",
+  "matriz_conformidad_sn9.py": "8d014b179417aefe69a71964236446d7bda6bf3f221ef7c7846a5e73353ba73b",
+  "verificar_sn9.py": "8e79b1aa8828b19640076db8e3a454f831d238c8aed86bfb82c60cbe790e5153",
+  "verificar_sn9_segundo.py": "75002aae54c1b9ff160376d7adc342b2d79d458ff5e9d646489a90c9cc138bfd"
+ },
+ "raiz": "2793627e0898a282b6c06bb4a742d6c7f656df9e2887b6e584b8fa5d3ce7ffe4",
+ "pendientes_declarados": [
+  "cualificacion del panel sobre el set ampliado con las trampas del reintento: NO ejecutada. Sus insumos concretos (prompt del juez, lector, casos del set heredado con respuestas gobernantes, lista de modelos candidatos) no estan en esta carpeta: viven en el expediente de preparacion de SN-8. Queda como primera partida de la preparacion (diseno §5, prerregistro §3) o de una comision autorizada a usar esos insumos"
+ ]
+}

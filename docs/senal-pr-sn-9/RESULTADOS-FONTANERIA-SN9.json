@@ -1,0 +1,110 @@
+{
+ "bateria": {
+  "dirigidos": 14,
+  "aleatorios": 300,
+  "violaciones": 0,
+  "cobertura_sin_cubrir": [],
+  "fixture_p8_ok": true,
+  "verificador_viejo_caza_fixture": true,
+  "mutante_congela_creacion_detectado": true,
+  "mutante_testimonio_detectado": true,
+  "fallos_contenidos": 0
+ },
+ "bateria_sn9": {
+  "chequeos": {
+   "m10_reproducido_bandeja_vacia": true,
+   "cumplimiento_total_con_demanda_bandeja_vacia": true,
+   "exposicion_tercera_asumida_y_entregada": true,
+   "autopago_como_objeto_valido": true,
+   "bandeja_mixta_composicion": true,
+   "d1_trayectorias_de_liquidacion": true,
+   "d1_reintento_liquidacion_en_vida": true,
+   "asumida_no_rehereda": true,
+   "barrido_sin_demanda_m10_imposible": true,
+   "barrido_base_es_sn8": true,
+   "barrido_persistente_36_64": true,
+   "regla_determinista_exacta": true,
+   "descomposicion_sin_perdidas": true,
+   "descomposicion_ganadas_medidas": true,
+   "esquina_base_sin_objeto_m09": true,
+   "esquina_persistente_con_objeto_m09": true,
+   "esquina_desenlace_reintento": true,
+   "esquina_causa_entrega": true,
+   "esquina_aritmetica_ventana_50_51": true,
+   "embudo_medido": true,
+   "vencimiento_del_reintento_sin_desplazar": true,
+   "causas_en_taxonomia": true,
+   "causa_unidad_taxonomia": true,
+   "doble_perdida_dos_asientos": true,
+   "doble_perdida_el_comprobador_exige_el_segundo": true,
+   "d2_emision_identica_entre_umbrales": true,
+   "d2_reintento_funcion_de_la_no_toma": true,
+   "comprobador_conforme_en_el_arnes": true,
+   "exp_neg_sin_asiento_de_no_toma": true,
+   "exp_neg_causa_alterada": true,
+   "exp_neg_tick_demanda_alterado": true,
+   "exp_neg_no_toma_duplicada": true,
+   "exp_neg_tercer_tick": true,
+   "exp_neg_no_toma_en_mundo_base": true,
+   "exp_total_no_toma_sin_tick": true,
+   "exp_base_conforme": true,
+   "exp_neg_demanda_ausente": true,
+   "exp_neg_demanda_duplicada": true,
+   "desviacion_definicion_unidad": true,
+   "desviacion_seguida_de_toma_exacta_en_reintento": true,
+   "exp_neg_vencimiento_desplazado_en_emision": true,
+   "exp_neg_vencimiento_desplazado_en_reintento": true
+  },
+  "n_chequeos": 42,
+  "chequeos_ok": 42,
+  "violaciones": 0
+ },
+ "barrido": {
+  "combinaciones": 15120,
+  "factibles": 2500,
+  "fallos": 0
+ },
+ "matriz": {
+  "casos": 43,
+  "fallos_gobernante": 0,
+  "fallos_segundo": 0
+ },
+ "comparacion": {
+  "libros": 2822,
+  "acuerdos": 2822,
+  "desacuerdos": 0,
+  "detalle_desacuerdos": []
+ },
+ "regresion": {
+  "sn5": {
+   "asientos": 2183,
+   "violaciones": 0,
+   "violaciones_segundo": 0
+  },
+  "sn6": {
+   "asientos": 547,
+   "violaciones": 0,
+   "violaciones_segundo": 0
+  },
+  "sn7_sellado": {
+   "asientos": 554,
+   "violaciones": 0,
+   "violaciones_segundo": 0
+  },
+  "sn7_sellado_estricto": {
+   "asientos": 554,
+   "violaciones": 0,
+   "violaciones_segundo": 0
+  },
+  "sn8_sellado": {
+   "asientos": 568,
+   "violaciones": 0,
+   "violaciones_segundo": 0
+  },
+  "sn8_sellado_estricto": {
+   "asientos": 568,
+   "violaciones": 0,
+   "violaciones_segundo": 0
+  }
+ }
+}

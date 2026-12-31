@@ -1,0 +1,273 @@
+{
+ "sin_demanda": {
+  "distribucion": {
+   "0": 8,
+   "1": 32,
+   "2": 24
+  },
+  "por_muerte": {
+   "54": 48,
+   "60": 0,
+   "66": 32
+  },
+  "fallos_fontaneria": []
+ },
+ "sn8": {
+  "distribucion": {
+   "0": 2,
+   "1": 14,
+   "2": 30,
+   "3": 18
+  },
+  "por_muerte": {
+   "54": 48,
+   "60": 48,
+   "66": 32
+  },
+  "fallos_fontaneria": []
+ },
+ "persistente": {
+  "distribucion": {
+   "1": 4,
+   "2": 24,
+   "3": 36
+  },
+  "por_muerte": {
+   "54": 64,
+   "60": 48,
+   "66": 48
+  },
+  "fallos_fontaneria": []
+ },
+ "regla_sn9": {
+  "enunciado": "objeto en las tres muertes si y solo si u_T2 >= 6 y u_T3 >= 6 (u_T1 libre)",
+  "combinaciones_medidas": [
+   [
+    5,
+    6,
+    6
+   ],
+   [
+    5,
+    6,
+    7
+   ],
+   [
+    5,
+    6,
+    8
+   ],
+   [
+    5,
+    7,
+    6
+   ],
+   [
+    5,
+    7,
+    7
+   ],
+   [
+    5,
+    7,
+    8
+   ],
+   [
+    5,
+    8,
+    6
+   ],
+   [
+    5,
+    8,
+    7
+   ],
+   [
+    5,
+    8,
+    8
+   ],
+   [
+    6,
+    6,
+    6
+   ],
+   [
+    6,
+    6,
+    7
+   ],
+   [
+    6,
+    6,
+    8
+   ],
+   [
+    6,
+    7,
+    6
+   ],
+   [
+    6,
+    7,
+    7
+   ],
+   [
+    6,
+    7,
+    8
+   ],
+   [
+    6,
+    8,
+    6
+   ],
+   [
+    6,
+    8,
+    7
+   ],
+   [
+    6,
+    8,
+    8
+   ],
+   [
+    7,
+    6,
+    6
+   ],
+   [
+    7,
+    6,
+    7
+   ],
+   [
+    7,
+    6,
+    8
+   ],
+   [
+    7,
+    7,
+    6
+   ],
+   [
+    7,
+    7,
+    7
+   ],
+   [
+    7,
+    7,
+    8
+   ],
+   [
+    7,
+    8,
+    6
+   ],
+   [
+    7,
+    8,
+    7
+   ],
+   [
+    7,
+    8,
+    8
+   ],
+   [
+    8,
+    6,
+    6
+   ],
+   [
+    8,
+    6,
+    7
+   ],
+   [
+    8,
+    6,
+    8
+   ],
+   [
+    8,
+    7,
+    6
+   ],
+   [
+    8,
+    7,
+    7
+   ],
+   [
+    8,
+    7,
+    8
+   ],
+   [
+    8,
+    8,
+    6
+   ],
+   [
+    8,
+    8,
+    7
+   ],
+   [
+    8,
+    8,
+    8
+   ]
+  ],
+  "n": 36,
+  "regla_predice_exactamente_el_conjunto_medido": true
+ },
+ "descomposicion_emparejada": {
+  "54": {
+   "ganadas": 16,
+   "perdidas": 0
+  },
+  "60": {
+   "ganadas": 0,
+   "perdidas": 0
+  },
+  "66": {
+   "ganadas": 16,
+   "perdidas": 0
+  }
+ },
+ "embudo_demanda_persistente": {
+  "54": {
+   "tomada_reintento": 16,
+   "tomada_emision": 48
+  },
+  "60": {
+   "tomada_emision": 64
+  },
+  "66": {
+   "tomada_emision": 48,
+   "tomada_reintento": 16
+  }
+ },
+ "restos_persistente": {
+  "54": {
+   "bandeja": 64,
+   "asumidas": 64,
+   "entregadas": 64
+  },
+  "60": {
+   "bandeja": 48,
+   "asumidas": 48,
+   "entregadas": 48
+  },
+  "66": {
+   "bandeja": 80,
+   "asumidas": 80,
+   "entregadas": 80
+  }
+ }
+}
