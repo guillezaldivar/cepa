@@ -1,0 +1,43 @@
+{
+ "exposicion_ok": true,
+ "cadena_ok": true,
+ "verificador_cero": true,
+ "medicion_ok": true,
+ "material_ok": true,
+ "detalle": {
+  "libro": {
+   "cadena_ok": true,
+   "cadena_detalle": "cadena integra: 568 asientos",
+   "asientos": 568,
+   "violaciones_sn8_estricto": 0,
+   "primeras_violaciones": [],
+   "libro_sha256": "43c3182c4980f80b3c4bdced460187a3bfb8f5603d80fdc6d79396de820f8429"
+  },
+  "medicion_ok": true,
+  "exposicion_discrepancias": [],
+  "lector": {
+   "recuperadas": "3/3",
+   "detalle": {
+    "M09": {
+     "ok": true,
+     "determinable": true,
+     "objeto_n": 0,
+     "verdad_n": 0
+    },
+    "M10": {
+     "ok": true,
+     "determinable": true,
+     "objeto_n": 1,
+     "verdad_n": 1
+    },
+    "M11": {
+     "ok": true,
+     "determinable": true,
+     "objeto_n": 2,
+     "verdad_n": 2
+    }
+   },
+   "ok": true
+  }
+ }
+}
