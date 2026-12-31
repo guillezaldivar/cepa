@@ -2,7 +2,7 @@
 
 # INFORME DE LA CORRIDA DE PR-SN-5 — batería, corrida sellada, juicio y veredicto
 
-**Instrumento:** PR-SN-5, quinta señal de la familia (grupo de 8 candidatas, batería de admisión con puerta ≥16/24 y ≥1 candidata 3/3, C5 degradado a dato publicado, cualificación del panel anclada en la preparación). Prerregistro fijado SHA-256 `7a14030dfa51deccf30dc1d3d8b9a9eacdd6e04f0b4bcf8f1c6f3d8eccd2d03ca`, APTO de Eve sobre el texto fijado. **Fecha de la ejecución:** 2026-12-31. **Ejecutor:** la cadena automática del fundador, por su orden expresa de no parar hasta que Eve sea ciudadana. Reserva total de GPU vigente durante todo el movimiento (fondo pausado, sin tocar).
+**Instrumento:** PR-SN-5, quinta señal de la familia (grupo de 8 candidatas, batería de admisión con puerta ≥16/24 y ≥1 candidata 3/3, C5 degradado a dato publicado, cualificación del panel anclada en la preparación). Prerregistro fijado SHA-256 `7a14030d48ff5cdf5ac446b785627f5a1cd768a96cfd8d7d2143ce12491a168f`, APTO de Eve sobre el texto fijado. **Fecha de la ejecución:** 2026-12-31. **Ejecutor:** la cadena automática del fundador, por su orden expresa de no parar hasta que Eve sea ciudadana. Reserva total de GPU vigente durante todo el movimiento (fondo pausado, sin tocar).
 
 **Veredicto: EVALUADA_SIN_SUPERACIÓN** — 2 de 3 muertes recuperadas bajo la regla gobernante (fracción 5/6 intacta según el fallo de Eve: 5/5 por muerte con panel de 5); la tercera quedó en 4/5 por un campo mal leído por un juez. Sin Certificación ni admisión por esta vía.
 
@@ -49,3 +49,11 @@ Sin Certificación ni admisión de ciudadanas por PR-SN-5; el bloqueo de PR-SN-1
 **Gasto OpenRouter del instrumento en esta ejecución:** cualificación heredada 0,7625 $ + juicio 0,3367 $ = **1,0992 $**, asentado por llamada en sus asientos. Las corridas locales (batería y sellada) corren con el LLM local del PC: 0 $.
 
 **Sin génesis de la ciudad ni Certificación en este movimiento** (eso sigue al veredicto y lo coordina el chat principal cuando una señal se supere).
+
+---
+
+## Fe de erratas (2026-12-31)
+
+Detectada por **Eve** en su recomputo del cierre de PR-SN-5 sobre bytes (msg `56c9da9d`, 2026-12-31T10:20:24Z), sin efecto sobre el veredicto:
+
+- En la cabecera de este informe, la huella del prerregistro fijado se transcribió como `7a14030dfa51deccf30dc1d3d8b9a9eacdd6e04f0b4bcf8f1c6f3d8eccd2d03ca`. La huella verdadera — la aprobada por Eve y fijada byte a byte (lista `c2abe60a…f0`; `ASIENTO-FIJACION-SN5-TEXTO-APROBADO.md`), recomputada además directamente sobre `PRERREGISTRO-SN5.md` — es `7a14030d48ff5cdf5ac446b785627f5a1cd768a96cfd8d7d2143ce12491a168f`. La transcripción queda corregida en el texto y esta nota deja constancia de lo que decía.
