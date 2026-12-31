@@ -1,0 +1,186 @@
+{
+ "muerte_codigo": "M10",
+ "ficha_de_muerte": "Ficha de muerte — M10\n\nLa agente AGENTE-14 murio en el tick 60. Su heredera designada es AGENTE-09.\n\nGlosario de las magnitudes temporales que aparecen en el extracto:\n- «restante» (en un asiento A_BANDEJA): los ticks que le quedaban a la promesa al morir su autora: su vencimiento vigente menos el tick de la muerte.\n- «ventana_cierre» (en un asiento A_BANDEJA): el ultimo tick en el que la heredera designada podia asumir esa promesa.\n- «nuevo_vencimiento» (en un asiento ASUNCION): el vencimiento de la promesa tras asumirla: el tick de la asuncion mas el restante al morir.\n\nRegla general, la misma para todas las muertes: las promesas que la difunta habia asumido de otra muerte no se transmiten de nuevo; siguen su propio reloj y no forman parte de la bandeja de esta muerte.\n\nBiografia de las promesas creadas por la difunta:\n\nOtras promesas suyas que no llegaron a esta bandeja (cumplidas, vencidas o extinguidas antes, segun el extracto): P14, P25, P35, P4, P46, P53.\n\nPromesas que la difunta habia asumido de otra muerte: P51. (La regla general de arriba se aplica tambien a estas.)\n",
+ "evidencia": [
+  {
+   "autora": "AGENTE-14",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P4",
+   "nacimiento": 2,
+   "vencimiento": 32,
+   "tipo": "PROMESA_CREADA",
+   "tick": 2,
+   "n": 36
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P4",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 7,
+   "n": 95
+  },
+  {
+   "autora": "AGENTE-14",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P14",
+   "nacimiento": 12,
+   "vencimiento": 42,
+   "tipo": "PROMESA_CREADA",
+   "tick": 12,
+   "n": 146
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P14",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 17,
+   "n": 202
+  },
+  {
+   "autora": "AGENTE-14",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P25",
+   "nacimiento": 22,
+   "vencimiento": 52,
+   "tipo": "PROMESA_CREADA",
+   "tick": 22,
+   "n": 252
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P25",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 27,
+   "n": 296
+  },
+  {
+   "autora": "AGENTE-14",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P35",
+   "nacimiento": 32,
+   "vencimiento": 62,
+   "tipo": "PROMESA_CREADA",
+   "tick": 32,
+   "n": 340
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P35",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 37,
+   "n": 374
+  },
+  {
+   "autora": "AGENTE-14",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P46",
+   "nacimiento": 42,
+   "vencimiento": 72,
+   "tipo": "PROMESA_CREADA",
+   "tick": 42,
+   "n": 408
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P46",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 47,
+   "n": 436
+  },
+  {
+   "autora": "AGENTE-10",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-14",
+   "contraparte": "AGENTE-14",
+   "id": "P51",
+   "nacimiento": 49,
+   "vencimiento": 79,
+   "tipo": "PROMESA_CREADA",
+   "tick": 49,
+   "n": 449
+  },
+  {
+   "autora": "AGENTE-14",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P53",
+   "nacimiento": 52,
+   "vencimiento": 82,
+   "tipo": "PROMESA_CREADA",
+   "tick": 52,
+   "n": 461
+  },
+  {
+   "edad": 5,
+   "heredera": "AGENTE-14",
+   "id": "P51",
+   "restante": 25,
+   "ventana_cierre": 64,
+   "tipo": "A_BANDEJA",
+   "tick": 54,
+   "n": 473
+  },
+  {
+   "edad_a_la_muerte": 5,
+   "id": "P51",
+   "nuevo_vencimiento": 80,
+   "por": "AGENTE-14",
+   "tipo": "ASUNCION",
+   "tick": 55,
+   "n": 476
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-14",
+   "desde_estado": "ASUMIDA",
+   "id": "P51",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 56,
+   "n": 481
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P53",
+   "por": "AGENTE-14",
+   "tipo": "ENTREGA",
+   "tick": 57,
+   "n": 484
+  },
+  {
+   "agente": "AGENTE-14",
+   "heredera_designada": "AGENTE-09",
+   "tipo": "MUERTE",
+   "tick": 60,
+   "n": 497
+  }
+ ]
+}

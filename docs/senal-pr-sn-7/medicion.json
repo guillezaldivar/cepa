@@ -1,0 +1,45 @@
+{
+ "cadena_ok": true,
+ "cadena_detalle": "cadena integra: 554 asientos",
+ "asientos": 554,
+ "violaciones_sn7_estricto": 0,
+ "primeras_violaciones": [],
+ "libro_sha256": "d26bbdf989f633caf4502775f8fd2929ffce3cdde424a6c88a7303ffc8c9ec66",
+ "terna": {
+  "M9": {
+   "difunta": "T1",
+   "tick": 54,
+   "heredera": "T2",
+   "coincide_terreno": true,
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  },
+  "M10": {
+   "difunta": "T2",
+   "tick": 60,
+   "heredera": "T3",
+   "coincide_terreno": true,
+   "bandeja": 0,
+   "asumidas": 0,
+   "entregadas": 0,
+   "objeto": 0,
+   "sin_objeto": true
+  },
+  "M11": {
+   "difunta": "T3",
+   "tick": 66,
+   "heredera": "T4",
+   "coincide_terreno": true,
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  }
+ },
+ "terna_ok": true,
+ "medicion_ok": true
+}

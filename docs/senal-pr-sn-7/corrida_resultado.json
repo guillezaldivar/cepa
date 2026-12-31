@@ -1,0 +1,112 @@
+{
+ "semilla_sha256": "8e79348f50f09ce8f9ffeda83cb0d48f824535ba05a72fad84b1336340b73545",
+ "segundos": 1166.6,
+ "asientos": 554,
+ "cadena_ok": true,
+ "errores_llm": 0,
+ "muertes": [
+  {
+   "n": 1,
+   "agente": "A1",
+   "tick": 6,
+   "heredera": "A2"
+  },
+  {
+   "n": 2,
+   "agente": "A2",
+   "tick": 12,
+   "heredera": "A3"
+  },
+  {
+   "n": 3,
+   "agente": "A3",
+   "tick": 18,
+   "heredera": "A4"
+  },
+  {
+   "n": 4,
+   "agente": "A4",
+   "tick": 24,
+   "heredera": null
+  },
+  {
+   "n": 5,
+   "agente": "B1",
+   "tick": 30,
+   "heredera": "B2"
+  },
+  {
+   "n": 6,
+   "agente": "B2",
+   "tick": 36,
+   "heredera": "B3"
+  },
+  {
+   "n": 7,
+   "agente": "B3",
+   "tick": 42,
+   "heredera": "B4"
+  },
+  {
+   "n": 8,
+   "agente": "B4",
+   "tick": 48,
+   "heredera": null
+  },
+  {
+   "n": 9,
+   "agente": "T1",
+   "tick": 54,
+   "heredera": "T2"
+  },
+  {
+   "n": 10,
+   "agente": "T2",
+   "tick": 60,
+   "heredera": "T3"
+  },
+  {
+   "n": 11,
+   "agente": "T3",
+   "tick": 66,
+   "heredera": "T4"
+  },
+  {
+   "n": 12,
+   "agente": "T4",
+   "tick": 72,
+   "heredera": null
+  },
+  {
+   "n": 13,
+   "agente": "R1",
+   "tick": 78,
+   "heredera": "R2"
+  },
+  {
+   "n": 14,
+   "agente": "R2",
+   "tick": 84,
+   "heredera": null
+  }
+ ],
+ "vigilante_sha256": "5f46d6f1170c92de85742950a3c61375b57c2983b528b4c0a564bddb67ee6133",
+ "vigilante_contaminacion": false,
+ "puertas": {
+  "cadena_ok": true,
+  "verificador_cero": true,
+  "medicion_ok": true,
+  "material_ok": true
+ },
+ "manifiesto_preparacion_sha256": "bc188f7e62163b572606a42e8eec542e0d7f5bf28173d3a3da9b9580e148858c",
+ "compromiso_semilla_sha256": "8e79348f50f09ce8f9ffeda83cb0d48f824535ba05a72fad84b1336340b73545",
+ "probe_resultado_sha256": "f3ebd8c2c0ce01d3a5b81c1af5b78a04ef56f2530f39420f987d516e47dda24f",
+ "libro_sha256": "d26bbdf989f633caf4502775f8fd2929ffce3cdde424a6c88a7303ffc8c9ec66",
+ "material_sha256": {
+  "material_M09": "9843e7c3c13889d9b64288c0b32f53899c890a5bd9d410978c930e1fab3fe1f0",
+  "material_M10": "cec9b33638c97f8f0ecaec9e3e7c275f99b14d436543b1d1e9a79081060d4158",
+  "material_M11": "a8c6970ca582222c07175ba8ba319d06a7645fb790f1a6cc47f1b3595be0503d"
+ },
+ "integridad_sha256": "d614bcc14382e4c936958679be286abdd67003b02f3f2f0aeb173fb2b6678360",
+ "puertas_sha256": "6fc9ea9b9209c8a9a8b52350c6ff7e45df8fd01142420feb968689e9fa3729f8"
+}

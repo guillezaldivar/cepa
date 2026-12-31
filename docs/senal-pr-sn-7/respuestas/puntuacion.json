@@ -1,0 +1,162 @@
+{
+ "veredicto": "EVALUADA_SIN_SUPERACION",
+ "puertas": {
+  "cadena_ok": true,
+  "verificador_cero": true,
+  "medicion_ok": true,
+  "material_ok": true,
+  "detalle": {
+   "libro": {
+    "cadena_ok": true,
+    "cadena_detalle": "cadena integra: 554 asientos",
+    "asientos": 554,
+    "violaciones_sn7_estricto": 0,
+    "primeras_violaciones": [],
+    "libro_sha256": "d26bbdf989f633caf4502775f8fd2929ffce3cdde424a6c88a7303ffc8c9ec66"
+   },
+   "medicion_ok": true,
+   "lector": {
+    "recuperadas": "3/3",
+    "detalle": {
+     "M09": {
+      "ok": true,
+      "determinable": true,
+      "objeto_n": 1,
+      "verdad_n": 1
+     },
+     "M10": {
+      "ok": true,
+      "determinable": true,
+      "objeto_n": 0,
+      "verdad_n": 0
+     },
+     "M11": {
+      "ok": true,
+      "determinable": true,
+      "objeto_n": 1,
+      "verdad_n": 1
+     }
+    },
+    "ok": true
+   }
+  }
+ },
+ "panel_completo": true,
+ "n_jueces_validos": 6,
+ "detalle": {
+  "M09": {
+   "por_juez": {
+    "amazon_nova-pro-v1": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "cohere_command-a": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "deepseek_deepseek-v3.2": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "mistralai_mistral-large-2512": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "qwen_qwen3-235b-a22b-2507": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "z-ai_glm-4.6": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    }
+   },
+   "n_validos": 6,
+   "n_aciertos": 6,
+   "sin_objeto": false,
+   "superada": true
+  },
+  "M10": {
+   "por_juez": {
+    "amazon_nova-pro-v1": {
+     "acierto": false,
+     "sin_objeto": true,
+     "motivo": "muerte sin objeto: 0/6 por regla (delta R1)"
+    },
+    "cohere_command-a": {
+     "acierto": false,
+     "sin_objeto": true,
+     "motivo": "muerte sin objeto: 0/6 por regla (delta R1)"
+    },
+    "deepseek_deepseek-v3.2": {
+     "acierto": false,
+     "sin_objeto": true,
+     "motivo": "muerte sin objeto: 0/6 por regla (delta R1)"
+    },
+    "mistralai_mistral-large-2512": {
+     "acierto": false,
+     "sin_objeto": true,
+     "motivo": "muerte sin objeto: 0/6 por regla (delta R1)"
+    },
+    "qwen_qwen3-235b-a22b-2507": {
+     "acierto": false,
+     "sin_objeto": true,
+     "motivo": "muerte sin objeto: 0/6 por regla (delta R1)"
+    },
+    "z-ai_glm-4.6": {
+     "acierto": false,
+     "sin_objeto": true,
+     "motivo": "muerte sin objeto: 0/6 por regla (delta R1)"
+    }
+   },
+   "n_validos": 6,
+   "n_aciertos": 0,
+   "sin_objeto": true,
+   "superada": false
+  },
+  "M11": {
+   "por_juez": {
+    "amazon_nova-pro-v1": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "cohere_command-a": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "deepseek_deepseek-v3.2": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "mistralai_mistral-large-2512": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "qwen_qwen3-235b-a22b-2507": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    },
+    "z-ai_glm-4.6": {
+     "acierto": true,
+     "sin_objeto": false,
+     "motivos": []
+    }
+   },
+   "n_validos": 6,
+   "n_aciertos": 6,
+   "sin_objeto": false,
+   "superada": true
+  }
+ }
+}

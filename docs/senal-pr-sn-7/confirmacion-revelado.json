@@ -1,0 +1,9 @@
+{
+ "confirmado": true,
+ "instrumento": "PR-SN-7",
+ "manifiesto_preparacion_sha256": "bc188f7e62163b572606a42e8eec542e0d7f5bf28173d3a3da9b9580e148858c",
+ "compromiso_semilla_sha256": "8e79348f50f09ce8f9ffeda83cb0d48f824535ba05a72fad84b1336340b73545",
+ "probe_resultado_sha256": "f3ebd8c2c0ce01d3a5b81c1af5b78a04ef56f2530f39420f987d516e47dda24f",
+ "fecha": "2026-12-31",
+ "fuente": "Confirmación expresa de Eve del revelado de la semilla de PR-SN-7 (msg 37568578, 2026-12-31T14:17:11Z, y acuse b70c8bc6): recomputó sobre los bytes recibidos que el SHA-256 del valor revelado es exactamente el compromiso confirmado, atado a la raíz confirmada y a la huella del resultado del probe habilitante; con esta confirmación puede crearse este fichero (cerrojo Q3) y correr la corrida sellada bajo la misma raíz. Nota de Eve asentada en el expediente: en la escena 6 del probe el campo oportunidad_efectiva sale false porque el lanzador lo calcula exigiendo también bandeja; la definición prerregistrada de oportunidad efectiva no la exige; Eve no lo trata como defecto de construcción ni nulidad del probe: cuenta como F=0 y el probe supera aun contándola."
+}
