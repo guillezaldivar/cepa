@@ -1,0 +1,20 @@
+{
+ "libro_sha256": "d26bbdf989f633caf4502775f8fd2929ffce3cdde424a6c88a7303ffc8c9ec66",
+ "asientos": 554,
+ "cadena_ok": true,
+ "cadena_detalle": "cadena integra: 554 asientos",
+ "modo": "estricto (exigir_testimonio=True)",
+ "verificador_gobernante": {
+  "fichero": "verificar_sn7.py",
+  "sha256": "600d7c9f4ef88ebac28171ef65eca2c1d67e21c186d673a648e94dd70c04c83c",
+  "violaciones": [],
+  "n_violaciones": 0
+ },
+ "segundo_verificador": {
+  "fichero": "verificar_sn7_segundo_e.py",
+  "sha256": "089cafd41232387d6b9963c0d09a909d888099e27c0b9361ff2df5dfda9abb63",
+  "violaciones": [],
+  "n_violaciones": 0
+ },
+ "acuerdo_vacios_o_no_vacios": true
+}
