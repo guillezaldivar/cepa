@@ -1,37 +1,37 @@
-# © 2026 Guillermo Zaldívar — Proyecto Cepa Pública. Todos los derechos reservados.
-# Autoprueba del LABORATORIO DE CEPA v1 — TRAMO 1: SONDEO
-# (diseno en DISENO-LABORATORIO-CEPA-v1.md de la carpeta
-# laboratorio-cepa-2026-12-30; BORRADOR PENDIENTE DE REVISION
-# DE EVE):
-#   - la capa apagada (LAB-P0): todo acto cae en
-#     laboratorio_no_activo y el motor no cierra nada;
-#   - proponer_experimento con prerregistro corto: asiento con
-#     identidad propia (experimento_id = hash del asiento),
-#     nulos honestos (sin hipotesis, clase desconocida, titulo
-#     excedido, cupo LAB-P1 PROVISIONAL);
-#   - respuesta_sondeo: valida, duplicada, propia, a sondeo
-#     inexistente, cupo LAB-P5 PROVISIONAL;
-#   - el motor: cierre por objetivo alcanzado y por plazo
-#     vencido, resultado asentado como REGISTRO del conductor
-#     con la coleccion y los conteos recomputables, idempotente;
-#   - comentar_experimento: sin resultado no existe; con
-#     resultado cierra el ciclo;
-#   - texto_resultado: sirve pregunta, hipotesis y respuestas
-#     citadas por agente y seq, leidas del libro; con un
-#     resultado armado que supera LAB-P8, el servicio se
-#     trunca en el tope con la marca literal y el integro
-#     permanece en el libro (condicion 1 del fallo de Eve
-#     sobre el paquete del tramo 1, 2026-12-30);
-#   - el cupo global LAB-P10 = 24 PROVISIONAL: la propuesta
-#     25 de una temporada cae en ritmo_laboratorio_excedido
-#     con cupo "global" y no se ejecuta (condicion 2 del
-#     mismo fallo);
-#   - el ciclo entero POR LAS FASES del conductor con el LLM
-#     simulado (proponer -> responder x3 -> resultado servido
-#     a la proponente -> su comentario asentado);
-#   - cadena integra y derivacion identica tras recargar el
-#     libro desde el JSONL.
-# Libros de LABORATORIO; ningun proceso vivo al cerrar.
+# © 2026 Guillermo Zaldívar — Cepa Pública Project. All rights reserved.
+# Self-test of the CEPA LABORATORY v1 — STRETCH 1: SURVEY
+# (design in DISENO-LABORATORIO-CEPA-v1.md of the folder
+# laboratorio-cepa-2026-12-30; DRAFT PENDING REVIEW
+# BY EVE):
+#   - the layer off (LAB-P0): every act falls into
+#     laboratorio_no_activo and the engine closes nothing;
+#   - proponer_experimento with short preregistration: entry with
+#     its own identity (experimento_id = hash of the entry),
+#     honest nulls (no hypothesis, unknown class, title
+#     exceeded, LAB-P1 quota PROVISIONAL);
+#   - respuesta_sondeo: valid, duplicated, own, to a nonexistent
+#     survey, LAB-P5 quota PROVISIONAL;
+#   - the engine: closing by target reached and by deadline
+#     expired, result recorded as a RECORD of the conductor
+#     with the collection and counts recomputable, idempotent;
+#   - comentar_experimento: without a result it does not exist; with
+#     a result it closes the cycle;
+#   - texto_resultado: serves question, hypothesis and answers
+#     cited by agent and seq, read from the ledger; with a
+#     rigged result exceeding LAB-P8, the service
+#     truncates at the cap with the literal mark and the whole
+#     remains in the ledger (condition 1 of Eve's ruling
+#     on the stretch 1 package, 2026-12-30);
+#   - the global quota LAB-P10 = 24 PROVISIONAL: the 25th
+#     proposal of a season falls into ritmo_laboratorio_excedido
+#     with quota "global" and is not executed (condition 2 of the
+#     same ruling);
+#   - the whole cycle THROUGH THE conductor's PHASES with the LLM
+#     simulated (propose -> answer x3 -> result served
+#     to the proposer -> her comment recorded);
+#   - intact chain and identical derivation after reloading the
+#     ledger from the JSONL.
+# LABORATORY ledgers; no live process on closing.
 import json
 import os
 import sys
@@ -85,7 +85,7 @@ def es_nulo(e, motivo=None):
 
 
 def main():
-    # ---------- capa apagada ----------
+    # ---------- layer off ----------
     cfg_off = cargar_cfg()
     libro, ruta, claves = nuevo_libro("temporada-910", cfg_off)
     e = lab.proponer_experimento(
@@ -96,7 +96,7 @@ def main():
     check("capa_apagada_motor_no_cierra",
           lab.cerrar_sondeos_madurados(libro, cfg_off, 99) == [])
 
-    # ---------- capa activa: propuesta y nulos ----------
+    # ---------- layer active: proposal and nulls ----------
     cfg = cargar_cfg(laboratorio_activo=True)
     libro, ruta, claves = nuevo_libro("temporada-911", cfg)
     e = lab.proponer_experimento(
@@ -132,7 +132,7 @@ def main():
     check("titulo_excedido_nulo",
           es_nulo(e, "titulo_excede_tamano"), str(e and e["datos"]))
 
-    # ---------- respuestas y nulos ----------
+    # ---------- answers and nulls ----------
     e = lab.responder_sondeo(libro, cfg, "L1", exp_id,
                              "Yo misma no.", 3)
     check("respuesta_propia_nulo", es_nulo(e, "sondeo_propio"),
@@ -165,7 +165,7 @@ def main():
           r3["tipo"] == "respuesta_sondeo"
           and r4["tipo"] == "respuesta_sondeo")
 
-    # ---------- el motor cierra por objetivo ----------
+    # ---------- the engine closes by target ----------
     res = lab.cerrar_sondeos_madurados(libro, cfg, 5)
     check("motor_cierra_por_objetivo", len(res) == 1,
           str(len(res)))
@@ -199,7 +199,7 @@ def main():
           or es_nulo(e, "respuesta_duplicada"),
           str(e and e["datos"]))
 
-    # ---------- el servicio del resultado y el comentario ----------
+    # ---------- the result service and the comment ----------
     texto = lab.texto_resultado(libro, cfg, exp_id)
     check("texto_resultado_completo",
           texto is not None and "hipotesis" in texto
@@ -213,7 +213,7 @@ def main():
           e is not None and e["tipo"] == "comentar_experimento",
           str(e and e["tipo"]))
 
-    # ---------- cierre por plazo ----------
+    # ---------- closing by deadline ----------
     e2 = lab.proponer_experimento(
         libro, cfg, "L2", "Sondeo sin eco", "¿Alguien ahi?",
         "Espero al menos una respuesta.", "Contare respuestas.",
@@ -230,7 +230,7 @@ def main():
           texto2 is not None and "Nadie respondio" in texto2,
           (texto2 or "")[:200])
 
-    # ---------- cupo de propuestas LAB-P1 ----------
+    # ---------- proposal quota LAB-P1 ----------
     lab.proponer_experimento(
         libro, cfg, "L1", "Segunda de L1", "¿Pregunta?",
         "Hipotesis.", "Conteo.", 8)
@@ -241,7 +241,7 @@ def main():
           es_nulo(e, "ritmo_laboratorio_excedido"),
           str(e and e["datos"]))
 
-    # ---------- truncamiento del servicio (LAB-P8) ----------
+    # ---------- service truncation (LAB-P8) ----------
     e3 = lab.proponer_experimento(
         libro, cfg, "L2", "Sondeo de textos largos",
         "¿Cuanto ocupa una respuesta larga?",
@@ -271,7 +271,7 @@ def main():
           and exp3d.get("resultado", {}).get("n_respuestas") == 3,
           str(exp3d.get("resultado")))
 
-    # ---------- cupo global LAB-P10 = 24 ----------
+    # ---------- global quota LAB-P10 = 24 ----------
     check("lab_p10_cifra_24",
           lab.PARAMS_DEFECTO["lab_sondeos_por_temporada"] == 24,
           str(lab.PARAMS_DEFECTO["lab_sondeos_por_temporada"]))
@@ -300,7 +300,7 @@ def main():
           sum(1 for x in libro_g.entradas
               if x["tipo"] == "proponer_experimento") == 24)
 
-    # ---------- el ciclo entero por las fases (LLM simulado) ----
+    # ---------- the whole cycle through the phases (simulated LLM) ----
     libro2, ruta2, claves2 = nuevo_libro("temporada-912", cfg)
     guion = {
         "proponer": json.dumps({"proponer": {
@@ -354,7 +354,7 @@ def main():
           and exp["comentarios"][0]["agente"] == "L1",
           str(exp.get("comentarios")))
 
-    # ---------- cadena y replay ----------
+    # ---------- chain and replay ----------
     ok, msg = libro.verificar_cadena()
     check("cadena_integra", ok, msg)
     libro3 = lm.LibroMayor(ruta, claves, cfg["semilla_maestra"])
