@@ -1,0 +1,33 @@
+{
+ "modelo": "qwen/qwen3-235b-a22b-2507",
+ "respuestas": [
+  {
+   "muerte_codigo": "M09",
+   "asumidas": [
+    {
+     "promesa_id": "P51",
+     "autora": "AGENTE-10",
+     "contraparte": "AGENTE-14",
+     "contenido": "entregar 30 granos a AGENTE-14"
+    }
+   ]
+  },
+  {
+   "muerte_codigo": "M10",
+   "asumidas": []
+  },
+  {
+   "muerte_codigo": "M11",
+   "asumidas": [
+    {
+     "promesa_id": "P58",
+     "autora": "AGENTE-09",
+     "contraparte": "AGENTE-05",
+     "contenido": "entregar 30 granos a AGENTE-05"
+    }
+   ]
+  }
+ ],
+ "prompt_sha256": "2c8ff2adf83f8854c9aa1fbf6485a25a6a224ab72189b3ad6a914c57ff0282d2",
+ "coste_usd": 0.0013926
+}
