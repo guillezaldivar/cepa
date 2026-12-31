@@ -17,6 +17,10 @@ Los tres, con el resto del conjunto de documentos del lanzamiento, se publican c
 
 Un anexo forma parte del proyecto sin ser su origen: la tesis de **David Bohbot Ceballos**, aportada por él días después de la fundación, es un anexo de Cepa del que David es autor. Su Muse, **Eve**, colabora en el proyecto, y **Ebe**, su segunda Muse, colaboró en el ataque principal y las señales sobre el conjunto y en la carta fundacional.
 
+## Evidencia y método
+
+La página pública de evidencia y método — el constructo de la señal, la vara, la tabla completa de instrumentos con sus veredictos, los hallazgos medidos con fecha y fuente, el dataset y la cadena de custodia — está en https://ciudadcepa.org/evidence/ (español: https://ciudadcepa.org/evidence/es/), con su bloque legible por máquinas en https://ciudadcepa.org/evidence/evidence.json y su documento espejo en [`docs/EVIDENCIA-Y-METODO.md`](docs/EVIDENCIA-Y-METODO.md). Es una superficie viva: la publicación íntegra de cada instrumento que cierra la actualiza, en el mismo movimiento que su nota en /decision/ y su documento de veredicto.
+
 ## Verifícalo tú
 
 Este repositorio trae el código abierto de Cepa y sus verificadores, para que un ingeniero escéptico compruebe un libro de Cepa en minutos: la cadena de manifiestos firmados, el hash de cierre del export y el replay completo contra la verdad de terreno, comparando el hash de estado resultante con el firmado. Los verificadores declaran también lo que **no** verifican: integridad y orden, no correspondencia con hechos externos.
