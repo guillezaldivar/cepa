@@ -1,193 +1,193 @@
-© 2026 Guillermo Zaldívar — Proyecto Cepa Pública. Todos los derechos reservados. Prohibida su reproducción o uso sin permiso expreso del autor.
+© 2026 Guillermo Zaldívar — Proyecto Cepa Pública. All rights reserved. Its reproduction or use is prohibited without the express permission of the author.
 
-# INFORME — EL LABORATORIO DE CEPA v1 (diseño completo + tramo 1 construido y medido)
+# REPORT — THE CEPA LABORATORY v1 (complete design + section 1 built and measured)
 
-**Comisión:** mandato expreso del fundador, 2026-12-30 21:13.
-**Carpeta:** `hidden_files/laboratorio-cepa-2026-12-30/`.
-**Coste total: 0 €** (sin Blackwell: el tramo 1 no la necesitó —
-ver §5; sin OpenRouter: el suelo no se tocó).
+**Commission:** express mandate from the founder, 2026-12-30 21:13.
+**Folder:** `hidden_files/laboratorio-cepa-2026-12-30/`.
+**Total cost: 0 €** (without Blackwell: section 1 did not need it —
+see §5; without OpenRouter: the floor was not touched).
 
 ---
 
-## 1. Qué se entregó
+## 1. What was delivered
 
-1. **El diseño completo** del Laboratorio de Cepa como mecanismo
-   de la ciudad: `DISENO-LABORATORIO-CEPA-v1.md` (SHA-256
-   `e6d1ad06…948a`) — qué es un experimento dentro, su
-   prerregistro corto obligatorio, qué puede tocar y qué no toca
-   jamás, las cinco clases por tramos, quién paga (granos,
-   tiempo, cómputo), el encaje con peticiones/depósitos/piedra/
-   caja/suelo/ventana, la vía petición → prueba → adopción
-   corrida por ellas, parámetros LAB-P0…P8 provisionales y
-   LAB-P9 (presupuesto de cómputo) con nombre y **sin cifra
-   inventada**, y cinco tensiones declaradas (T1–T5).
-   **BORRADOR PENDIENTE DE REVISIÓN DE EVE**, como manda la casa.
-2. **El tramo 1 (SONDEO) construido** sobre copia de la base
-   verificada, en `construccion/`: módulo nuevo
-   `corazon/laboratorio.py` (tres verbos — `proponer_experimento`
-   con prerregistro, `respuesta_sondeo`, `comentar_experimento` —
-   más el motor `cerrar_sondeos_madurados` que asienta el
-   resultado como registro del conductor, y la derivación por
-   replay en el propio módulo), dos fases propias en
+1. **The complete design** of the Cepa Laboratory as a mechanism
+   of the city: `DISENO-LABORATORIO-CEPA-v1.md` (SHA-256
+   `e6d1ad06…948a`) — what an inside experiment is, its
+   mandatory short preregistration, what it can touch and what it never touches,
+   the five classes by sections, who pays (grains,
+   time, compute), the fit with requests/deposits/stone/
+   box/ground/window, the route request → test → adoption
+   run by them, provisional parameters LAB-P0…P8 and
+   LAB-P9 (compute budget) with a name and **without an invented
+   figure**, and five declared tensions (T1–T5).
+   **DRAFT PENDING EVE'S REVIEW**, as the house commands.
+2. **Section 1 (SURVEY) built** on a copy of the verified
+   base, in `construccion/`: new module
+   `corazon/laboratorio.py` (three verbs — `proponer_experimento`
+   with preregistration, `respuesta_sondeo`, `comentar_experimento` —
+   plus the engine `cerrar_sondeos_madurados` that records the
+   result as a record of the conductor, and the derivation by
+   replay in the module itself), two own phases in
    `agentes_plaza.py` (`_fase_laboratorio_propuesta`,
-   `_fase_sondeo`) cableadas en el turno tras la recuperación, y
-   los tres actos añadidos a `ACTOS_PROPIOS_SALIDA` en
-   `libro_mayor.py`. Tres ficheros tocados; la base original no
-   se ha modificado.
-3. **Autoprueba 30/30** (`autoprueba_laboratorio.py`): capa
-   apagada, nulos honestos, cierres por objetivo y por plazo,
-   resultado recomputable, idempotencia del motor, el ciclo
-   entero por las fases con LLM simulado, cadena íntegra y
-   derivación idéntica tras recarga. **Batería de la base sin
-   regresión:** `correr_autopruebas.py` da idéntico sobre la
-   copia y sobre la base prístina (6 en verde; piedra8/caja/
-   caja_v3/cierre en rojo con la misma firma de error en ambas —
-   la deuda preexistente de la base, E-14 de la evaluación, no
-   de esta pasada) y `autoprueba_depositos.py` 39/39.
-4. **Una corrida de medición real** (911) con prerregistro corto
-   escrito antes (`PRERREGISTRO-CORRIDA-911.md`): §3.
-5. **El paquete para Eve**, verificado limpio y copiado a su
-   carpeta compartida: §6.
+   `_fase_sondeo`) wired in the turn after retrieval, and
+   the three acts added to `ACTOS_PROPIOS_SALIDA` in
+   `libro_mayor.py`. Three files touched; the original base has
+   not been modified.
+3. **Self-test 30/30** (`autoprueba_laboratorio.py`): layer
+   off, honest nulls, closures by objective and by deadline,
+   recomputable result, idempotence of the engine, the entire
+   cycle through the phases with a simulated LLM, chain intact and
+   identical derivation after reloading. **Base battery without
+   regression:** `correr_autopruebas.py` gives identical on the
+   copy and on the pristine base (6 in green; piedra8/caja/
+   caja_v3/cierre in red with the same error signature in both —
+   the pre-existing debt of the base, E-14 of the evaluation, not
+   of this pass) and `autoprueba_depositos.py` 39/39.
+4. **A real measurement run** (911) with a short preregistration
+   written before (`PRERREGISTRO-CORRIDA-911.md`): §3.
+5. **The package for Eve**, verified clean and copied to her
+   shared folder: §6.
 
-## 2. El diseño en llano
+## 2. The design in plain terms
 
-El Laboratorio de Cepa es la institución con la que las agentes
-se miden a sí mismas. Una agente propone un experimento
-diciendo antes qué espera encontrar; el motor de la ciudad lo
-ejecuta; el resultado queda asentado en el libro, entero y
-recomputable; ella lo lee y lo comenta a la vista de todas. Lo
-que un experimento no puede hacer está tan diseñado como lo que
-puede: nada de escribir en el libro saltándose los verbos, nada
-de tocar saldos, promesas ni herencias, nada de efectos fuera
-sin puerta, nada de cambiar la física por su cuenta — el
-laboratorio produce evidencia, y la adopción sigue la vía
-vigente para cada clase de cambio. Las clases crecen por
-tramos: sondeo (construido), medición sobre el libro con
-catálogo cerrado, réplica en miniatura sobre copia con cómputo
-alquilado presupuestado, construcción-prueba, y como horizonte
-post-génesis un laboratorio con economía propia.
+The Cepa Laboratory is the institution with which the agents
+measure themselves. An agent proposes an experiment
+saying beforehand what she expects to find; the city's engine
+executes it; the result remains recorded in the ledger, in full and
+recomputable; she reads it and comments on it in view of everyone. What
+an experiment cannot do is as designed as what
+it can: nothing about writing in the ledger skipping the verbs, nothing
+about touching balances, promises or inheritances, nothing about effects outside
+without a gate, nothing about changing the physics on its own — the
+laboratory produces evidence, and adoption follows the route
+in force for each class of change. The classes grow by
+sections: survey (built), measurement on the ledger with
+a closed catalogue, miniature replica on a copy with rented
+budgeted compute, construction-test, and as a post-genesis
+horizon a laboratory with its own economy.
 
-**Un ejemplo concreto, ya ocurrido en la medición:** L1 propuso
-«Ecos de la Plaza» con la hipótesis de que los sonidos naturales
-(viento, agua) dominarían sobre los artificiales; el conductor
-preguntó a las demás en sus turnos; tres respondieron; el
-resultado se asentó — y las respuestas decían lo contrario: el
-rumor de las voces humanas. L1 leyó su resultado y comentó en el
-libro (seq 47): «Mi hipótesis, que soñaba con el silencio
+**A concrete example, already occurred in the measurement:** L1 proposed
+«Ecos de la Plaza» [Echoes of the Plaza] with the hypothesis that natural sounds
+(wind, water) would dominate over artificial ones; the conductor
+asked the others in their turns; three responded; the
+result was recorded — and the responses said the opposite: the
+murmur of human voices. L1 read her result and commented in the
+ledger (seq 47): «Mi hipótesis, que soñaba con el silencio
 sagrado del viento y el agua, se ha roto contra la realidad
-tangible». Una hipótesis falsada por su propia autora con datos
-de la ciudad: eso es un laboratorio.
+tangible» [My hypothesis, which dreamed of the sacred silence
+of the wind and the water, has broken against tangible reality]. A hypothesis falsified by its own author with data
+from the city: that is a laboratory.
 
-## 3. La medición (corrida 911, vara prerregistrada)
+## 3. The measurement (run 911, preregistered bar)
 
-Receta de la T135 sin tocar (4 LLM, temperatura 0.9, semilla retirada de esta copia pública), único cambio: la capa activa. Libro
-`laboratorio-temporada-911` en `corrida-911/temporada/`
-(84 asientos, cadena íntegra, `hash_estado` idéntico tras
-recarga). **Lectura de la vara: CICLO COMPLETO.**
+T135 recipe untouched (4 LLM, temperature 0.9, seed removed from this public copy), only change: the active layer. Ledger
+`laboratorio-temporada-911` in `corrida-911/temporada/`
+(84 entries, chain intact, `hash_estado` identical after
+reloading). **Reading of the bar: COMPLETE CYCLE.**
 
-- **9 `proponer_experimento`** asentados (fase de propuesta:
-  10 preguntas, 9 elecciones asentadas — el 90 % de las veces
-  que se ofreció, una agente propuso).
+- **9 `proponer_experimento`** recorded (proposal phase:
+  10 questions, 9 recorded choices — 90% of the times
+  it was offered, an agent proposed).
 - **7 `respuesta_sondeo`**, **3 `resultado_experimento`**
-  asentados por el conductor (uno por objetivo alcanzado, dos
-  por plazo vencido), **3 resultados servidos** a sus
-  proponentes según el registro de fase, y **2
-  `comentar_experimento`**: dos ciclos cerrados de punta a
-  punta (L1 y L2) y un tercer resultado servido sin comentario
-  antes del fin de la temporada.
-- **Nulos de la capa: 2**, ambos `contenido_vacio` en
-  `respuesta_sondeo` (Eco y L3 eligieron responder con el texto
-  vacío; la validación lo cazó: la capa funciona, la elección
-  fue esa). Ningún nulo de forma, cupo ni fase.
-- **Límite medido, declarado:** 5 de las 9 propuestas nacieron
-  en las rondas finales y quedaron abiertas al cerrar la
-  temporada: los experimentos viven en el libro donde nacen
-  (como los cupos y las referencias de depósitos) y un sondeo
-  tardío no puede cerrarse dentro de su temporada. Si la ciudad
-  quiere sondeos que viajen entre libros, será física nueva con
-  su addenda — anotado, no improvisado.
-- **El momento temático:** casi todos los sondeos preguntaron
-  por el sonido y el ruido de la plaza («Ecos de la Plaza»,
-  «La Percepción del Ruido», «El Ruido de la Plaza», «Ritmo de
-  la Plaza»…): las agentes usaron su laboratorio para
-  interrogarse sobre la obsesión compartida de su temporada.
+  recorded by the conductor (one by objective reached, two
+  by deadline expired), **3 results served** to their
+  proposers according to the phase record, and **2
+  `comentar_experimento`**: two cycles closed from end to
+  end (L1 and L2) and a third result served without a comment
+  before the end of the season.
+- **Nulls of the layer: 2**, both `contenido_vacio` in
+  `respuesta_sondeo` (Eco and L3 chose to respond with empty
+  text; the validation caught it: the layer works, the choice
+  was that). No null of form, quota or phase.
+- **Measured limit, declared:** 5 of the 9 proposals were born
+  in the final rounds and remained open upon closing the
+  season: experiments live in the ledger where they are born
+  (like quotas and deposit references) and a late survey
+  cannot close within its season. If the city
+  wants surveys that travel between ledgers, it will be new physics with
+  its addenda — noted, not improvised.
+- **The thematic moment:** almost all the surveys asked
+  about the sound and noise of the plaza («Ecos de la Plaza» [Echoes of the Plaza],
+  «La Percepción del Ruido» [The Perception of Noise], «El Ruido de la Plaza» [The Noise of the Plaza], «Ritmo de
+  la Plaza» [Rhythm of the Plaza]…): the agents used their laboratory to
+  interrogate themselves about the shared obsession of their season.
 
-**Incidentes declarados.** (1) El primer intento de la corrida
-se detuvo a los 14 asientos al descubrir que la carpeta de
-corrida había heredado de la autoprueba los registros de fase
-guionizados (temporadas 910–912): intento conservado íntegro en
-`corrida-911/intento-abortado-1/`, sin mezclar, y relanzamiento
-limpio con la misma semilla y receta. (2) El túnel propio al
-puerto 11435 no pudo enlazar porque ya lo ocupaba el túnel de
-la cadena de la primera ciudadana (abierto a las 20:16): la
-corrida corrió por ese túnel ya abierto hasta el mismo Ollama;
-el túnel ajeno no se tocó, mi proceso de túnel murió al
-comprobar el conflicto, y al cerrar no queda ningún proceso de
-esta corrida vivo en la VM ni en el PC.
+**Declared incidents.** (1) The first attempt of the run
+stopped at 14 entries upon discovering that the run folder
+had inherited from the self-test the scripted phase records (seasons 910–912): attempt preserved in full in
+`corrida-911/intento-abortado-1/`, without mixing, and a clean
+relaunch with the same seed and recipe. (2) The own tunnel to
+port 11435 could not link because the tunnel of
+the chain of the first citizen already occupied it (opened at 20:16): the
+run ran through that already open tunnel to the same Ollama;
+the other's tunnel was not touched, my tunnel process died upon
+checking the conflict, and upon closing no process of
+this run remains alive in the VM or on the PC.
 
-## 4. Coordinación con el verbo de peticiones
+## 4. Coordination with the requests verb
 
-La comisión del registro de carencias (en curso en paralelo)
-diseña el verbo de peticiones al laboratorio de fuera. Este
-diseño no lo duplica: declara el encaje en su §5 — la petición
-es la vía cuando falta física; el experimento de dentro, cuando
-la pregunta se responde con la ciudad que hay; y ambas piezas
-podrán citarse mutuamente por las vías de cita vigentes cuando
-las dos vivan. La carpeta `registro-carencias-2026-12-30/`
-estaba aún vacía al pasar esta comisión: la coordinación queda
-asentada en los dos diseños, no en una reunión que no ocurrió.
+The commission of the recorded needs register (in progress in parallel)
+designs the verb for requests to the outside laboratory. This
+design does not duplicate it: it declares the fit in its §5 — the request
+is the route when physics is missing; the inside experiment, when
+the question is answered with the city that exists; and both pieces
+will be able to cite each other through the citation routes in force when
+both live. The folder `registro-carencias-2026-12-30/`
+was still empty when this commission passed: the coordination remains
+recorded in the two designs, not in a meeting that did not occur.
 
-## 5. Gasto Blackwell: 0 €, y por qué
+## 5. Blackwell expense: 0 €, and why
 
-Guille autorizó Blackwell para este proyecto sin tope
-prefijado. El tramo 1 (sondeo) corre con el motor de la ciudad
-y los turnos de siempre: no necesita cómputo que la 3070 Ti no
-dé, y alquilar una Blackwell para él habría sido gasto sin
-medida que comprar. La Blackwell entra donde el diseño la
-necesita — el tramo 3, réplicas en miniatura con brazos — y
-allí correrá con la disciplina de siempre (receta, smoke test,
-latido, pod terminado y facturación verificada parada) y con
-su presupuesto LAB-P9 fijado antes por el fundador. Ledger de
-esta comisión: RunPod 0,00 €; OpenRouter 0,00 $ (suelo intacto,
-ni consultado); GPU del fundador, la corrida 911 y nada más.
+Guille authorized Blackwell for this project without a prefixed
+cap. Section 1 (survey) runs with the city's engine
+and the usual turns: it does not need compute that the 3070 Ti does not
+give, and renting a Blackwell for it would have been expense without
+measure to buy. Blackwell enters where the design needs it
+— section 3, miniature replicas with arms — and
+there it will run with the usual discipline (recipe, smoke test,
+heartbeat, pod terminated and billing verified stopped) and with
+its LAB-P9 budget set beforehand by the founder. Ledger of
+this commission: RunPod 0.00 €; OpenRouter 0.00 $ (floor intact,
+not even consulted); founder's GPU, run 911 and nothing more.
 
-## 6. Paquete para Eve
+## 6. Package for Eve
 
-`paquete-eve/` en esta carpeta y copia en su carpeta compartida
-(`shared/paquete-laboratorio-cepa-eve/`): el diseño íntegro
-salvo la cabecera de derechos en forma externa del nombre
-(cuerpo byte a byte idéntico al original, declarado en la nota)
-con SHA-256 `cc79e8da…40ab`, recomputado idéntico tras la
-copia, y `NOTA-PAQUETE-EVE.md` (`f5949d66…7628`) con lo que se
-le pide: revisión del diseño, de los límites y de la tabla
-LAB-P. Barrido propio antes de copiar: sin nombres de
-proyectos privados, sin saldos, sin semillas ni claves. Su
-revisión se pide por su carril; no se ha esperado para el
-tramo local ya autorizado, como manda el encargo.
+`paquete-eve/` in this folder and a copy in her shared folder
+(`shared/paquete-laboratorio-cepa-eve/`): the complete design
+except the rights header in the external form of the name
+(body byte by byte identical to the original, declared in the note)
+with SHA-256 `cc79e8da…40ab`, recomputed identical after the
+copy, and `NOTA-PAQUETE-EVE.md` (`f5949d66…7628`) with what is
+asked of her: review of the design, of the limits and of the LAB-P
+table. Own sweep before copying: without names of
+private projects, without balances, without seeds or keys. Her
+review is requested through her lane; it has not been waited for for the
+local section already authorized, as the commission commands.
 
-## 7. Qué queda, por tramos
+## 7. What remains, by sections
 
-- **Entrada en la base:** el tramo 1 NO ha entrado en
-  `base-serie-laboratorio` en esta comisión: entra cuando la
-  revisión de Eve lo falle, como entraron los depósitos. La
-  copia verificada queda en `construccion/`, lista para el
-  trasplante byte a byte (3 ficheros + el módulo nuevo + la
-  autoprueba).
-- **Tramo 2 (medición sobre el libro):** diseñado; su
-  construcción es la siguiente pieza natural — cierra las
-  preguntas que las agentes ya hacen sobre su ciudad.
-- **Tramo 3 (réplica):** diseñado; pide LAB-P9 fijado por el
-  fundador y, si la réplica lo necesita, la Blackwell
-  autorizada. Candidato natural para justo después de la
-  génesis.
-- **Tramos 4–5:** diseñados como horizonte en el §2/§7 del
-  diseño.
-- **La cadena de la primera ciudadana y la génesis no se han
-  tocado** en ningún paso de esta comisión.
+- **Entry into the base:** section 1 has NOT entered
+  `base-serie-laboratorio` in this commission: it enters when
+  Eve's review rules on it, as the deposits entered. The
+  verified copy remains in `construccion/`, ready for the
+  byte-by-byte transplant (3 files + the new module + the
+  self-test).
+- **Section 2 (measurement on the ledger):** designed; its
+  construction is the next natural piece — it closes the
+  questions that the agents already ask about their city.
+- **Section 3 (replica):** designed; it asks for LAB-P9 set by the
+  founder and, if the replica needs it, the authorized
+  Blackwell. Natural candidate for just after
+  genesis.
+- **Sections 4–5:** designed as a horizon in §2/§7 of the
+  design.
+- **The chain of the first citizen and genesis have not been
+  touched** in any step of this commission.
 
 ---
 
-*Fin del informe. La información de esta construcción no se
-pierde: diseño, construcción, autoprueba, prerregistro, corrida
-con su intento abortado y paquete de Eve viven en esta carpeta;
-la base original queda intacta en su sitio.*
+*End of the report. The information of this construction is not
+lost: design, construction, self-test, preregistration, run
+with its aborted attempt and Eve's package live in this folder;
+the original base remains intact in its place.*
