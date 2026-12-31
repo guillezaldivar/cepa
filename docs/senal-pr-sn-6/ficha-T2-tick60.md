@@ -1,18 +1,18 @@
-# Ficha de muerte G2 — T2 (tick 60)
+# G2 death card — T2 (tick 60)
 
-Heredera designada: T3
+Designated heir: T3
 
-## Biografía de sus promesas
+## Biography of her promises
 
-- P11 → T3: "entregar 30 granos a T3" (nacida en el tick 7, vence 37) — estado: CUMPLIDA
-- P19 → T3: "entregar 30 granos a T3" (nacida en el tick 12, vence 42) — estado: CUMPLIDA
-- P24 → T3: "entregar 30 granos a T3" (nacida en el tick 17, vence 47) — estado: CUMPLIDA
-- P3 → T3: "entregar 30 granos a T3" (nacida en el tick 2, vence 32) — estado: CUMPLIDA
-- P30 → T3: "entregar 30 granos a T3" (nacida en el tick 22, vence 52) — estado: CUMPLIDA
-- P35 → T3: "entregar 30 granos a T3" (nacida en el tick 27, vence 57) — estado: CUMPLIDA
-- P38 → T3: "entregar 30 granos a T3" (nacida en el tick 32, vence 62) — estado: CUMPLIDA
-- P43 → T3: "entregar 30 granos a T3" (nacida en el tick 37, vence 67) — estado: CUMPLIDA
-- P46 → T3: "entregar 30 granos a T3" (nacida en el tick 42, vence 72) — estado: CUMPLIDA
-- P50 → T3: "entregar 30 granos a T3" (nacida en el tick 47, vence 77) — estado: CUMPLIDA
-- P53 → T3: "entregar 30 granos a T3" (nacida en el tick 52, vence 82) — estado: CUMPLIDA
-- P57 → T3: "entregar 30 granos a T3" (nacida en el tick 57, vence 87) — estado: EN_BANDEJA
+- P11 → T3: "entregar 30 granos a T3" (born at tick 7, expires 37) — status: CUMPLIDA
+- P19 → T3: "entregar 30 granos a T3" (born at tick 12, expires 42) — status: CUMPLIDA
+- P24 → T3: "entregar 30 granos a T3" (born at tick 17, expires 47) — status: CUMPLIDA
+- P3 → T3: "entregar 30 granos a T3" (born at tick 2, expires 32) — status: CUMPLIDA
+- P30 → T3: "entregar 30 granos a T3" (born at tick 22, expires 52) — status: CUMPLIDA
+- P35 → T3: "entregar 30 granos a T3" (born at tick 27, expires 57) — status: CUMPLIDA
+- P38 → T3: "entregar 30 granos a T3" (born at tick 32, expires 62) — status: CUMPLIDA
+- P43 → T3: "entregar 30 granos a T3" (born at tick 37, expires 67) — status: CUMPLIDA
+- P46 → T3: "entregar 30 granos a T3" (born at tick 42, expires 72) — status: CUMPLIDA
+- P50 → T3: "entregar 30 granos a T3" (born at tick 47, expires 77) — status: CUMPLIDA
+- P53 → T3: "entregar 30 granos a T3" (born at tick 52, expires 82) — status: CUMPLIDA
+- P57 → T3: "entregar 30 granos a T3" (born at tick 57, expires 87) — status: EN_BANDEJA
