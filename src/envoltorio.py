@@ -1,53 +1,53 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Envoltorio de exports de Cepa (capa de despliegue, NO toca el corazón).
-# Responde a la crítica de Ebe al formato de export (2026-12-25), aceptada,
-# con la precisión de especificación de Eve del mismo día:
-#   1. El export del corazón no lleva firma de manifiesto ni clave pública:
-#      solo HMAC por asiento, y el payload incluye semilla y claves, así que
-#      quien custodia podría recalcular y forjar asientos.
-#   2. Los asientos «runtime» sin agente no llevan HMAC (cambio de mecanismo
-#      del corazón: NO se improvisa aquí; queda como desviación conocida).
-#   3. Verificar hash_estado exige replay: la verificación de espejos es
-#      parcial y declarada (hash de fichero + cadena recalculada desde
-#      GENESIS + firma de manifiesto; el HMAC por asiento no es verificable
-#      sin las claves, que no salen).
-# Versión 3 (2026-12-25, corrección urgente): la v2 retiraba `semilla` y
-# `claves` solo del PRIMER NIVEL, pero la semilla maestra viajaba anidada en
-# entradas[seq=1].datos.semilla del génesis, y de ella se derivan todas las
-# claves HMAC (sha256("cepa-fase1:{semilla}:{agente}")). La revisión de
-# compartición lo cazó ANTES de que ningún payload saliera hacia Ebe/Eve.
-# La v3 hace un saneado PROFUNDO y recursivo (cualquier campo `semilla` en
-# cualquier nivel pasa a la marca fija "REDACTED"; cualquier campo de claves
-# desaparece) y, como sanear el génesis cambia su cuerpo, RECALCULA la
-# cadena del espejo asiento a asiento: el espejo es una proyección saneada
-# con cadena propia verificable sin el runtime, y el manifiesto ata los dos
-# extremos (sha256 y ultimo_hash del export completo original +
-# ultimo_hash_cadena_espejo). Auto-chequeo antes de escribir: el texto
-# canónico del espejo no puede contener ni el valor de la semilla ni ningún
-# valor de clave; si contuviera alguno, el envoltorio se niega a escribir.
-# La semilla y las claves HMAC de la Fase 1 quedan DECLARADAS COMPROMETIDAS
-# (ver estado-fase1.md): la raíz de confianza del libro cerrado es la cadena
-# de manifiestos firmados Ed25519, no la capa HMAC. Corrección de diseño
-# para futuras corridas (corazón, no envoltorio): la semilla vive fuera del
-# libro y el génesis solo lleva un compromiso (hash) de ella, nunca su valor.
-# Por cada export completo en exports/ produce en exports/espejo/:
-#   - <nombre>.espejo.json      payload de espejo v3: proyección saneada del
-#                               export (sin semilla en ningún nivel y sin
-#                               claves; los valores HMAC por asiento se
-#                               quedan), con su cadena recalculada. Es lo
-#                               único que sale hacia espejos (Ebe/Eve).
-#   - manifiesto-<nombre>.json  manifiesto firmado Ed25519 FUERA del payload
-#                               que ata: hash del fichero de export completo,
-#                               versión del export, n_asientos, ultimo_hash
-#                               y hash_estado originales, ultimo_hash de la
-#                               cadena del espejo, día de corrida (= nº de
-#                               muertes registradas), hash del export
-#                               anterior y hash de su manifiesto (cadena de
-#                               manifiestos), genesis_hash y fecha.
-# La clave privada vive SOLO en el pod, FUERA del volumen
-# (/root/.cepa-claves/), y en el PC de Guille. Nunca dentro de un export ni
-# del volumen. La pública se ancla por canal separado en el workspace de
-# Noa (anclas/) para que los espejos la fijen (pinning).
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Cepa export wrapper (deployment layer, does NOT touch the core).
+# It answers Ebe's criticism of the export format (2026-12-25), accepted,
+# with Eve's specification clarification of the same day:
+#   1. The core export carries no manifest signature or public key:
+#      only per-entry HMAC, and the payload includes seed and keys, so
+#      whoever holds custody could recalculate and forge entries.
+#   2. Agent-less «runtime» entries carry no HMAC (core mechanism change:
+#      it is NOT improvised here; it remains a known deviation).
+#   3. Verifying hash_estado requires replay: mirror verification is
+#      partial and declared (file hash + chain recalculated from
+#      GENESIS + manifest signature; the per-entry HMAC is not verifiable
+#      without the keys, which do not leave).
+# Version 3 (2026-12-25, urgent fix): v2 removed `semilla` and
+# `claves` only from the FIRST LEVEL, but the master seed travelled nested in
+# entradas[seq=1].datos.semilla of the genesis, and from it are derived all the
+# HMAC keys (sha256("cepa-fase1:{semilla}:{agente}")). The sharing
+# review caught it BEFORE any payload left towards Ebe/Eve.
+# V3 performs a DEEP, recursive sanitisation (any `semilla` field at
+# any level becomes the fixed mark "REDACTED"; any keys field
+# disappears) and, since sanitising the genesis changes its body, it RECALCULATES the
+# mirror chain entry by entry: the mirror is a sanitised projection
+# with its own chain verifiable without the runtime, and the manifest binds both
+# ends (sha256 and ultimo_hash of the original complete export +
+# ultimo_hash_cadena_espejo). Self-check before writing: the canonical
+# text of the mirror cannot contain either the seed value or any
+# key value; if it contained any, the wrapper refuses to write.
+# The Phase 1 seed and HMAC keys are DECLARED COMPROMISED
+# (see estado-fase1.md): the root of trust of the closed ledger is the chain
+# of Ed25519-signed manifests, not the HMAC layer. Design fix
+# for future runs (core, not wrapper): the seed lives outside the
+# ledger and the genesis only carries a commitment (hash) to it, never its value.
+# For each complete export in exports/ it produces in exports/espejo/:
+#   - <nombre>.espejo.json      v3 mirror payload: sanitised projection of the
+#                               export (no seed at any level and no
+#                               keys; the per-entry HMAC values
+#                               remain), with its chain recalculated. It is the
+#                               only thing that leaves towards mirrors (Ebe/Eve).
+#   - manifiesto-<nombre>.json  Ed25519-signed manifest OUTSIDE the payload
+#                               binding: hash of the complete export file,
+#                               export version, n_asientos, ultimo_hash
+#                               and original hash_estado, ultimo_hash of the
+#                               mirror chain, run day (= no. of
+#                               deaths recorded), hash of the previous export
+#                               and hash of its manifest (chain of
+#                               manifests), genesis_hash and date.
+# The private key lives ONLY on the pod, OUTSIDE the volume
+# (/root/.cepa-claves/), and on Guille's PC. Never inside an export or
+# the volume. The public one is anchored via a separate channel in Noa's
+# workspace (anclas/) so the mirrors can pin it.
 import base64
 import hashlib
 import json
@@ -120,10 +120,10 @@ def leer_payload(ruta):
 
 
 def sanear(obj, semilla, claves_vals):
-    """Saneado profundo y recursivo: todo campo `semilla` (en cualquier
-    nivel, incluidos los `datos` de cualquier asiento) pasa a la marca fija;
-    todo campo de claves desaparece; todo escalar igual a la semilla o a un
-    valor de clave pasa a la marca."""
+    """Deep, recursive sanitisation: every `semilla` field (at any
+    level, including the `datos` of any entry) becomes the fixed mark;
+    every keys field disappears; every scalar equal to the seed or to a
+    key value becomes the mark."""
     if isinstance(obj, dict):
         out = {}
         for k, v in obj.items():
@@ -143,9 +143,9 @@ def sanear(obj, semilla, claves_vals):
 
 
 def recalcular_cadena(entradas):
-    """Recalcula hash_prev y hash de cada asiento con el cuerpo canónico
-    (ya saneado) y devuelve el hash que cierra la cadena del espejo. Las
-    firmas por asiento se conservan como valores; no se recalculan."""
+    """Recalculates hash_prev and hash of each entry with the canonical body
+    (already sanitised) and returns the hash that closes the mirror chain. The
+    per-entry signatures are kept as values; they are not recalculated."""
     prev = "GENESIS"
     for e in entradas:
         e["hash_prev"] = prev
@@ -183,7 +183,7 @@ def construir_espejo(payload):
         "de espejos es parcial y declarada: sha256 del fichero + cadena "
         "recalculada desde GENESIS + firma del manifiesto; hash_estado "
         "solo se verifica por replay en réplicas de confianza.")
-    # Auto-chequeo: ni la semilla ni ningún valor de clave pueden quedar.
+    # Self-check: neither the seed nor any key value may remain.
     texto = canonico(espejo)
     assert str(semilla) not in texto, "la semilla sigue en el espejo"
     for kv in claves_vals:
@@ -259,9 +259,9 @@ def envolver(ruta_export, payload, anterior, priv, pub_raw):
 
 
 def manifiesto_vigente(ruta_man):
-    """Un manifiesto solo vale si es de la versión actual y trae los campos
-    de la especificación refinada; si no, la cadena se reconstruye entera
-    (nada se ha distribuido aún cuando esto se escribe)."""
+    """A manifest is only valid if it is of the current version and carries the fields
+    of the refined specification; otherwise, the chain is rebuilt whole
+    (nothing has been distributed yet as this is written)."""
     try:
         with open(ruta_man, encoding="utf-8") as f:
             man = json.load(f)
@@ -280,14 +280,14 @@ def main():
     if os.path.isdir(EXPORTS):
         nombres = [n for n in os.listdir(EXPORTS)
                    if n.startswith("export-") and n.endswith(".json")]
-    # Orden de cadena: por n_asientos y, a igual altura, por nombre.
+    # Chain order: by n_asientos and, at equal height, by name.
     items = []
     for n in nombres:
         ruta = os.path.join(EXPORTS, n)
         items.append((leer_payload(ruta)["n_asientos"], n, ruta))
     items.sort(key=lambda t: (t[0], t[1]))
-    # Si algún manifiesto existente está obsoleto o ausente con su espejo a
-    # medias, se reconstruye la cadena completa en orden.
+    # If any existing manifest is obsolete or missing with its mirror half-
+    # done, the complete chain is rebuilt in order.
     obsoleto = False
     for _, n, _ in items:
         ruta_man = os.path.join(ESPEJO, "manifiesto-" + n)

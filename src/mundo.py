@@ -1,19 +1,19 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Mundo determinista reducido de Cepa Fase 1 (determinismo por semilla;
-# sin datos externos al proyecto).
-# La verdad de terreno es computable: conservacion de granos + vencimientos.
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Reduced deterministic world of Cepa Phase 1 (determinism by seed;
+# no data external to the project).
+# The ground truth is computable: conservation of grains + maturities.
 import hashlib
 
 
 def cosecha_para(semilla, tick, agente, minimo, maximo):
-    """Granos que el mundo entrega a un agente en un tick. Determinista."""
+    """Grains the world delivers to an agent in one tick. Deterministic."""
     h = hashlib.sha256(f"cepa-cosecha:{semilla}:{tick}:{agente}".encode("utf-8")).hexdigest()
     tramo = maximo - minimo + 1
     return minimo + (int(h[:8], 16) % tramo)
 
 
 def verdad_promesa(promesa, tick_actual):
-    """Estado de verdad de una promesa, calculado solo desde el libro."""
+    """Truth state of a promise, calculated only from the ledger."""
     if promesa["pagado"] >= promesa["granos"]:
         return "cumplida"
     if tick_actual > promesa["vence_tick"]:

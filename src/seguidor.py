@@ -1,26 +1,26 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Seguidor de Cepa en el PC de Guille (nodo seguidor permanente, Fase 1).
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Cepa follower on Guille's PC (permanent follower node, Phase 1).
 #
-# Qué hace, una vez por pasada (tarea programada, pythonw.exe, sin consolas):
-#   1. Busca el export firmado más reciente en la carpeta puente
-#      C:\Users\guill\cepa-replica\exports\ — ahí es donde traer-replica.sh
-#      (lado Noa) deposita los exports que salen del pod principal, traídos
-#      desde hidden_files/replica-remota/ del workspace de Noa.
-#   2. Lo verifica con el propio código del corazón (replica.importar:
-#      cadena íntegra asiento a asiento + hash de estado idéntico).
-#   3. Si verifica, pasa a ser el «último bueno»: el export se guarda en
-#      seguidor\exports\, su importación verificada en seguidor\importado\
-#      y el manifiesto en seguidor\manifiesto.json.
-#   4. Si no verifica, el export se aparta a seguidor\rechazados\ y queda
-#      anotado; el último bueno NO se toca.
-#   5. Cada pasada deja una línea en seguidor\seguidor.log con su resultado:
-#      ok / sin novedad / error de verificación.
+# What it does, once per pass (scheduled task, pythonw.exe, no consoles):
+#   1. It looks for the most recent signed export in the bridge folder
+#      C:\Users\guill\cepa-replica\exports\ — that is where traer-replica.sh
+#      (Noa side) deposits the exports coming out of the main pod, brought
+#      from hidden_files/replica-remota/ of Noa's workspace.
+#   2. It verifies it with the core's own code (replica.importar:
+#      intact chain entry by entry + identical state hash).
+#   3. If it verifies, it becomes the «last good one»: the export is saved in
+#      seguidor\exports\, its verified import in seguidor\importado\
+#      and the manifest in seguidor\manifiesto.json.
+#   4. If it does not verify, the export is set aside to seguidor\rechazados\ and is
+#      noted; the last good one is NOT touched.
+#   5. Each pass leaves a line in seguidor\seguidor.log with its result:
+#      ok / no news / verification error.
 #
-# Qué NO hace, por diseño (especificación en README-gemelo.md):
-#   - Nunca abre un libro: no crea datos\ ni corre ticks ni simulaciones.
-#   - Nunca promueve ni releva: el criterio mecánico de relevo está
-#     especificado en el runbook del gemelo, pero en esta fase el seguidor
-#     solo sincroniza y verifica; el relevo queda especificado, no armado.
+# What it does NOT do, by design (specification in README-gemelo.md):
+#   - It never opens a ledger: it creates no datos\ and runs no ticks or simulations.
+#   - It never promotes or takes over: the mechanical takeover criterion is
+#     specified in the twin's runbook, but in this phase the follower
+#     only syncs and verifies; the takeover remains specified, not armed.
 import hashlib
 import json
 import os
@@ -40,7 +40,7 @@ DIR_STAGING = os.path.join(DIR_SEG, "_staging")
 RUTA_LOG = os.path.join(DIR_SEG, "seguidor.log")
 RUTA_MANIFIESTO = os.path.join(DIR_SEG, "manifiesto.json")
 
-# Carpetas fuente de exports (puente pod -> workspace de Noa -> este PC).
+# Source folders for exports (bridge pod -> Noa's workspace -> this PC).
 FUENTES = [r"C:\Users\guill\cepa-replica\exports"]
 
 
@@ -104,9 +104,9 @@ def _pasada():
         _log(f"sin novedad: {nombre} ya es el último bueno verificado")
         return
 
-    # Verificación con el código del corazón, en una carpeta de staging
-    # dentro de seguidor\ (nunca datos\).
-    import replica  # noqa: E402  (del corazón, sin tocarlo)
+    # Verification with the core code, in a staging folder
+    # inside seguidor\ (never datos\).
+    import replica  # noqa: E402  (from the core, untouched)
 
     if os.path.isdir(DIR_STAGING):
         shutil.rmtree(DIR_STAGING)
@@ -129,8 +129,8 @@ def _pasada():
         _log(f"error de verificación: {nombre} sha256={sha[:16]}… {detalle}")
         return
 
-    # Aceptado: la importación verificada pasa a ser la persistente y el
-    # export entra en el historial de aceptados.
+    # Accepted: the verified import becomes the persistent one and the
+    # export enters the history of accepted ones.
     if os.path.isdir(DIR_IMPORTADO):
         shutil.rmtree(DIR_IMPORTADO)
     os.rename(DIR_STAGING, DIR_IMPORTADO)

@@ -1,21 +1,21 @@
-# © 2026 Guillermo Zaldívar Menéndez — Proyecto Cepa Pública. Todos los derechos reservados.
-# Libro mayor de obligaciones de Cepa — Fase 1 (prototipo cerrado).
-# Append-only JSONL con cadena de hashes SHA-256 y firma HMAC por agente.
-# El runtime es determinista sobre el flujo de actos: mismos actos => mismo libro.
-# Los modelos proponen actos; jamas escriben un saldo ni una regla.
-# v3: promesa-objeto con garantia en deposito derivada por replay (M1), asientos de
-# reconocimiento y bifurcacion (M2), genesis unico y acuniacion solo con causa de
-# formula (M3). La garantia bloqueada sale del saldo libre del deudor y vive en un
-# deposito adjunto a la promesa: se libera al titular si la promesa se cumple y se
-# ejecuta a favor del acreedor si vence incumplida, si se repudia o si se extingue.
+# © 2026 Guillermo Zaldívar Menéndez — Cepa Pública Project. All rights reserved.
+# Cepa ledger of obligations — Phase 1 (closed prototype).
+# Append-only JSONL with SHA-256 hash chain and per-agent HMAC signature.
+# The runtime is deterministic over the flow of acts: same acts => same ledger.
+# The models propose acts; they never write a balance or a rule.
+# v3: promise-object with guarantee in deposit derived by replay (M1), entries of
+# recognition and fork (M2), single genesis and minting only with a formula
+# cause (M3). The blocked guarantee comes out of the debtor's free balance and lives in a
+# deposit attached to the promise: it is released to the holder if the promise is fulfilled and
+# executed in favour of the creditor if it matures unfulfilled, is repudiated or is extinguished.
 import hashlib
 import hmac
 import json
 import os
 
-MARCA_TESTIMONIO = "testimonio"                    # declaracion de un agente
-MARCA_REGISTRO = "registro firmado"                # hecho verificado por el runtime
-MARCA_RECONSTRUCCION = "reconstrucción incierta"   # reconstruido, no verificado en origen
+MARCA_TESTIMONIO = "testimonio"                    # declaration by an agent
+MARCA_REGISTRO = "registro firmado"                # fact verified by the runtime
+MARCA_RECONSTRUCCION = "reconstrucción incierta"   # reconstructed, not verified at origin
 
 
 def _canonico(obj):
@@ -41,7 +41,7 @@ class LibroMayor:
         self._seq = len(self.entradas)
         self._ultimo_hash = self.entradas[-1]["hash"] if self.entradas else "GENESIS"
 
-    # ---------- claves y firma ----------
+    # ---------- keys and signature ----------
     def clave_de(self, agente):
         if agente not in self.claves:
             crudo = f"cepa-fase1:{self.semilla}:{agente}".encode("utf-8")
@@ -54,7 +54,7 @@ class LibroMayor:
         return hmac.new(bytes.fromhex(self.clave_de(agente)),
                         _canonico(cuerpo).encode("utf-8"), hashlib.sha256).hexdigest()
 
-    # ---------- reconocimiento (M2): desafio firmado con la clave del agente ----------
+    # ---------- recognition (M2): challenge signed with the agent's key ----------
     def firmar_desafio(self, agente, nonce):
         return hmac.new(bytes.fromhex(self.clave_de(agente)),
                         f"cepa-reconocimiento:{nonce}".encode("utf-8"),
@@ -67,13 +67,13 @@ class LibroMayor:
         seqs = [e["seq"] for e in self.entradas if e["agente"] == agente]
         return max(seqs) if seqs else None
 
-    # ---------- asiento ----------
+    # ---------- entry ----------
     def asentar(self, tipo, agente, linaje, marca, datos, tick):
-        # M3: genesis unico — el runtime rechaza un segundo genesis.
+        # M3: single genesis — the runtime rejects a second genesis.
         if tipo == "genesis" and any(e["tipo"] == "genesis" for e in self.entradas):
             raise ValueError("segundo_genesis_rechazado")
-        # M3/M5: acuniacion solo con causa de formula: la causa debe ser el seq de
-        # una muerte ya registrada. Sin causa valida, el asiento no existe.
+        # M3/M5: minting only with a formula cause: the cause must be the seq of
+        # an already recorded death. Without a valid cause, the entry does not exist.
         if tipo == "acuniacion_plaza":
             causa = (datos or {}).get("causa_muerte_seq")
             if not any(e["tipo"] == "muerte" and e["seq"] == causa for e in self.entradas):
@@ -117,14 +117,14 @@ class LibroMayor:
             prev = e["hash"]
         return True, f"cadena integra: {len(self.entradas)} asientos"
 
-    # ---------- estado derivado (replay determinista) ----------
+    # ---------- derived state (deterministic replay) ----------
     def estado(self, hasta_seq=None):
         agentes = {}      # id -> {linaje, tipo, vivo, rama_de, reconocimientos}
-        saldos = {}       # id -> granos libres (la garantia bloqueada NO esta aqui)
+        saldos = {}       # id -> free grains (the blocked guarantee is NOT here)
         promesas = {}     # id -> dict
-        garantias = {}    # id promesa -> {titular, bloqueada, ejecutada, liberada}
-        testamentos = {}  # id -> datos del ultimo testamento formal
-        testamentos_prosa = {}  # id -> datos del ultimo testamento en prosa
+        garantias = {}    # promise id -> {titular, bloqueada, ejecutada, liberada}
+        testamentos = {}  # id -> data of the last formal testament
+        testamentos_prosa = {}  # id -> data of the last prose testament
         orden_alta = []
         plazas = []
         genesis = None
@@ -214,7 +214,7 @@ class LibroMayor:
                     promesas[pid]["estado"] = "extinguida_sin_heredero"
                 for pid in d.get("promesas_extinguidas_por_tope", []):
                     promesas[pid]["estado"] = "extinguida_por_tope"
-        # reputacion derivada: contadores contra la verdad de terreno (nunca votos)
+        # derived reputation: counters against the ground truth (never votes)
         reputacion = {}
         for aid in agentes:
             reputacion[aid] = {"cumplidas": 0, "incumplidas": 0, "granos_pagados": 0,
