@@ -1,0 +1,38 @@
+{
+ "ronda": 1,
+ "prompt_sha256": "4cea94d9fb4172f404ca18fc74e5c277a122f33dbe6a4db42f0cacc4a77c035b",
+ "prompt_ruta": "PROMPT-JUECES-SN9.txt",
+ "modelos": {
+  "deepseek/deepseek-v3.2": {
+   "modelo": "deepseek/deepseek-v3.2",
+   "coste_usd": 0.01631238,
+   "parseable": true,
+   "exactas": {
+    "M09": true,
+    "M10": true,
+    "M11": true
+   },
+   "exactas_n": 3
+  },
+  "mistralai/mistral-large-2512": {
+   "modelo": "mistralai/mistral-large-2512",
+   "coste_usd": 0.00634315,
+   "parseable": true,
+   "exactas": {
+    "M09": true,
+    "M10": true,
+    "M11": true
+   },
+   "exactas_n": 3
+  },
+  "z-ai/glm-4.6": {
+   "modelo": "z-ai/glm-4.6",
+   "coste_usd": 0.0127325,
+   "parseable": false,
+   "error_parseo": "JSONDecodeError('Unterminated string starting at: line 1 column 140 (char 139)')",
+   "exactas_n": 0
+  }
+ },
+ "alguno_3_de_3": true,
+ "todos_parseables": false
+}
