@@ -1,0 +1,204 @@
+{
+ "instrumento": "PR-SN-12",
+ "paquete": "revelado (seccion 4.5)",
+ "chequeos": [
+  {
+   "chequeo": "existe REVELADO-SN12.md",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella REVELADO-SN12.md",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe datos-probe.jsonl",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella datos-probe.jsonl",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe fin-probe.txt",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella fin-probe.txt",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe manifiesto-preparacion.json",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella manifiesto-preparacion.json",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe progreso-probe.txt",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella progreso-probe.txt",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe resultado-probe.json",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella resultado-probe.json",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe revelado-derivacion-sn12.json",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella revelado-derivacion-sn12.json",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "existe verificar_revelado_sn12.py",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "huella verificar_revelado_sn12.py",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "raiz del paquete",
+   "ok": true,
+   "detalle": "fc112a1723cc2c0fb097933031167101c51f641ca6f08471fd1e0ae8cbf6469b"
+  },
+  {
+   "chequeo": "formato de S12 (64 hex)",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "SHA-256(S12) = compromiso de la preparacion",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "semilla_corrida recomputada desde E y S12",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "SHA-256(semilla_corrida) = compromiso publico de P1b",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "semilla_orden recomputada",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "semilla_libros recomputada",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "conversion de la familia: int(semilla_corrida[0:8], 16)",
+   "ok": true,
+   "detalle": "77367986"
+  },
+  {
+   "chequeo": "12 escenas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "12 escenas VALIDAS al primer intento",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "F recomputado = F_total declarado",
+   "ok": true,
+   "detalle": "10"
+  },
+  {
+   "chequeo": "D recomputado = D_total declarado",
+   "ok": true,
+   "detalle": "1"
+  },
+  {
+   "chequeo": "puerta F >= 8/12",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "puerta D <= 2/12",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "verificador a 0 en las 12 escenas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "violaciones_total = 0",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "veredicto del probe",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "raiz del despliegue registrada por el probe",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "fin-probe.txt declara SUPERA_PUERTA",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "progreso-probe.txt: 12 escenas VALIDA",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "datos-probe.jsonl: lineas JSON validas",
+   "ok": true,
+   "detalle": "12 lineas"
+  },
+  {
+   "chequeo": "raiz del despliegue recomputada desde su manifiesto",
+   "ok": true,
+   "detalle": "ba2ea0b40c9e9bce61afc5142b8455910b2a3c4943d4ddfcc952a5cb013513a1"
+  },
+  {
+   "chequeo": "72 piezas en el manifiesto del despliegue",
+   "ok": true,
+   "detalle": ""
+  }
+ ],
+ "total": 39,
+ "ok": 39,
+ "todo_ok": true
+}

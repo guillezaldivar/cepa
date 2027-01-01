@@ -1,0 +1,27 @@
+{
+ "instrumento": "PR-SN-12",
+ "paquete": "diseno (delta sobre SN-11 aprobado: unica pieza cambiada, la envolvente de cualificacion y su puerta 3.5.2)",
+ "fecha": "2027-01-01",
+ "hereda": {
+  "diseno_sn11_delta_e1e2_raiz": "f142e35890081d6f17eec1a49930d786ea0d7fd54f907e76053fab07f5ba7e4e",
+  "preparacion_sn11_base_raiz": "f5422d11081b273d21821db40f522df0a7fbfd915a543183b443b9e688e8d69e",
+  "delta_preparacion_sn11_raiz": "d77cf153912536a7f234e4dff6f43d3e2ec4fcff48b4b63e68801f313040d879",
+  "preparacion_sn11_enmendada_raiz": "5abcd7ecd064b2e5cb8e7fd15e1b859ca76072a57514ec1c3e9c770f8527f1a4"
+ },
+ "piezas": {
+  "DISENO-DELTA-SN12.md": "5b42f6108fde8d32fac33d94f47054e6f8a83aa143eb26c6af0114a9c2e6dc4d",
+  "PRERREGISTRO-SN12.md": "9005b14c5970d880f1870df60641dc6ea442b0e0972c75e41e425b474f881cb4",
+  "RESULTADOS-ARITMETICA-ENVOLVENTE-SN12.json": "89b7f03949ec043fcd7003bffae3713b5f5c754543c93e48c8ef071ca417aa34",
+  "RESULTADOS-BATERIA-ENTROPIA-SN12.json": "7df6c85b93790625bb0e0457591b647a43429cfc37455c7383c2e1513a1ac1e5",
+  "aritmetica_envolvente_sn12.py": "984c4bbe3be8911995c6d7541a39213d7892b1fc6eb5df3cc0a8a9ef72c9c829",
+  "bateria_entropia_sn12.py": "b2074c79a053cf0eece0c1c0e554d75367b603920f142358436e98238da8dd04",
+  "entropia_sn12.py": "9937449384aefda85ba9b198c346489444ef061e537f8232a0e443928997aa21"
+ },
+ "raiz": "d2168d3743672eee3e8f2359672c95d52829cfa0b6fe5c689cefa5c0001c9ffb",
+ "fuera_de_la_raiz": [
+  "CARTA-PARA-EVE-SN12.md",
+  "MANIFIESTO-SN12-DISENO.json"
+ ],
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (la carta y el manifiesto no se incluyen).",
+ "gasto_usd": 0
+}

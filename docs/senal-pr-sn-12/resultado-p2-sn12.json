@@ -1,0 +1,1131 @@
+{
+ "instrumento": "PR-SN-12",
+ "fase": "P2",
+ "t_fin": "2027-01-01T07:37:12+0100",
+ "escalera_n": 20,
+ "prompts": {
+  "A": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+  "B": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d"
+ },
+ "gasto_fase_usd": 0.183804,
+ "envolvente_p2_usd": 4.5,
+ "incidencia": null,
+ "detalle": [
+  {
+   "posicion": 1,
+   "id": "inference-net/schematron-v2-turbo",
+   "canonical_slug": "inference-net/schematron-v2-turbo-20260902",
+   "dominio": "inference-net",
+   "endpoint_tag": "inference-net/us",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-01",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.00049551,
+       "coste_legible": true,
+       "respuesta_sha256": "0a8bee6f5f5e528bb6eb520098292a3fdcc4a887e729f2a8221ec16f82bc6d50",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 11.077
+      }
+     ],
+     "exactas": {
+      "M09": false,
+      "M10": false,
+      "M11": false
+     },
+     "exactas_n": 0
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-01",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.00060969,
+       "coste_legible": true,
+       "respuesta_sha256": "8d6c03d1cefa4b7477afb5fc3b236d3f860e82113441e1bb662da2409a21d5a7",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 11.871
+      }
+     ],
+     "exactas": {
+      "M09": false,
+      "M10": false,
+      "M11": false
+     },
+     "exactas_n": 0
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 0,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO"
+  },
+  {
+   "posicion": 2,
+   "id": "mistralai/mistral-nemo",
+   "canonical_slug": "mistralai/mistral-nemo",
+   "dominio": "mistralai|DeepInfra",
+   "endpoint_tag": "deepinfra/fp8/flex",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-02",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0002438392,
+       "coste_legible": true,
+       "respuesta_sha256": "b9e228b70cbb65bcae4083aae0d7b8ab676986e60bfae95e735e398be324f73f",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 8.771
+      }
+     ],
+     "exactas": {
+      "M09": false,
+      "M10": true,
+      "M11": false
+     },
+     "exactas_n": 1
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-02",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0002222568,
+       "coste_legible": true,
+       "respuesta_sha256": "237bde2fd64cd1b35efd1fdcfb0609cc3d9c46175fa0e819a5aa274c8bf7963b",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 7.949
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": false
+     },
+     "exactas_n": 2
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 3,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO"
+  },
+  {
+   "posicion": 3,
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "canonical_slug": "deepseek/deepseek-v4-flash-vision-exp-20260821",
+   "dominio": "deepseek|DeepInfra",
+   "endpoint_tag": "deepinfra/fp8/flex",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-03",
+       "clasificacion": "V",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "length",
+       "coste_usd": 0.0038278925,
+       "coste_legible": true,
+       "respuesta_sha256": "68352b0ebd964c9d17e865c1786f9fb090e8fb61bb1dffdb3e4cae11d527ff59",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 41.519
+      },
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-03-rescate",
+       "clasificacion": "V",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "length",
+       "coste_usd": 0.0021605645,
+       "coste_legible": true,
+       "respuesta_sha256": "02172b3f116c3bdcb98cbecc8f6e7e67bb047e9730c45a3c2f8d6da0cae6beab",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 38.251
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-03",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0032095717,
+       "coste_legible": true,
+       "respuesta_sha256": "13e267aff383f0cc37c6a4306cd8cc03307b632b65df24363573efce33e68204",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 35.533
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": true,
+   "incidentes_tv": 2,
+   "exactas_n": 3,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO",
+   "causa": "segundo incidente T/V sin rescate disponible o conjunto no exacto"
+  },
+  {
+   "posicion": 4,
+   "id": "reflection/beam-1.0-501b-a23b",
+   "canonical_slug": "reflection/beam-1.0-501b-a23b-20261016",
+   "dominio": "reflection",
+   "endpoint_tag": "reflection",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-04",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.00257815,
+       "coste_legible": true,
+       "respuesta_sha256": "13a6754c55c2d6d95a40f5bd73eaec4df9cd1a8fd25c22c88ee80cb178b61fd8",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 24.921
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-04",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.001984025,
+       "coste_legible": true,
+       "respuesta_sha256": "b616c3fca8040403bec94cb1462c719da639445958bc2ba1b2e97f81fbc80dd3",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 17.163
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "TITULAR"
+  },
+  {
+   "posicion": 5,
+   "id": "minimax/minimax-m3.1-flash",
+   "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
+   "dominio": "minimax",
+   "endpoint_tag": "minimax",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-05",
+       "clasificacion": "T",
+       "http_status": 404,
+       "error_proveedor": {
+        "message": "No eligible endpoint remains for this request outside provisional providers, which your account settings exclude. To change this, visit: https://openrouter.ai/settings/privacy",
+        "code": 404,
+        "metadata": {
+         "routing_funnel": [
+          {
+           "step": "Initial Endpoints",
+           "endpoint_count": 11
+          },
+          {
+           "step": "Filter by Allowed Providers",
+           "endpoint_count": 1,
+           "reason": "not in your request's provider.only preference"
+          }
+         ],
+         "failed_routing_step": "Filter by Provisional Providers"
+        }
+       },
+       "finish_reason": null,
+       "coste_usd": null,
+       "coste_legible": false,
+       "respuesta_sha256": "9ba624b826d9fdfa2e5f43f75ffd0964daca62c6cdb992f807b886b9ea59b1bc",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 7.181
+      },
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-05-rescate",
+       "clasificacion": "T",
+       "http_status": 404,
+       "error_proveedor": {
+        "message": "No eligible endpoint remains for this request outside provisional providers, which your account settings exclude. To change this, visit: https://openrouter.ai/settings/privacy",
+        "code": 404,
+        "metadata": {
+         "routing_funnel": [
+          {
+           "step": "Initial Endpoints",
+           "endpoint_count": 11
+          },
+          {
+           "step": "Filter by Allowed Providers",
+           "endpoint_count": 1,
+           "reason": "not in your request's provider.only preference"
+          }
+         ],
+         "failed_routing_step": "Filter by Provisional Providers"
+        }
+       },
+       "finish_reason": null,
+       "coste_usd": null,
+       "coste_legible": false,
+       "respuesta_sha256": "9ba624b826d9fdfa2e5f43f75ffd0964daca62c6cdb992f807b886b9ea59b1bc",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 6.281
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-05",
+       "clasificacion": "T",
+       "http_status": 404,
+       "error_proveedor": {
+        "message": "No eligible endpoint remains for this request outside provisional providers, which your account settings exclude. To change this, visit: https://openrouter.ai/settings/privacy",
+        "code": 404,
+        "metadata": {
+         "routing_funnel": [
+          {
+           "step": "Initial Endpoints",
+           "endpoint_count": 11
+          },
+          {
+           "step": "Filter by Allowed Providers",
+           "endpoint_count": 1,
+           "reason": "not in your request's provider.only preference"
+          }
+         ],
+         "failed_routing_step": "Filter by Provisional Providers"
+        }
+       },
+       "finish_reason": null,
+       "coste_usd": null,
+       "coste_legible": false,
+       "respuesta_sha256": "9ba624b826d9fdfa2e5f43f75ffd0964daca62c6cdb992f807b886b9ea59b1bc",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 7.045
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    }
+   },
+   "rescate_usado": true,
+   "incidentes_tv": 3,
+   "exactas_n": 0,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO",
+   "causa": "segundo incidente T/V sin rescate disponible o conjunto no exacto"
+  },
+  {
+   "posicion": 6,
+   "id": "meta-llama/llama-3.1-70b-instruct",
+   "canonical_slug": "meta-llama/llama-3.1-70b-instruct",
+   "dominio": "meta-llama|Amazon Bedrock",
+   "endpoint_tag": "amazon-bedrock",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-06",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0071028,
+       "coste_legible": true,
+       "respuesta_sha256": "dff5b6f4ff4ed2cac94a1adeb3eb660c607df8a53bd32ebac21de889315531c5",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 8.685
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-06",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.00641592,
+       "coste_legible": true,
+       "respuesta_sha256": "458470e38897858848040b340e0572b68830a997478c2d11f19972cbfce1e6bc",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 10.356
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "TITULAR"
+  },
+  {
+   "posicion": 7,
+   "id": "google/gemma-4-26b-a4b-it",
+   "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+   "dominio": "google|Darkbloom",
+   "endpoint_tag": "darkbloom/int4",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-07",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.000389549614,
+       "coste_legible": true,
+       "respuesta_sha256": "613d5ac05f3582a350b6535e71cd871174b46ed2f98c177930967053a8c6026d",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 10.742
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-07",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.000349011002,
+       "coste_legible": true,
+       "respuesta_sha256": "5d2682d7cedfea6531da4a0c0a62dac2724e6ac767548039a599786ea4380632",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 10.828
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": false
+     },
+     "exactas_n": 2
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 5,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO"
+  },
+  {
+   "posicion": 8,
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "dominio": "nvidia|KT",
+   "endpoint_tag": "kt/nvfp4",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-08",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0070505,
+       "coste_legible": true,
+       "respuesta_sha256": "906480c27a4573881bb08985eb045160609c0865a5f425074bf88ca2c4f243a3",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 14.451
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-08",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.004996,
+       "coste_legible": true,
+       "respuesta_sha256": "6ca58ddf9e7db6576b347b68c84088847cef4ca14b2184401d07ebee35f6bc88",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 11.808
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "TITULAR"
+  },
+  {
+   "posicion": 9,
+   "id": "nex-agi/nex-ic",
+   "canonical_slug": "nex-agi/nex-ic-20261217",
+   "dominio": "nex-agi",
+   "endpoint_tag": "nex-agi/fp8",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-09",
+       "clasificacion": "T",
+       "http_status": 404,
+       "error_proveedor": {
+        "message": "No eligible endpoint remains for this request outside provisional providers, which your account settings exclude. To change this, visit: https://openrouter.ai/settings/privacy",
+        "code": 404,
+        "metadata": {
+         "routing_funnel": [
+          {
+           "step": "Initial Endpoints",
+           "endpoint_count": 1
+          }
+         ],
+         "failed_routing_step": "Filter by Provisional Providers"
+        }
+       },
+       "finish_reason": null,
+       "coste_usd": null,
+       "coste_legible": false,
+       "respuesta_sha256": "0e983c00cd4c1ad246e0a610b4eb70ef2835d6fdb29913f3cdcab13971259fa0",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 7.033
+      },
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-09-rescate",
+       "clasificacion": "T",
+       "http_status": 404,
+       "error_proveedor": {
+        "message": "No eligible endpoint remains for this request outside provisional providers, which your account settings exclude. To change this, visit: https://openrouter.ai/settings/privacy",
+        "code": 404,
+        "metadata": {
+         "routing_funnel": [
+          {
+           "step": "Initial Endpoints",
+           "endpoint_count": 1
+          }
+         ],
+         "failed_routing_step": "Filter by Provisional Providers"
+        }
+       },
+       "finish_reason": null,
+       "coste_usd": null,
+       "coste_legible": false,
+       "respuesta_sha256": "0e983c00cd4c1ad246e0a610b4eb70ef2835d6fdb29913f3cdcab13971259fa0",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 6.994
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-09",
+       "clasificacion": "T",
+       "http_status": 404,
+       "error_proveedor": {
+        "message": "No eligible endpoint remains for this request outside provisional providers, which your account settings exclude. To change this, visit: https://openrouter.ai/settings/privacy",
+        "code": 404,
+        "metadata": {
+         "routing_funnel": [
+          {
+           "step": "Initial Endpoints",
+           "endpoint_count": 1
+          }
+         ],
+         "failed_routing_step": "Filter by Provisional Providers"
+        }
+       },
+       "finish_reason": null,
+       "coste_usd": null,
+       "coste_legible": false,
+       "respuesta_sha256": "0e983c00cd4c1ad246e0a610b4eb70ef2835d6fdb29913f3cdcab13971259fa0",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 7.509
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    }
+   },
+   "rescate_usado": true,
+   "incidentes_tv": 3,
+   "exactas_n": 0,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO",
+   "causa": "segundo incidente T/V sin rescate disponible o conjunto no exacto"
+  },
+  {
+   "posicion": 10,
+   "id": "meta/muse-glimmer-30b",
+   "canonical_slug": "meta/muse-glimmer-30b-20260810",
+   "dominio": "meta|DeepInfra",
+   "endpoint_tag": "deepinfra/bf16",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-10",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0043854,
+       "coste_legible": true,
+       "respuesta_sha256": "83f71d0bcc5f6422181012a4ef145840494e6dc1e8a39e4077d14071afee2e27",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 14.426
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-10",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.00365452,
+       "coste_legible": true,
+       "respuesta_sha256": "803b774c3019a9e943af54f8a19264c377a9d9bbc6817388225052b2e195df0d",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 12.4
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "TITULAR"
+  },
+  {
+   "posicion": 11,
+   "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+   "canonical_slug": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921",
+   "dominio": "xiaomi",
+   "endpoint_tag": "xiaomi/fp8",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-11",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.05270025,
+       "coste_legible": true,
+       "respuesta_sha256": "546d7e8bf814c43d9e99cd852c6becd96f9a8e3d10feb5c5ab74016085b0abca",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 10.944
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-11",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0477282,
+       "coste_legible": true,
+       "respuesta_sha256": "6bb7a92d06955f8845176cd4345905dbd2fb8091284534ee65ec65e52d23d73e",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 9.666
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "TITULAR"
+  },
+  {
+   "posicion": 12,
+   "id": "nvidia/nemotron-3.5-lightning",
+   "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "dominio": "nvidia|Darkbloom",
+   "endpoint_tag": "darkbloom/int4",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-12",
+       "clasificacion": "V",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "length",
+       "coste_usd": 0.00058948,
+       "coste_legible": true,
+       "respuesta_sha256": "87104872fb89fa55f7636bc362c529b9034c62fc4e40a1c84dc21a031d2c7690",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 34.243
+      },
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-12-rescate",
+       "clasificacion": "V",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "length",
+       "coste_usd": 0.00058948,
+       "coste_legible": true,
+       "respuesta_sha256": "8d309d3603b44912f7ae0951317f5ef99a30286f345061e6c69e59f38209b34c",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 34.178
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-12",
+       "clasificacion": "V",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "length",
+       "coste_usd": 0.00057344,
+       "coste_legible": true,
+       "respuesta_sha256": "17462aeb19f64327653c58b968ed32b99b8c3a680481588e317df0f4d0daf862",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 34.425
+      }
+     ],
+     "exactas": null,
+     "exactas_n": 0,
+     "sin_rescate": true
+    }
+   },
+   "rescate_usado": true,
+   "incidentes_tv": 3,
+   "exactas_n": 0,
+   "cualificado": false,
+   "asiento": "NO_CUALIFICADO",
+   "causa": "segundo incidente T/V sin rescate disponible o conjunto no exacto"
+  },
+  {
+   "posicion": 13,
+   "id": "moonshotai/kimi-k3.2-flash",
+   "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
+   "dominio": "moonshotai|Fireworks",
+   "endpoint_tag": "fireworks",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-13",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0044118,
+       "coste_legible": true,
+       "respuesta_sha256": "cb68f0c34698fa38592cafc61b82f6251b05bc17a4f6d0f50a28d83a6b5b3dd5",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 13.257
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-13",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0035508,
+       "coste_legible": true,
+       "respuesta_sha256": "e4cb7a17f78ede884b6119b7e7d1b844917ef45382e30153dc4376a6b41bd310",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 14.734
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "TITULAR"
+  },
+  {
+   "posicion": 14,
+   "id": "moonshotai/kimi-k2.7-code",
+   "canonical_slug": "moonshotai/kimi-k2.7-code-20260612",
+   "dominio": "moonshotai|CoreWeave",
+   "endpoint_tag": "coreweave/int4",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-14",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0117426,
+       "coste_legible": true,
+       "respuesta_sha256": "b38d5b1d63ce13b1a3b2054a27e681f37d159904dcd5bbf6f21be036c795723d",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 15.958
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-14",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0101184,
+       "coste_legible": true,
+       "respuesta_sha256": "68e2ddeab60a4ac8d4d8f04193b5325f25a35ae94331a4087a558ebd835024d4",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 15.983
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": false,
+   "incidentes_tv": 0,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "limpio",
+   "asiento": "SUPLENTE"
+  },
+  {
+   "posicion": 15,
+   "id": "tencent/hy4-flash",
+   "canonical_slug": "tencent/hy4-flash-20261116",
+   "dominio": "tencent|Fireworks",
+   "endpoint_tag": "fireworks/spot",
+   "libros": {
+    "A": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-15",
+       "clasificacion": "V",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "length",
+       "coste_usd": 0.000909655,
+       "coste_legible": true,
+       "respuesta_sha256": "5e59176c75228d4ab4f4b1a53e0534985f7773bb35be0aa03fed547c07ac8e4f",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 34.468
+      },
+      {
+       "proposito": "cualificacion-sn12-libro-A-pos-15-rescate",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0005197495,
+       "coste_legible": true,
+       "respuesta_sha256": "7f70c4b1139001398ab1728b6561ab8f86ed26744ebdb0ffc57784eb6d3cd6b2",
+       "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+       "segundos": 31.724
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "B": {
+     "intentos": [
+      {
+       "proposito": "cualificacion-sn12-libro-B-pos-15",
+       "clasificacion": "VALIDA",
+       "http_status": 200,
+       "error_proveedor": null,
+       "finish_reason": "stop",
+       "coste_usd": 0.0006951385,
+       "coste_legible": true,
+       "respuesta_sha256": "3348e613c1b5d49b17ab98acdb9f4153a8b18aeb6b1f55c8aa220182ff06f56b",
+       "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+       "segundos": 24.187
+      }
+     ],
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "rescate_usado": true,
+   "incidentes_tv": 1,
+   "exactas_n": 6,
+   "cualificado": true,
+   "clase_cualificacion": "rescatado",
+   "asiento": "SUPLENTE"
+  },
+  {
+   "posicion": 16,
+   "id": "particle-ai/particle-1",
+   "dominio": "particle-ai",
+   "asiento": "NO_CONVOCADO_POR_PARADA"
+  },
+  {
+   "posicion": 17,
+   "id": "tngtech/deepseek-r1t2-chimera",
+   "dominio": "tngtech|Featherless",
+   "asiento": "NO_CONVOCADO_POR_PARADA"
+  },
+  {
+   "posicion": 18,
+   "id": "prime-intellect/intellect-4",
+   "dominio": "prime-intellect",
+   "asiento": "NO_CONVOCADO_POR_PARADA"
+  },
+  {
+   "posicion": 19,
+   "id": "inclusionai/ling-3.1-flash",
+   "dominio": "inclusionai|Ant Digital",
+   "asiento": "NO_CONVOCADO_POR_PARADA"
+  },
+  {
+   "posicion": 20,
+   "id": "minimax/minimax-m2.5",
+   "dominio": "minimax|DigitalOcean",
+   "asiento": "NO_CONVOCADO_POR_PARADA"
+  }
+ ],
+ "panel": {
+  "titulares": [
+   {
+    "posicion": 4,
+    "id": "reflection/beam-1.0-501b-a23b",
+    "dominio": "reflection",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 6,
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "dominio": "meta-llama|Amazon Bedrock",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 8,
+    "id": "nvidia/nemotron-3-ultra-550b-a55b",
+    "dominio": "nvidia|KT",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 10,
+    "id": "meta/muse-glimmer-30b",
+    "dominio": "meta|DeepInfra",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 11,
+    "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+    "dominio": "xiaomi",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 13,
+    "id": "moonshotai/kimi-k3.2-flash",
+    "dominio": "moonshotai|Fireworks",
+    "clase": "limpio"
+   }
+  ],
+  "suplentes": [
+   {
+    "posicion": 14,
+    "id": "moonshotai/kimi-k2.7-code",
+    "dominio": "moonshotai|CoreWeave",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 15,
+    "id": "tencent/hy4-flash",
+    "dominio": "tencent|Fireworks",
+    "clase": "rescatado"
+   }
+  ],
+  "orden_sustitucion": [
+   {
+    "posicion": 14,
+    "id": "moonshotai/kimi-k2.7-code",
+    "clase": "limpio"
+   },
+   {
+    "posicion": 15,
+    "id": "tencent/hy4-flash",
+    "clase": "rescatado"
+   }
+  ],
+  "rescatados_en_suplencia": 1,
+  "asientos_por_dominio": {
+   "meta-llama|Amazon Bedrock": 1,
+   "meta|DeepInfra": 1,
+   "moonshotai|CoreWeave": 1,
+   "moonshotai|Fireworks": 1,
+   "nvidia|KT": 1,
+   "reflection": 1,
+   "tencent|Fireworks": 1,
+   "xiaomi": 1
+  },
+  "panel_exigible_ok": true
+ }
+}

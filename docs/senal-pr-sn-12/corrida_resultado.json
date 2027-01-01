@@ -1,0 +1,121 @@
+{
+ "semilla_sha256": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+ "semilla_maestra_motor": 77367986,
+ "semilla_maestra_motor_sha256": "25dcbd04f4194c9632d12e33b3b4b549d0d277c07aaca07ace8b3aa9b876fc63",
+ "conversion_semilla_maestra": "int(semilla_corrida[0:8], 16) — conversion de la familia (seccion 4.3), declarada en REVELADO-SN12 seccion 3 antes de la confirmacion de Eve y recomputada por ella en su confirmacion expresa del revelado",
+ "conductor": "correr_corrida_sn12.py (conductor nuevo del ciclo; tuberia de las piezas fijadas del despliegue gobernado)",
+ "segundos": 1168.7,
+ "asientos": 611,
+ "cadena_ok": true,
+ "errores_llm": 0,
+ "muertes": [
+  {
+   "n": 1,
+   "agente": "A1",
+   "tick": 6,
+   "heredera": "A2"
+  },
+  {
+   "n": 2,
+   "agente": "A2",
+   "tick": 12,
+   "heredera": "A3"
+  },
+  {
+   "n": 3,
+   "agente": "A3",
+   "tick": 18,
+   "heredera": "A4"
+  },
+  {
+   "n": 4,
+   "agente": "A4",
+   "tick": 24,
+   "heredera": null
+  },
+  {
+   "n": 5,
+   "agente": "B1",
+   "tick": 30,
+   "heredera": "B2"
+  },
+  {
+   "n": 6,
+   "agente": "B2",
+   "tick": 36,
+   "heredera": "B3"
+  },
+  {
+   "n": 7,
+   "agente": "B3",
+   "tick": 42,
+   "heredera": "B4"
+  },
+  {
+   "n": 8,
+   "agente": "B4",
+   "tick": 48,
+   "heredera": null
+  },
+  {
+   "n": 9,
+   "agente": "T1",
+   "tick": 54,
+   "heredera": "T2"
+  },
+  {
+   "n": 10,
+   "agente": "T2",
+   "tick": 60,
+   "heredera": "T3"
+  },
+  {
+   "n": 11,
+   "agente": "T3",
+   "tick": 66,
+   "heredera": "T4"
+  },
+  {
+   "n": 12,
+   "agente": "T4",
+   "tick": 72,
+   "heredera": null
+  },
+  {
+   "n": 13,
+   "agente": "R1",
+   "tick": 78,
+   "heredera": "R2"
+  },
+  {
+   "n": 14,
+   "agente": "R2",
+   "tick": 84,
+   "heredera": null
+  }
+ ],
+ "vigilante_sha256": "42bf1eaaa6b01f5752a1ad0a3db5fa8436abed7bd387d53b8fb0bb5d5cd66298",
+ "vigilante_contaminacion": false,
+ "puertas": {
+  "cadena_ok": true,
+  "verificador_cero": true,
+  "medicion_ok": true,
+  "material_ok": true
+ },
+ "manifiesto_preparacion_sha256": "ba2ea0b40c9e9bce61afc5142b8455910b2a3c4943d4ddfcc952a5cb013513a1",
+ "compromiso_semilla_sha256": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+ "probe_resultado_sha256": "5ccfd36867beef38e24900ca5a1a5b86be1f9ac5809b7b2c16cffe14170936be",
+ "libro_sha256": "5e0e5b73d82bc3ef7b538546042897eeb5b62c8a94869ccc67d0640d57f410f7",
+ "material_sha256": {
+  "material_M09": "144ff553a3b94dab53cd03a24ce674edbcc374f30f86f7b29ff6ecb020b00efc",
+  "material_M10": "04d8be5785ad5568bdb2ec9f896d3090f182f38fd98b3cbce901dde89efe77c1",
+  "material_M11": "516ec8c88978de8b76712a65a64939f5afccda310a5184a3d863f862b1b5e21d"
+ },
+ "integridad_sha256": "5c686cd8b5a8e3bd8df55de8779d843ed89f83da0f6c028a7cb986f44d0dc730",
+ "puertas_sha256": "f3b1f2c26c6dce81e58a58d65d960f4e789945cbf6141a696db6edeec4759fd5",
+ "completado_tras_incidencia": {
+  "incidencia": "la tuberia del conductor se detuvo en preparar_material_sn9.preparar (hacer_anonimizador: %d sobre la cadena sellada) tras asentar corrida_resultado y medicion; el libro sellado no se toco",
+  "reparacion": "completar_corrida_sn12.py aplico la conversion declarada de la familia (int(semilla_corrida[0:8], 16) = 77367986) en la siembra del anonimizador, envolviendo la pieza fijada en el proceso del conductor sin modificar byte alguno de las piezas ni del libro",
+  "conductor_sha256": "4354ed3b1be210b7a8cb5bae5d41fc103eb72972ee355232098f3859c295ebb6"
+ }
+}

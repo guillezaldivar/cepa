@@ -1,0 +1,13 @@
+{
+ "titulares_lanzados": [
+  "reflection/beam-1.0-501b-a23b",
+  "meta-llama/llama-3.1-70b-instruct",
+  "nvidia/nemotron-3-ultra-550b-a55b",
+  "meta/muse-glimmer-30b",
+  "xiaomi/mimo-v2.6-pro-ultraspeed",
+  "moonshotai/kimi-k3.2-flash"
+ ],
+ "gasto_juicio_usd": 0.069156981,
+ "completo": true,
+ "prompt_sha256": "beadb553148f84155893c4632d385d1c8b8abaad61a0d27c92f915979ba6b51e"
+}

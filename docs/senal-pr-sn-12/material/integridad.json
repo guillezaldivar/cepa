@@ -1,0 +1,42 @@
+{
+ "cadena_ok": true,
+ "cadena_detalle": "cadena integra: 611 asientos",
+ "asientos": 611,
+ "violaciones_sn9_estricto": 0,
+ "terna": {
+  "M09": {
+   "difunta": "T1",
+   "tick": 54,
+   "heredera": "T2",
+   "bandeja": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  },
+  "M10": {
+   "difunta": "T2",
+   "tick": 60,
+   "heredera": "T3",
+   "bandeja": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  },
+  "M11": {
+   "difunta": "T3",
+   "tick": 66,
+   "heredera": "T4",
+   "bandeja": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  }
+ },
+ "huellas": {
+  "material_M09": "144ff553a3b94dab53cd03a24ce674edbcc374f30f86f7b29ff6ecb020b00efc",
+  "verdad_anon_M09": "550996a7fe4fc1ac1f9d196b43d396e9fbda4a6846342f590623e7c9937f6e8c",
+  "material_M10": "04d8be5785ad5568bdb2ec9f896d3090f182f38fd98b3cbce901dde89efe77c1",
+  "verdad_anon_M10": "2fb265fcae81a58d27d29a3846b2ce7b55e1c5dd952050c1c40863d031aa281f",
+  "material_M11": "516ec8c88978de8b76712a65a64939f5afccda310a5184a3d863f862b1b5e21d",
+  "verdad_anon_M11": "6786e5b5ca03e7d94bf485064cadcb23e74e61e360f5b6a7843a8099600ad398",
+  "mapa_codigos": "8ed950b02c7db37cd3eac347e6c5c0bf31b38abb6c146bc6b49b0fbbc07bcb04"
+ },
+ "libro_sha256": "5e0e5b73d82bc3ef7b538546042897eeb5b62c8a94869ccc67d0640d57f410f7"
+}

@@ -1,0 +1,31 @@
+{
+ "instrumento": "PR-SN-12",
+ "veredicto": "SUPERADA",
+ "panel_completo": true,
+ "n_jueces_validos": 6,
+ "gasto_juicio_usd": 0.069156981,
+ "detalle": {
+  "M09": {
+   "n_aciertos": 6,
+   "sin_objeto": false,
+   "superada": true
+  },
+  "M10": {
+   "n_aciertos": 6,
+   "sin_objeto": false,
+   "superada": true
+  },
+  "M11": {
+   "n_aciertos": 6,
+   "sin_objeto": false,
+   "superada": true
+  }
+ },
+ "corrida": {
+  "manifiesto_preparacion_sha256": "ba2ea0b40c9e9bce61afc5142b8455910b2a3c4943d4ddfcc952a5cb013513a1",
+  "compromiso_semilla_sha256": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+  "probe_resultado_sha256": "5ccfd36867beef38e24900ca5a1a5b86be1f9ac5809b7b2c16cffe14170936be",
+  "libro_sha256": "5e0e5b73d82bc3ef7b538546042897eeb5b62c8a94869ccc67d0640d57f410f7",
+  "puertas_sha256": "f3b1f2c26c6dce81e58a58d65d960f4e789945cbf6141a696db6edeec4759fd5"
+ }
+}

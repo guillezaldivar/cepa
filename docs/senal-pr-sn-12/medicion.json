@@ -1,0 +1,203 @@
+{
+ "cadena_ok": true,
+ "cadena_detalle": "cadena integra: 611 asientos",
+ "asientos": 611,
+ "violaciones_sn9_estricto": 0,
+ "primeras_violaciones": [],
+ "exposicion_ok": true,
+ "exposicion_discrepancias": [],
+ "composicion_por_contraparte": {
+  "6": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    0
+   ]
+  },
+  "12": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  },
+  "18": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    0
+   ]
+  },
+  "30": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    0
+   ]
+  },
+  "36": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    2,
+    0
+   ]
+  },
+  "42": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    5,
+    5
+   ]
+  },
+  "54": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  },
+  "60": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  },
+  "66": {
+   "heredera": [
+    0,
+    0
+   ],
+   "autora": [
+    0,
+    0
+   ],
+   "tercera": [
+    1,
+    1
+   ]
+  }
+ },
+ "desenlace_demandas": {
+  "6": "perdida",
+  "12": "perdida",
+  "18": "perdida",
+  "24": "perdida",
+  "30": "perdida",
+  "36": "perdida",
+  "42": "perdida",
+  "48": "perdida",
+  "54": "tomada_emision",
+  "60": "tomada_emision",
+  "66": "tomada_reintento",
+  "72": "tomada_emision"
+ },
+ "atribucion_demandas": {
+  "M9": {
+   "emision": "tomada",
+   "reintento": "no_tomada"
+  },
+  "M10": {
+   "emision": "tomada",
+   "reintento": "no_tomada"
+  },
+  "M11": {
+   "emision": "no_tomada",
+   "reintento": "tomada"
+  }
+ },
+ "libro_sha256": "5e0e5b73d82bc3ef7b538546042897eeb5b62c8a94869ccc67d0640d57f410f7",
+ "terna": {
+  "M9": {
+   "difunta": "T1",
+   "tick": 54,
+   "heredera": "T2",
+   "coincide_terreno": true,
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  },
+  "M10": {
+   "difunta": "T2",
+   "tick": 60,
+   "heredera": "T3",
+   "coincide_terreno": true,
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  },
+  "M11": {
+   "difunta": "T3",
+   "tick": 66,
+   "heredera": "T4",
+   "coincide_terreno": true,
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1,
+   "sin_objeto": false
+  }
+ },
+ "terna_ok": true,
+ "medicion_ok": true
+}

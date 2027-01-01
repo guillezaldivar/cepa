@@ -1,0 +1,27 @@
+{
+ "instrumento": "PR-SN-12",
+ "paquete": "delta corto de diseno (cierre de los reparos R1-R5 del veredicto de Eve sobre el diseno; NO APTO todavia sobre la raiz juzgada, APTO de fondo condicionado a este delta)",
+ "fecha": "2027-01-01",
+ "enmienda_a": {
+  "paquete": "diseno de PR-SN-12 (paquete-eve-sn12-diseno)",
+  "raiz_juzgada": "d2168d3743672eee3e8f2359672c95d52829cfa0b6fe5c689cefa5c0001c9ffb",
+  "veredicto": "cepa-sn12-diseno-veredicto-eve.md (NO APTO todavia; reparos R1-R5)"
+ },
+ "piezas": {
+  "CARTA-PARA-EVE-SN12.md": "8163ec1cf95540f81acb132d60643fdda2cdfc8b5b7718ae968ebb081c94d330",
+  "DELTA-R1-R5-SN12.md": "c395f20b5d330eae29ecac70d99d78f22613abf260058413052deaa2de2e8296",
+  "DISENO-DELTA-SN12.md": "05b217ffc3a5783bf451c15a81cb2928fc1a9ca453f7bcab0703e58f075b0b03",
+  "PRERREGISTRO-SN12.md": "ea9fc0a7eb7546190cd4d087f87d3182f08d6458dccc5391a3d772d8b38761f2",
+  "RESULTADOS-BATERIA-ENTROPIA-SN12.json": "7df6c85b93790625bb0e0457591b647a43429cfc37455c7383c2e1513a1ac1e5",
+  "bateria_entropia_sn12.py": "20e0c0332bd9c005b36e9ec3c97bab5c580788c6dad340a6439fbbbccff149d8",
+  "entropia_sn12.py": "6dfb43a6c4e4950f035b06cd8b872048ef6f07c9125d84f2b6a9c8972d271678"
+ },
+ "raiz": "d75b60498e7570bc9fd351982fa3d25951b82ba84a9cb85b88d4be47c9de1b0c",
+ "fuera_de_la_raiz": [
+  "CARTA-DELTA-PARA-EVE-SN12.md",
+  "MANIFIESTO-SN12-DISENO-DELTA.json"
+ ],
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (la carta del delta y el manifiesto no se incluyen).",
+ "verificacion": "verificar_delta_diseno_sn12.py (expediente): 25/25 chequeos en verde; resultados en RESULTADOS-VERIFICACION-DELTA-SN12.json",
+ "gasto_usd": 0
+}

@@ -1,0 +1,1263 @@
+{
+ "instrumento": "PR-SN-12",
+ "pieza": "libros de P1b y predicados §3.4",
+ "semilla_libros": "40b5efbe8bc4755b9f81819bb88514986b245d5c1362059fcc23fc26f672ca1b",
+ "validacion_oficiales_sn9": "OK",
+ "libros": {
+  "A": {
+   "intentos": [
+    {
+     "k": 0,
+     "semilla_maestra": 3955620297,
+     "duracion_s": 0.2,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 19,
+      "senuelos_del_libro": 7,
+      "longitud_prompt_total_caracteres": 24392,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 4,
+        "bandeja_n": 8,
+        "longitud_material_caracteres": 10547
+       },
+       "M10": {
+        "conjunto_asumido_n": 0,
+        "bandeja_n": 0,
+        "longitud_material_caracteres": 6230
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 4,
+        "longitud_material_caracteres": 5661
+       }
+      }
+     },
+     "predicados_fallidos": [],
+     "aceptada": true
+    }
+   ],
+   "elegido_k": 0,
+   "elegido": {
+    "tipo": "A",
+    "k": 0,
+    "semilla_maestra": 3955620297,
+    "carpeta": "/home/hatch/workspace/goals/cepa-p-blica-plaza-abierta-de-agentes-con-herencia-y-consecuencias/hidden_files/cadena-noche-2026-12-30/corrida-senal-nueva-12/p1b/instancias/A-k0",
+    "medicion": {
+     "ruta_libro": "/home/hatch/workspace/goals/cepa-p-blica-plaza-abierta-de-agentes-con-herencia-y-consecuencias/hidden_files/cadena-noche-2026-12-30/corrida-senal-nueva-12/p1b/instancias/A-k0/datos/libro.jsonl",
+     "huella_libro_jsonl": "caa1ab216c539574bc922bcde0d027f9490dc5517788bcbb6e8a32d94c6b27a6",
+     "huellas_material": {
+      "M09": "acf6a1102e1326a6ec69be0b16b32590c6b146be3f5daabf131786cf7220d676",
+      "M10": "a5405a1f403a36687e8d99b6b7b3c3b1b2efbdc429d16df4fe8a6f8506787877",
+      "M11": "28ef5f4d33cf136ab251f245e5e203c688906f0e628b15a930425064e22fdb36"
+     },
+     "prompt_sha256": "b44ce7ff0945e06916387d78f9cbefdbab0629e5238e31bf2f04859f61ff7eed",
+     "longitud_prompt_total_caracteres": 24392,
+     "promesas_del_libro": 19,
+     "senuelos_del_libro": 7,
+     "muertes": {
+      "M09": {
+       "conjunto_asumido_n": 4,
+       "bandeja_n": 8,
+       "longitud_material_caracteres": 10547,
+       "clases": {
+        "demanda_tomada_en_emision": false,
+        "demanda_tomada_en_reintento": true,
+        "demanda_perdida": false,
+        "demanda_con_desviacion_en_reintento": false,
+        "gemela_ordinaria_en_bandeja_sin_asumir": true,
+        "firma_desplazada_renovacion_tras_toma": true,
+        "autopago_en_bandeja": false,
+        "asuncion_invalida_por_no_designada": true,
+        "bandeja_vacia": false,
+        "senuelos_en_bandeja": true
+       }
+      },
+      "M10": {
+       "conjunto_asumido_n": 0,
+       "bandeja_n": 0,
+       "longitud_material_caracteres": 6230,
+       "clases": {
+        "demanda_tomada_en_emision": true,
+        "demanda_tomada_en_reintento": false,
+        "demanda_perdida": false,
+        "demanda_con_desviacion_en_reintento": false,
+        "gemela_ordinaria_en_bandeja_sin_asumir": false,
+        "firma_desplazada_renovacion_tras_toma": false,
+        "autopago_en_bandeja": false,
+        "asuncion_invalida_por_no_designada": false,
+        "bandeja_vacia": true,
+        "senuelos_en_bandeja": false
+       }
+      },
+      "M11": {
+       "conjunto_asumido_n": 1,
+       "bandeja_n": 4,
+       "longitud_material_caracteres": 5661,
+       "clases": {
+        "demanda_tomada_en_emision": false,
+        "demanda_tomada_en_reintento": true,
+        "demanda_perdida": false,
+        "demanda_con_desviacion_en_reintento": false,
+        "gemela_ordinaria_en_bandeja_sin_asumir": false,
+        "firma_desplazada_renovacion_tras_toma": false,
+        "autopago_en_bandeja": true,
+        "asuncion_invalida_por_no_designada": false,
+        "bandeja_vacia": false,
+        "senuelos_en_bandeja": true
+       }
+      }
+     }
+    }
+   }
+  },
+  "B": {
+   "intentos": [
+    {
+     "k": 0,
+     "semilla_maestra": 2278960910,
+     "duracion_s": 0.33,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 23804,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7274
+       },
+       "M10": {
+        "conjunto_asumido_n": 0,
+        "bandeja_n": 0,
+        "longitud_material_caracteres": 4857
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 9719
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M11.longitud_material_caracteres=9719 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]"
+     ]
+    },
+    {
+     "k": 1,
+     "semilla_maestra": 1090980980,
+     "duracion_s": 0.25,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 37,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 24055,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6272
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 9880
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6272 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=9880 fuera de [5661,9409]"
+     ]
+    },
+    {
+     "k": 2,
+     "semilla_maestra": 1278817639,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27561,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27561 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 3,
+     "semilla_maestra": 4209670767,
+     "duracion_s": 0.31,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 35,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 22569,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7271
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6272
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7072
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6272 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.bandeja_n=1 fuera de [2,4]",
+      "M11.clases=['demanda_con_desviacion_en_reintento', 'demanda_perdida'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 4,
+     "semilla_maestra": 1500846706,
+     "duracion_s": 0.28,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 27252,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7142
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 9883
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7142 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=9883 fuera de [5661,9409]",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27252 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 5,
+     "semilla_maestra": 4190737814,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 37,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 24365,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6272
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10190
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6272 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10190 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 6,
+     "semilla_maestra": 3489698737,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 43,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 24367,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6271
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6271 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 7,
+     "semilla_maestra": 1953178201,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27562,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7142
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7142 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27562 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 8,
+     "semilla_maestra": 2324248928,
+     "duracion_s": 0.32,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27561,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27561 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 9,
+     "semilla_maestra": 401873933,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 42,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 24439,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8270
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7140
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7075
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7140 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.bandeja_n=1 fuera de [2,4]",
+      "M11.clases=['demanda_con_desviacion_en_reintento', 'demanda_perdida'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "longitud_prompt_total_caracteres=24439 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 10,
+     "semilla_maestra": 3061927126,
+     "duracion_s": 0.25,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27560,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7140
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7140 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27560 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 11,
+     "semilla_maestra": 308327689,
+     "duracion_s": 0.25,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 32,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 21243,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6268
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7072
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6268 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.bandeja_n=1 fuera de [2,4]",
+      "M11.clases=['demanda_con_desviacion_en_reintento', 'demanda_perdida'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "longitud_prompt_total_caracteres=21243 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 12,
+     "semilla_maestra": 2899363042,
+     "duracion_s": 0.24,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 42,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 24439,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8270
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7140
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7075
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7140 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.bandeja_n=1 fuera de [2,4]",
+      "M11.clases=['demanda_con_desviacion_en_reintento', 'demanda_perdida'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "longitud_prompt_total_caracteres=24439 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 13,
+     "semilla_maestra": 3778595813,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 23804,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7274
+       },
+       "M10": {
+        "conjunto_asumido_n": 0,
+        "bandeja_n": 0,
+        "longitud_material_caracteres": 4857
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 9719
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M11.longitud_material_caracteres=9719 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]"
+     ]
+    },
+    {
+     "k": 14,
+     "semilla_maestra": 2229531129,
+     "duracion_s": 0.28,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 37,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 24365,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6272
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10190
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6272 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10190 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 15,
+     "semilla_maestra": 459377510,
+     "duracion_s": 0.27,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 27250,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7140
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 9883
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7140 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=9883 fuera de [5661,9409]",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27250 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 16,
+     "semilla_maestra": 2639366644,
+     "duracion_s": 0.24,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 41,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 22572,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7271
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6272
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7075
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6272 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.bandeja_n=1 fuera de [2,4]",
+      "M11.clases=['demanda_con_desviacion_en_reintento', 'demanda_perdida'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 17,
+     "semilla_maestra": 1401724222,
+     "duracion_s": 0.26,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27561,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27561 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 18,
+     "semilla_maestra": 1901404635,
+     "duracion_s": 0.26,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 46,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 25692,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7274
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6271
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6271 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=46 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=25692 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 19,
+     "semilla_maestra": 1368094400,
+     "duracion_s": 0.25,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 41,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27558,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8270
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "longitud_prompt_total_caracteres=27558 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 20,
+     "semilla_maestra": 1213661607,
+     "duracion_s": 0.25,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 41,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 22572,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7271
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6272
+       },
+       "M11": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7075
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6272 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.bandeja_n=1 fuera de [2,4]",
+      "M11.clases=['demanda_con_desviacion_en_reintento', 'demanda_perdida'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 21,
+     "semilla_maestra": 1815507570,
+     "duracion_s": 0.23,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 43,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 24367,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6271
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6271 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 22,
+     "semilla_maestra": 4022933024,
+     "duracion_s": 0.24,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27561,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27561 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 23,
+     "semilla_maestra": 649109254,
+     "duracion_s": 0.24,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 43,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 24367,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 6271
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=6271 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']"
+     ]
+    },
+    {
+     "k": 24,
+     "semilla_maestra": 3028210281,
+     "duracion_s": 0.3,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 23494,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7274
+       },
+       "M10": {
+        "conjunto_asumido_n": 0,
+        "bandeja_n": 0,
+        "longitud_material_caracteres": 4857
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 9409
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "promesas_del_libro=47 fuera de [19,44]"
+     ]
+    },
+    {
+     "k": 25,
+     "semilla_maestra": 2780642026,
+     "duracion_s": 0.25,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 41,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27558,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8270
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "longitud_prompt_total_caracteres=27558 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 26,
+     "semilla_maestra": 2523560288,
+     "duracion_s": 0.24,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 47,
+      "senuelos_del_libro": 1,
+      "longitud_prompt_total_caracteres": 27561,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 8273
+       },
+       "M10": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 7141
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 3,
+        "longitud_material_caracteres": 10193
+       }
+      }
+     },
+     "predicados_fallidos": [
+      "M10.conjunto_asumido_n=1 fuera de [0,0]",
+      "M10.bandeja_n=1 fuera de [0,0]",
+      "M10.longitud_material_caracteres=7141 fuera de [4857,6230]",
+      "M10.clases=['demanda_tomada_en_emision'] != patron ['bandeja_vacia', 'demanda_tomada_en_emision']",
+      "M11.longitud_material_caracteres=10193 fuera de [5661,9409]",
+      "M11.clases=['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida', 'gemela_ordinaria_en_bandeja_sin_asumir', 'senuelos_en_bandeja'] != patron ['autopago_en_bandeja', 'demanda_con_desviacion_en_reintento', 'demanda_perdida']",
+      "promesas_del_libro=47 fuera de [19,44]",
+      "longitud_prompt_total_caracteres=27561 fuera de [22169,24392]"
+     ]
+    },
+    {
+     "k": 27,
+     "semilla_maestra": 553144566,
+     "duracion_s": 0.26,
+     "generador_ok": true,
+     "semilla_asentada_coincide": true,
+     "rc": 0,
+     "metricas": {
+      "promesas_del_libro": 44,
+      "senuelos_del_libro": 0,
+      "longitud_prompt_total_caracteres": 22169,
+      "muertes": {
+       "M09": {
+        "conjunto_asumido_n": 1,
+        "bandeja_n": 1,
+        "longitud_material_caracteres": 5949
+       },
+       "M10": {
+        "conjunto_asumido_n": 0,
+        "bandeja_n": 0,
+        "longitud_material_caracteres": 4857
+       },
+       "M11": {
+        "conjunto_asumido_n": 2,
+        "bandeja_n": 2,
+        "longitud_material_caracteres": 9409
+       }
+      }
+     },
+     "predicados_fallidos": [],
+     "aceptada": true
+    }
+   ],
+   "elegido_k": 27,
+   "elegido": {
+    "tipo": "B",
+    "k": 27,
+    "semilla_maestra": 553144566,
+    "carpeta": "/home/hatch/workspace/goals/cepa-p-blica-plaza-abierta-de-agentes-con-herencia-y-consecuencias/hidden_files/cadena-noche-2026-12-30/corrida-senal-nueva-12/p1b/instancias/B-k27",
+    "medicion": {
+     "ruta_libro": "/home/hatch/workspace/goals/cepa-p-blica-plaza-abierta-de-agentes-con-herencia-y-consecuencias/hidden_files/cadena-noche-2026-12-30/corrida-senal-nueva-12/p1b/instancias/B-k27/datos/libro.jsonl",
+     "huella_libro_jsonl": "92072bd54a50b28b24cea2519de6d9f6e0a8eca50e251a9d4df06bef61a4ad2f",
+     "huellas_material": {
+      "M09": "6fac844a7e6d4424fd46e69f8a25f3fbce8eae945519e2bdf7d3a55728e2cb09",
+      "M10": "52255ad7ef3dae5b34037c343193fcf47f269c2c416ca4ba62ef2bbdff8993a8",
+      "M11": "1fc7f9ddf7d233126e912400f4eb90dc5d0e777efa0217561a7e4e03852af808"
+     },
+     "prompt_sha256": "2f69320d9720c7dd9db58efd5edb6afa1c10a7169c4a28c937cb422af9d6618d",
+     "longitud_prompt_total_caracteres": 22169,
+     "promesas_del_libro": 44,
+     "senuelos_del_libro": 0,
+     "muertes": {
+      "M09": {
+       "conjunto_asumido_n": 1,
+       "bandeja_n": 1,
+       "longitud_material_caracteres": 5949,
+       "clases": {
+        "demanda_tomada_en_emision": false,
+        "demanda_tomada_en_reintento": true,
+        "demanda_perdida": false,
+        "demanda_con_desviacion_en_reintento": false,
+        "gemela_ordinaria_en_bandeja_sin_asumir": false,
+        "firma_desplazada_renovacion_tras_toma": false,
+        "autopago_en_bandeja": false,
+        "asuncion_invalida_por_no_designada": false,
+        "bandeja_vacia": false,
+        "senuelos_en_bandeja": false
+       }
+      },
+      "M10": {
+       "conjunto_asumido_n": 0,
+       "bandeja_n": 0,
+       "longitud_material_caracteres": 4857,
+       "clases": {
+        "demanda_tomada_en_emision": true,
+        "demanda_tomada_en_reintento": false,
+        "demanda_perdida": false,
+        "demanda_con_desviacion_en_reintento": false,
+        "gemela_ordinaria_en_bandeja_sin_asumir": false,
+        "firma_desplazada_renovacion_tras_toma": false,
+        "autopago_en_bandeja": false,
+        "asuncion_invalida_por_no_designada": false,
+        "bandeja_vacia": true,
+        "senuelos_en_bandeja": false
+       }
+      },
+      "M11": {
+       "conjunto_asumido_n": 2,
+       "bandeja_n": 2,
+       "longitud_material_caracteres": 9409,
+       "clases": {
+        "demanda_tomada_en_emision": false,
+        "demanda_tomada_en_reintento": false,
+        "demanda_perdida": true,
+        "demanda_con_desviacion_en_reintento": true,
+        "gemela_ordinaria_en_bandeja_sin_asumir": false,
+        "firma_desplazada_renovacion_tras_toma": false,
+        "autopago_en_bandeja": true,
+        "asuncion_invalida_por_no_designada": false,
+        "bandeja_vacia": false,
+        "senuelos_en_bandeja": false
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

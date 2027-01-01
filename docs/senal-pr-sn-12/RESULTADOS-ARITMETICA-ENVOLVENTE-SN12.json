@@ -1,0 +1,629 @@
+{
+ "pieza": "aritmetica_envolvente_sn12.py",
+ "entrada": {
+  "nombre": "elegibilidad-delta2-resultado.json",
+  "sha256": "4fd7adfc8922c1f0a67c6e3543bf192183b92067d569f6946bd81175e42709a3",
+  "descripcion": "registro de elegibilidad del segundo delta D1/D2 (cota completa), pieza del paquete de preparacion completa de PR-SN-11"
+ },
+ "universo": {
+  "elegibles": 157,
+  "dominios": 88
+ },
+ "definicion_cota": "B = suma de los 20 mayores maximos por dominio del coste maximo de cualificacion por candidato ((2 llamadas + 1 rescate) x coste maximo por llamada, cota completa). Toda escalera de 20 construida con la regla heredada toma un candidato por dominio en 20 dominios distintos, y cada toma cuesta <= el maximo de su dominio; luego suma(escalera) <= B para toda semilla_orden.",
+ "B_usd": 4.37852004,
+ "maximos_por_dominio": [
+  {
+   "dominio": "qwen|Alibaba",
+   "candidato_maximo": "qwen/qwen3.8-max-prime",
+   "coste_max_candidato_completo_usd": 0.48258,
+   "n_candidatos_dominio": 15
+  },
+  {
+   "dominio": "xiaomi",
+   "candidato_maximo": "xiaomi/mimo-v2.6-pro-ultraspeed",
+   "coste_max_candidato_completo_usd": 0.47260574999999994,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "cohere",
+   "candidato_maximo": "cohere/command-a",
+   "coste_max_candidato_completo_usd": 0.33161250000000003,
+   "n_candidatos_dominio": 4
+  },
+  {
+   "dominio": "openai",
+   "candidato_maximo": "openai/gpt-4o-2024-11-20",
+   "coste_max_candidato_completo_usd": 0.33161250000000003,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "aion-labs",
+   "candidato_maximo": "aion-labs/aion-3.0",
+   "coste_max_candidato_completo_usd": 0.325935,
+   "n_candidatos_dominio": 5
+  },
+  {
+   "dominio": "mistralai|Amazon Bedrock",
+   "candidato_maximo": "mistralai/pixtral-large-2502",
+   "coste_max_candidato_completo_usd": 0.24129,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "mistralai|Mistral",
+   "candidato_maximo": "mistralai/mistral-medium-3-5",
+   "coste_max_candidato_completo_usd": 0.21696749999999998,
+   "n_candidatos_dominio": 6
+  },
+  {
+   "dominio": "moonshotai|Wafer",
+   "candidato_maximo": "moonshotai/kimi-k3",
+   "coste_max_candidato_completo_usd": 0.20825184,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "z-ai|Alibaba",
+   "candidato_maximo": "z-ai/glm-5.3-prime",
+   "coste_max_candidato_completo_usd": 0.2055636,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "z-ai|Thinking Machines",
+   "candidato_maximo": "z-ai/glm-5.4",
+   "coste_max_candidato_completo_usd": 0.17130299999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "thinkingmachines|Modal",
+   "candidato_maximo": "thinkingmachines/inkling",
+   "coste_max_candidato_completo_usd": 0.161574,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "meta|Azure",
+   "candidato_maximo": "meta/muse-spark-1.3",
+   "coste_max_candidato_completo_usd": 0.15680625,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "meta|Modal",
+   "candidato_maximo": "meta/muse-spark-open",
+   "coste_max_candidato_completo_usd": 0.15680625,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "z-ai|Z.AI",
+   "candidato_maximo": "z-ai/glm-5v-turbo",
+   "coste_max_candidato_completo_usd": 0.14957399999999998,
+   "n_candidatos_dominio": 4
+  },
+  {
+   "dominio": "baidu",
+   "candidato_maximo": "baidu/ernie-light-dt-1.0-intl",
+   "coste_max_candidato_completo_usd": 0.14292885,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "deepseek|SiliconFlow",
+   "candidato_maximo": "deepseek/deepseek-v4-pro",
+   "coste_max_candidato_completo_usd": 0.14123850000000002,
+   "n_candidatos_dominio": 5
+  },
+  {
+   "dominio": "writer|Amazon Bedrock",
+   "candidato_maximo": "writer/palmyra-x5",
+   "coste_max_candidato_completo_usd": 0.12278700000000001,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "moonshotai|KT",
+   "candidato_maximo": "moonshotai/kimi-k3.1-pro",
+   "coste_max_candidato_completo_usd": 0.1213935,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "relace",
+   "candidato_maximo": "relace/relace-search",
+   "coste_max_candidato_completo_usd": 0.120645,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "stepfun|Together",
+   "candidato_maximo": "stepfun/step-5",
+   "coste_max_candidato_completo_usd": 0.11704499999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "tngtech|Featherless",
+   "candidato_maximo": "tngtech/deepseek-r1t2-chimera",
+   "coste_max_candidato_completo_usd": 0.116145,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "amazon|Amazon Bedrock",
+   "candidato_maximo": "amazon/nova-pro-v1",
+   "coste_max_candidato_completo_usd": 0.106116,
+   "n_candidatos_dominio": 4
+  },
+  {
+   "dominio": "minimax|Modal",
+   "candidato_maximo": "minimax/minimax-m4",
+   "coste_max_candidato_completo_usd": 0.10491599999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "morph",
+   "candidato_maximo": "morph/morph-v3-large",
+   "coste_max_candidato_completo_usd": 0.0989805,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "moonshotai|DigitalOcean",
+   "candidato_maximo": "moonshotai/kimi-k2.6",
+   "coste_max_candidato_completo_usd": 0.09593925,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "moonshotai|CoreWeave",
+   "candidato_maximo": "moonshotai/kimi-k2.7-code",
+   "coste_max_candidato_completo_usd": 0.09532635,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "bytedance-seed|Seed",
+   "candidato_maximo": "bytedance-seed/seed-2.0-lite",
+   "coste_max_candidato_completo_usd": 0.0903225,
+   "n_candidatos_dominio": 3
+  },
+  {
+   "dominio": "elorian|Together",
+   "candidato_maximo": "elorian/glimpse",
+   "coste_max_candidato_completo_usd": 0.086787,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "qwen|DeepInfra",
+   "candidato_maximo": "qwen/qwen3.5-397b-a17b",
+   "coste_max_candidato_completo_usd": 0.0855225,
+   "n_candidatos_dominio": 7
+  },
+  {
+   "dominio": "qwen|Parasail",
+   "candidato_maximo": "qwen/qwen2.5-vl-72b-instruct",
+   "coste_max_candidato_completo_usd": 0.079716,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "nex-agi",
+   "candidato_maximo": "nex-agi/nex-ic",
+   "coste_max_candidato_completo_usd": 0.07958699999999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "minimax|Groq",
+   "candidato_maximo": "minimax/minimax-m2.7",
+   "coste_max_candidato_completo_usd": 0.07238699999999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "meta-llama|Amazon Bedrock",
+   "candidato_maximo": "meta-llama/llama-3.1-70b-instruct",
+   "coste_max_candidato_completo_usd": 0.0695844,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "deepseek|DeepInfra",
+   "candidato_maximo": "deepseek/deepseek-r1-0528",
+   "coste_max_candidato_completo_usd": 0.0681225,
+   "n_candidatos_dominio": 3
+  },
+  {
+   "dominio": "z-ai|Wafer",
+   "candidato_maximo": "z-ai/glm-5.2",
+   "coste_max_candidato_completo_usd": 0.067901925,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "z-ai|DeepInfra",
+   "candidato_maximo": "z-ai/glm-4.6",
+   "coste_max_candidato_completo_usd": 0.06632249999999999,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "meta-llama|DeepInfra",
+   "candidato_maximo": "meta-llama/llama-3.3-70b-instruct",
+   "coste_max_candidato_completo_usd": 0.05942054999999999,
+   "n_candidatos_dominio": 4
+  },
+  {
+   "dominio": "inclusionai|Featherless",
+   "candidato_maximo": "inclusionai/ling-3.2-air",
+   "coste_max_candidato_completo_usd": 0.054322499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "xiaomi|Featherless",
+   "candidato_maximo": "xiaomi/mimo-v2.6-flash-mopd",
+   "coste_max_candidato_completo_usd": 0.054322499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "nvidia|KT",
+   "candidato_maximo": "nvidia/nemotron-3-ultra-550b-a55b",
+   "coste_max_candidato_completo_usd": 0.0493935,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "inclusionai|Ant Digital",
+   "candidato_maximo": "inclusionai/ling-3.1-flash",
+   "coste_max_candidato_completo_usd": 0.048257999999999995,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "radixark|DeepInfra",
+   "candidato_maximo": "radixark/daisyrose-27b",
+   "coste_max_candidato_completo_usd": 0.046929,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "meta-llama|Parasail",
+   "candidato_maximo": "meta-llama/llama-4-maverick",
+   "coste_max_candidato_completo_usd": 0.04162575,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "meta|Io Net",
+   "candidato_maximo": "meta/muse-glimmer-1.5",
+   "coste_max_candidato_completo_usd": 0.039793499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "meta|DeepInfra",
+   "candidato_maximo": "meta/muse-glimmer-30b",
+   "coste_max_candidato_completo_usd": 0.039793499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "minimax|DigitalOcean",
+   "candidato_maximo": "minimax/minimax-m2.5",
+   "coste_max_candidato_completo_usd": 0.039793499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "minimax|DeepInfra",
+   "candidato_maximo": "minimax/minimax-m3",
+   "coste_max_candidato_completo_usd": 0.039793499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "moonshotai|Fireworks",
+   "candidato_maximo": "moonshotai/kimi-k3.2-flash",
+   "coste_max_candidato_completo_usd": 0.039793499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "motif-technologies|KT",
+   "candidato_maximo": "motif-technologies/motif-3",
+   "coste_max_candidato_completo_usd": 0.039793499999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "thedrummer|Parasail",
+   "candidato_maximo": "thedrummer/unslopnemo-12b",
+   "coste_max_candidato_completo_usd": 0.038658,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "mistralai|Cloudflare",
+   "candidato_maximo": "mistralai/mistral-small-3.1-24b-instruct",
+   "coste_max_candidato_completo_usd": 0.036370395,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "thinkingmachines|PrimeIntellect",
+   "candidato_maximo": "thinkingmachines/inkling-2-small",
+   "coste_max_candidato_completo_usd": 0.03408255,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "reflection",
+   "candidato_maximo": "reflection/beam-1.0-501b-a23b",
+   "coste_max_candidato_completo_usd": 0.0340077,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "stepfun",
+   "candidato_maximo": "stepfun/step-3.7-flash",
+   "coste_max_candidato_completo_usd": 0.030728999999999996,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "z-ai|SiliconFlow",
+   "candidato_maximo": "z-ai/glm-4.5-air",
+   "coste_max_candidato_completo_usd": 0.030129,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "qwen|PrimeIntellect",
+   "candidato_maximo": "qwen/qwen3.8-27b",
+   "coste_max_candidato_completo_usd": 0.0285987,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "kt",
+   "candidato_maximo": "kt/midm-k-3.0-pro",
+   "coste_max_candidato_completo_usd": 0.026529,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "ricursiveai|Together",
+   "candidato_maximo": "ricursiveai/ripple-65b-preview",
+   "coste_max_candidato_completo_usd": 0.024128999999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "qwen|Darkbloom",
+   "candidato_maximo": "qwen/qwen3.5-35b-a3b",
+   "coste_max_candidato_completo_usd": 0.023850300000000005,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "minimax",
+   "candidato_maximo": "minimax/minimax-m3.1-flash",
+   "coste_max_candidato_completo_usd": 0.019896749999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "qwen|Chutes",
+   "candidato_maximo": "qwen/qwen3-coder-next",
+   "coste_max_candidato_completo_usd": 0.019757399999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "openai|Amazon Bedrock",
+   "candidato_maximo": "openai/gpt-oss-safeguard-20b",
+   "coste_max_candidato_completo_usd": 0.018709649999999994,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "nvidia|Darkbloom",
+   "candidato_maximo": "nvidia/nemotron-3.5-super-vl",
+   "coste_max_candidato_completo_usd": 0.01833675,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "meta|Google",
+   "candidato_maximo": "meta/muse-ember",
+   "coste_max_candidato_completo_usd": 0.014464499999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "cognitivecomputations|Venice",
+   "candidato_maximo": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+   "coste_max_candidato_completo_usd": 0.013864499999999998,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "prime-intellect",
+   "candidato_maximo": "prime-intellect/intellect-4",
+   "coste_max_candidato_completo_usd": 0.0132645,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "liquid",
+   "candidato_maximo": "liquid/lfm-2.5-24b-a2b",
+   "coste_max_candidato_completo_usd": 0.012632250000000001,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "prism-ml|Darkbloom",
+   "candidato_maximo": "prism-ml/ternary-bonsai-2-27b",
+   "coste_max_candidato_completo_usd": 0.012348375,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "qwen|SiliconFlow",
+   "candidato_maximo": "qwen/qwen3-30b-a3b-instruct-2507",
+   "coste_max_candidato_completo_usd": 0.0123045,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "google|DeepInfra",
+   "candidato_maximo": "google/gemma-3-27b-it",
+   "coste_max_candidato_completo_usd": 0.012171600000000001,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "openai|Near AI",
+   "candidato_maximo": "openai/gpt-oss-120b",
+   "coste_max_candidato_completo_usd": 0.011938049999999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "particle-ai",
+   "candidato_maximo": "particle-ai/particle-1",
+   "coste_max_candidato_completo_usd": 0.011925150000000002,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "nvidia|DeepInfra",
+   "candidato_maximo": "nvidia/nemotron-3-super-120b-a12b",
+   "coste_max_candidato_completo_usd": 0.011148374999999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "rekaai|Reka",
+   "candidato_maximo": "rekaai/reka-flash-3",
+   "coste_max_candidato_completo_usd": 0.0108645,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "meta",
+   "candidato_maximo": "meta/muse-ember-1.1",
+   "coste_max_candidato_completo_usd": 0.01012515,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "z-ai|Cloudflare",
+   "candidato_maximo": "z-ai/glm-4.7-flash",
+   "coste_max_candidato_completo_usd": 0.0099210225,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "deepseek|Cohere",
+   "candidato_maximo": "deepseek/deepseek-v4-flash",
+   "coste_max_candidato_completo_usd": 0.00977805,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "z-ai|Fireworks",
+   "candidato_maximo": "z-ai/glm-5.3-flash",
+   "coste_max_candidato_completo_usd": 0.009348374999999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "mistralai|DeepInfra",
+   "candidato_maximo": "mistralai/mistral-small-3.2-24b-instruct",
+   "coste_max_candidato_completo_usd": 0.008748375,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "deepseek|Wafer",
+   "candidato_maximo": "deepseek/deepseek-v4-flash-0731",
+   "coste_max_candidato_completo_usd": 0.0083187,
+   "n_candidatos_dominio": 3
+  },
+  {
+   "dominio": "google|PrimeIntellect",
+   "candidato_maximo": "google/gemma-4-31b-it",
+   "coste_max_candidato_completo_usd": 0.008270955,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "inference-net",
+   "candidato_maximo": "inference-net/schematron-v2-small",
+   "coste_max_candidato_completo_usd": 0.00699225,
+   "n_candidatos_dominio": 2
+  },
+  {
+   "dominio": "ibm-granite|CoreWeave",
+   "candidato_maximo": "ibm-granite/granite-4.2-8b",
+   "coste_max_candidato_completo_usd": 0.006878699999999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "tencent|Fireworks",
+   "candidato_maximo": "tencent/hy4-flash",
+   "coste_max_candidato_completo_usd": 0.00663225,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "google|Darkbloom",
+   "candidato_maximo": "google/gemma-4-26b-a4b-it",
+   "coste_max_candidato_completo_usd": 0.006503347499999999,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "openai|Darkbloom",
+   "candidato_maximo": "openai/gpt-oss-20b",
+   "coste_max_candidato_completo_usd": 0.00409935,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "google|Parasail",
+   "candidato_maximo": "google/gemma-3-4b-it",
+   "coste_max_candidato_completo_usd": 0.0039858,
+   "n_candidatos_dominio": 1
+  },
+  {
+   "dominio": "thinkingmachines|Darkbloom",
+   "candidato_maximo": "thinkingmachines/inkling-2-mini",
+   "coste_max_candidato_completo_usd": 0.00328296375,
+   "n_candidatos_dominio": 1
+  }
+ ],
+ "cruce_suma_20_mas_caros_usd": 5.09480853375,
+ "escalera_sn11": {
+  "suma_recomputada_usd": 1.4081114519999998,
+  "suma_asentada_usd": 1.408111452,
+  "tope_sn11_usd": 0.55,
+  "factor_sobre_tope_sn11": 2.5602026399999995
+ },
+ "tope_3_5_2": {
+  "sn11_usd": 0.55,
+  "sn12_usd": 4.5,
+  "margen_sobre_B_usd": 0.12147996000000028,
+  "margen_sobre_B_pct": 2.7744525293985016
+ },
+ "envolvente_sn12": {
+  "preparacion_completa_usd": 0.8,
+  "cualificacion_tope_3_5_2_usd": 4.5,
+  "juicio_usd": 3.0,
+  "total_instrumento_usd": 8.3,
+  "suelo_openrouter_usd": 2.0
+ },
+ "chequeos": [
+  {
+   "chequeo": "huella_entrada_congelada",
+   "ok": true,
+   "detalle": "SHA-256 de la entrada = 4fd7adfc8922c1f0a67c6e3543bf192183b92067d569f6946bd81175e42709a3"
+  },
+  {
+   "chequeo": "universo_157_en_88",
+   "ok": true,
+   "detalle": "elegibles = 157, dominios declarados = 88"
+  },
+  {
+   "chequeo": "dominios_recomputados_88",
+   "ok": true,
+   "detalle": "dominios recomputados = 88"
+  },
+  {
+   "chequeo": "cota_B_positiva",
+   "ok": true,
+   "detalle": "B = 4.378520040 $"
+  },
+  {
+   "chequeo": "cruce_suma_20_mas_caros",
+   "ok": true,
+   "detalle": "recomputada = 5.094808534; asentada = 5.09480853375"
+  },
+  {
+   "chequeo": "B_no_supera_cota_floja",
+   "ok": true,
+   "detalle": "B = 4.378520040 <= 5.094808534"
+  },
+  {
+   "chequeo": "escalera_sn11_20_dominios_distintos",
+   "ok": true,
+   "detalle": "20 candidatos, 20 dominios"
+  },
+  {
+   "chequeo": "escalera_sn11_suma_recomputada",
+   "ok": true,
+   "detalle": "suma recomputada = 1.408111452; asentada = 1.408111452"
+  },
+  {
+   "chequeo": "escalera_sn11_cruza_registro",
+   "ok": true,
+   "detalle": "cada candidato de la escalera consta en el registro congelado con el mismo coste"
+  },
+  {
+   "chequeo": "escalera_sn11_bajo_maximo_dominio",
+   "ok": true,
+   "detalle": "cada candidato cuesta <= el maximo de su dominio (la desigualdad de la cota, caso a caso)"
+  },
+  {
+   "chequeo": "escalera_sn11_bajo_B",
+   "ok": true,
+   "detalle": "1.408111452 <= B = 4.378520040"
+  },
+  {
+   "chequeo": "tope_nuevo_sobre_B",
+   "ok": true,
+   "detalle": "tope = 4.5 $; B = 4.378520040 $; margen = 0.121479960 $ (2.77 %)"
+  }
+ ],
+ "total": 12,
+ "fallos": 0,
+ "resumen": "12/12 chequeos en verde"
+}

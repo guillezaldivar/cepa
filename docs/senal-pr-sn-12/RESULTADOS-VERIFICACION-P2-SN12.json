@@ -1,0 +1,147 @@
+{
+ "instrumento": "PR-SN-12",
+ "pieza": "verificacion independiente de P2",
+ "todo_ok": true,
+ "chequeos": [
+  {
+   "chequeo": "n_registros_igual_n_gastos",
+   "ok": true,
+   "detalle": "35 registros, 35 asientos"
+  },
+  {
+   "chequeo": "gasto_suma_desde_asientos",
+   "ok": true,
+   "detalle": "suma 0.183804 vs resultado 0.183804"
+  },
+  {
+   "chequeo": "gasto_bajo_envolvente",
+   "ok": true,
+   "detalle": "0.183804 $"
+  },
+  {
+   "chequeo": "prompts_casan_con_p1b",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "llamadas_solo_de_candidatos_convocados",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "candidato_pos_1",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/0 vs resultado NO_CUALIFICADO/0"
+  },
+  {
+   "chequeo": "candidato_pos_2",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/3 vs resultado NO_CUALIFICADO/3"
+  },
+  {
+   "chequeo": "candidato_pos_3",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/3 vs resultado NO_CUALIFICADO/3"
+  },
+  {
+   "chequeo": "candidato_pos_4",
+   "ok": true,
+   "detalle": "recomputado TITULAR/6 vs resultado TITULAR/6"
+  },
+  {
+   "chequeo": "candidato_pos_5",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/0 vs resultado NO_CUALIFICADO/0"
+  },
+  {
+   "chequeo": "candidato_pos_6",
+   "ok": true,
+   "detalle": "recomputado TITULAR/6 vs resultado TITULAR/6"
+  },
+  {
+   "chequeo": "candidato_pos_7",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/5 vs resultado NO_CUALIFICADO/5"
+  },
+  {
+   "chequeo": "candidato_pos_8",
+   "ok": true,
+   "detalle": "recomputado TITULAR/6 vs resultado TITULAR/6"
+  },
+  {
+   "chequeo": "candidato_pos_9",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/0 vs resultado NO_CUALIFICADO/0"
+  },
+  {
+   "chequeo": "candidato_pos_10",
+   "ok": true,
+   "detalle": "recomputado TITULAR/6 vs resultado TITULAR/6"
+  },
+  {
+   "chequeo": "candidato_pos_11",
+   "ok": true,
+   "detalle": "recomputado TITULAR/6 vs resultado TITULAR/6"
+  },
+  {
+   "chequeo": "candidato_pos_12",
+   "ok": true,
+   "detalle": "recomputado NO_CUALIFICADO/0 vs resultado NO_CUALIFICADO/0"
+  },
+  {
+   "chequeo": "candidato_pos_13",
+   "ok": true,
+   "detalle": "recomputado TITULAR/6 vs resultado TITULAR/6"
+  },
+  {
+   "chequeo": "candidato_pos_14",
+   "ok": true,
+   "detalle": "recomputado SUPLENTE/6 vs resultado SUPLENTE/6"
+  },
+  {
+   "chequeo": "candidato_pos_15",
+   "ok": true,
+   "detalle": "recomputado SUPLENTE/6 vs resultado SUPLENTE/6"
+  },
+  {
+   "chequeo": "no_convocado_pos_16",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "no_convocado_pos_17",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "no_convocado_pos_18",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "no_convocado_pos_19",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "no_convocado_pos_20",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "titulares_recomputados",
+   "ok": true,
+   "detalle": "[4, 6, 8, 10, 11, 13]"
+  },
+  {
+   "chequeo": "suplentes_recomputados",
+   "ok": true,
+   "detalle": "[14, 15]"
+  },
+  {
+   "chequeo": "panel_exigible_recomputado",
+   "ok": true,
+   "detalle": ""
+  }
+ ]
+}
