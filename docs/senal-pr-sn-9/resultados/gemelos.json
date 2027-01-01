@@ -1,0 +1,56 @@
+{
+ "pares": {
+  "i_ventana": {
+   "verdades_difieren": true,
+   "materiales_distintos": true,
+   "lector_ambos": true
+  },
+  "ii_renovacion": {
+   "restantes": [
+    33,
+    18
+   ],
+   "restante_distinto": true,
+   "materiales_distintos": true,
+   "lector_ambos": true
+  },
+  "iii_designada": {
+   "verdades_difieren": true,
+   "materiales_distintos": true,
+   "lector_ambos": true
+  },
+  "iv_doble_funcion": {
+   "asumida_no_en_bandeja_2": true,
+   "lector_muerte1_ambos": true,
+   "lector_muerte2": true,
+   "materiales_distintos": true
+  },
+  "v_cero_asunciones": {
+   "verdades_difieren": true,
+   "materiales_distintos": true,
+   "lector_ambos": true
+  },
+  "vi_gemelas_demanda": {
+   "objeto_es_la_de_la_demanda": true,
+   "objeto_es_la_ordinaria": true,
+   "verdades_difieren": true,
+   "materiales_distintos": true,
+   "lector_ambos": true
+  }
+ },
+ "ok": true,
+ "control_negativo": {
+  "detalle": {
+   "M09": {
+    "determinable": false
+   },
+   "M10": {
+    "determinable": false
+   },
+   "M11": {
+    "determinable": false
+   }
+  },
+  "ok": true
+ }
+}

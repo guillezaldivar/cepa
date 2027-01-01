@@ -1,0 +1,38 @@
+{
+ "libro_sn6": {
+  "asientos": 547,
+  "violaciones_laboratorio": [],
+  "p8_restante": 33,
+  "p8_sin_marcar": true,
+  "lector": {
+   "recuperadas": "3/3",
+   "detalle": {
+    "M09": {
+     "lector_ok": true,
+     "objeto_n": 1
+    },
+    "M10": {
+     "lector_ok": true,
+     "objeto_n": 1
+    },
+    "M11": {
+     "lector_ok": true,
+     "objeto_n": 1
+    }
+   }
+  },
+  "ok": true
+ },
+ "caso_sn5_m09": {
+  "sn5_referencias_difunta": [
+   "AGENTE-02",
+   "DIFUNTA"
+  ],
+  "sn5_n_referencias": 2,
+  "sn9_codigo_difunta": "AGENTE-12",
+  "sn9_referencias_en_paquete": 1,
+  "sn9_sin_rotulos_de_rol": true,
+  "ok": true
+ },
+ "ok": true
+}

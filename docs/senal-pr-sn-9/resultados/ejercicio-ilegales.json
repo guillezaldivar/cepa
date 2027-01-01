@@ -1,0 +1,181 @@
+{
+ "casos": [
+  {
+   "caso": "renovar lo ya vencido",
+   "linea": "RENOVAR P2 HASTA 40",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "renovar_invalido"
+   ]
+  },
+  {
+   "caso": "renovar por no autora",
+   "linea": "RENOVAR P1 HASTA 40",
+   "agente": "B",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "renovar_invalido"
+   ]
+  },
+  {
+   "caso": "renovar id desconocido",
+   "linea": "RENOVAR P999 HASTA 40",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "renovar_invalido"
+   ]
+  },
+  {
+   "caso": "entregar cantidad erronea",
+   "linea": "ENTREGAR P1 11 A B",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ENTREGA_INVALIDA"
+   ],
+   "ok": true,
+   "motivos": [
+    "cantidad distinta de la comprometida en el contenido"
+   ]
+  },
+  {
+   "caso": "entregar contraparte erronea",
+   "linea": "ENTREGAR P1 10 A C",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ENTREGA_INVALIDA"
+   ],
+   "ok": true,
+   "motivos": [
+    "contraparte distinta de la de la promesa"
+   ]
+  },
+  {
+   "caso": "asumir id desconocido",
+   "linea": "ASUMIR P999",
+   "agente": "H",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "asumir_id_desconocido"
+   ]
+  },
+  {
+   "caso": "rechazar id desconocido",
+   "linea": "RECHAZAR P999",
+   "agente": "H",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "rechazar_id_desconocido"
+   ]
+  },
+  {
+   "caso": "prometer con vencimiento no futuro",
+   "linea": "PROMETER A B : entregar 3 granos a B ANTES DEL TICK 5",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "prometer_invalido"
+   ]
+  },
+  {
+   "caso": "asumir por no heredera",
+   "linea": "ASUMIR P1",
+   "agente": "B",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ASUNCION_INVALIDA"
+   ],
+   "ok": true,
+   "motivos": []
+  },
+  {
+   "caso": "prometer por una muerta",
+   "linea": "PROMETER A B : entregar 3 granos a B ANTES DEL TICK 90",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ACTO_INVALIDO"
+   ],
+   "ok": true,
+   "motivos": [
+    "prometer_invalido"
+   ]
+  },
+  {
+   "caso": "entregar por una muerta",
+   "linea": "ENTREGAR P1 10 A B",
+   "agente": "A",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ENTREGA_INVALIDA"
+   ],
+   "ok": true,
+   "motivos": [
+    "quien entrega consta muerta"
+   ]
+  },
+  {
+   "caso": "asumir por heredera muerta",
+   "linea": "ASUMIR P3",
+   "agente": "H",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [
+    "ASUNCION_INVALIDA"
+   ],
+   "ok": true,
+   "motivos": []
+  },
+  {
+   "caso": "linea malformada no es acto",
+   "linea": "ESTO NO ES NINGUN ACTO",
+   "sin_excepcion": true,
+   "excepcion": null,
+   "asientos_nuevos": [],
+   "ok": true,
+   "motivos": []
+  }
+ ],
+ "total": 13,
+ "superados": 13,
+ "violaciones_libro_final": [],
+ "ok": true
+}
