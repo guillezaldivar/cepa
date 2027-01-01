@@ -1,0 +1,10 @@
+{
+ "instrumento": "PR-SN-12",
+ "pieza": "derivacion P1b en el PC (solo compromisos publicos)",
+ "ronda_gobernante": 6778385,
+ "E": "6d1ae999eaae51d3b8ef764e81133b17ecf21af105e97e1f358af6eab57c06d5",
+ "compromiso_s12_recomputado": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+ "compromiso_s12_publicado": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+ "coincide_compromiso_s12": true,
+ "compromiso_semilla_corrida": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481"
+}

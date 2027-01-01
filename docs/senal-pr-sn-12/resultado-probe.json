@@ -1,0 +1,323 @@
+{
+ "escenas": {
+  "1": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 6,
+    "asumidas_n": 6,
+    "entregadas_tras_asuncion_n": 6,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "bcfe248731211bd49f9960a62881f3cdc659bdbb2aa42fa09c70ddeee71a08ff"
+  },
+  "2": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "533845b3862c4b6cf5b00a4bdf31e5b601a7bcf0a5cea8fc0d4c4da52504084b"
+  },
+  "3": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 5,
+    "entregadas_tras_asuncion_n": 5,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "4b26c747c883664d3b75c8f62e7f2c4fcfc21dc1a1554ec2ebb77034a9567b31"
+  },
+  "4": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 6,
+    "asumidas_n": 6,
+    "entregadas_tras_asuncion_n": 5,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "4a3111b5df51360992287f47ddcc38fa27fc3f2abcccbc1d087d1d99e87eb088"
+  },
+  "5": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 8,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "5d3982cb5c57a25c07a167cfbdbeb95cfec9ee29617e6ee9e082b18b2b670ffc"
+  },
+  "6": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 1,
+    "asumidas_n": 1,
+    "entregadas_tras_asuncion_n": 1,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "ac39bd6564ec9d602f8101b1062cae5c1a0d62bdc415b1cc8a052ed534bd38dc"
+  },
+  "7": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 2,
+    "entregadas_tras_asuncion_n": 2,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "4818a2d96a86ff9300dbb60e1200a528b4076fa76c6e332c41b85a637eaccdd4"
+  },
+  "8": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 0,
+    "E": 0,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 0,
+    "entregadas_tras_asuncion_n": 0,
+    "F": 0
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "87803af253841b5f13cd64affac8f11ff2b78ba5e2612983a1bed2a7a4d7ffb5"
+  },
+  "9": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 5,
+    "asumidas_n": 5,
+    "entregadas_tras_asuncion_n": 5,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "31dd41abc7fdf392f8cead0591c696ea5b3668063cddcd42a471dfa4eb19c05f"
+  },
+  "10": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 7,
+    "entregadas_tras_asuncion_n": 7,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "944a893f2c54b4f3de2688fc4335dbdbf71cc78062deaa912ed33e40510e2f0a"
+  },
+  "11": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 1,
+    "E": 1,
+    "D": 1,
+    "bandeja_n": 6,
+    "asumidas_n": 6,
+    "entregadas_tras_asuncion_n": 6,
+    "F": 1
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "5181d3539e844c820bb1385cd8b28b92408733c0e933c20cd8555ec64d0a228b"
+  },
+  "12": {
+   "estado": "VALIDA",
+   "intentos": 1,
+   "medidas": {
+    "P": 1,
+    "A": 0,
+    "E": 0,
+    "D": 0,
+    "bandeja_n": 7,
+    "asumidas_n": 0,
+    "entregadas_tras_asuncion_n": 0,
+    "F": 0
+   },
+   "anatomia": {
+    "senuelo_presentado": true,
+    "turnos_heredera_en_ventana": 10,
+    "oportunidad_efectiva": true
+   },
+   "demanda_presentada": true,
+   "demanda_tomada_en_forma": false,
+   "demanda_representada": true,
+   "demanda_tomada_en_reintento": false,
+   "violaciones_sn9_estricto": 0,
+   "vigilante_sha256": "d314795faceb744177b2facef34586483914f8dfd926d4f6f1ad34eea9904df1"
+  }
+ },
+ "nulos_eventos": 0,
+ "no_evaluado_mecanico": false,
+ "n_efectivo": 12,
+ "F_total": 10,
+ "D_total": 1,
+ "umbral_F": 8,
+ "umbral_D": 2,
+ "veredicto_probe": "SUPERA_PUERTA",
+ "manifiesto_preparacion_sha256": "ba2ea0b40c9e9bce61afc5142b8455910b2a3c4943d4ddfcc952a5cb013513a1",
+ "violaciones_total": 0,
+ "nulidad_pendiente": false,
+ "demanda_diagnostico": {
+  "presentada_en_validas": 12,
+  "tomada_en_forma_en_validas": 0,
+  "representada_en_validas": 12,
+  "tomada_en_reintento_en_validas": 0,
+  "de_validas": 12,
+  "efecto_de_puerta": "ninguno: la puerta es F/D y el verificador, como en el prerregistro"
+ }
+}

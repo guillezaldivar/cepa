@@ -1,0 +1,16 @@
+{
+ "instrumento": "PR-SN-12",
+ "pieza": "derivacion del revelado (seccion 4.5): valores para la recomputacion de Eve",
+ "ronda_gobernante": 6778385,
+ "E": "6d1ae999eaae51d3b8ef764e81133b17ecf21af105e97e1f358af6eab57c06d5",
+ "S12": "89287fadb8c4085da96d608b529fce81b1bd6561be241ecb41369c6ce80a2a40",
+ "compromiso_s12_publicado_en_preparacion": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+ "sha256_S12_recomputado": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+ "semilla_corrida": "049c8ab2a05c77b483bd330e5599a13c4f68d0398fdb27c1828c0641d77bde9b",
+ "compromiso_publico_semilla_corrida": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+ "sha256_semilla_corrida_recomputado": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+ "semilla_orden": "1700e0901e06376d49598e90566b49fefbea581d2169fea8fe244dac0871d9db",
+ "semilla_libros": "40b5efbe8bc4755b9f81819bb88514986b245d5c1362059fcc23fc26f672ca1b",
+ "conversion_semilla_maestra_motor": "int(semilla_corrida[0:8], 16) - conversion de la familia (seccion 4.3), declarada en el paquete de revelado antes de la confirmacion de Eve",
+ "semilla_maestra_motor": 77367986
+}
