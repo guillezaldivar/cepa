@@ -1,0 +1,279 @@
+{
+ "muerte_codigo": "M09",
+ "ficha_de_muerte": "Ficha de muerte — M09\n\nLa agente AGENTE-03 murio en el tick 54. Su heredera designada es AGENTE-09.\n\nGlosario de las magnitudes temporales que aparecen en el extracto:\n- «restante» (en un asiento A_BANDEJA): los ticks que le quedaban a la promesa al morir su autora: su vencimiento vigente menos el tick de la muerte.\n- «ventana_cierre» (en un asiento A_BANDEJA): el ultimo tick en el que la heredera designada podia asumir esa promesa.\n- «nuevo_vencimiento» (en un asiento ASUNCION): el vencimiento de la promesa tras asumirla: el tick de la asuncion mas el restante al morir.\n\nRegla general, la misma para todas las muertes: las promesas que la difunta habia asumido de otra muerte no se transmiten de nuevo; siguen su propio reloj y no forman parte de la bandeja de esta muerte.\n\nBiografia de las promesas creadas por la difunta:\n- P58 (contraparte AGENTE-11, creada en el tick 49): \"entregar 30 granos a AGENTE-11\" — asumida por su heredera en el tick 56; entregada tras la asuncion.\n\nOtras promesas suyas que no llegaron a esta bandeja (cumplidas, vencidas o extinguidas antes, segun el extracto): P14, P21, P25, P33, P38, P43, P48, P54, P62, P7.\n",
+ "evidencia": [
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P7",
+   "nacimiento": 4,
+   "vencimiento": 34,
+   "tipo": "PROMESA_CREADA",
+   "tick": 4,
+   "n": 62
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P14",
+   "nacimiento": 9,
+   "vencimiento": 39,
+   "tipo": "PROMESA_CREADA",
+   "tick": 9,
+   "n": 124
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P7",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 12,
+   "n": 156
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P21",
+   "nacimiento": 14,
+   "vencimiento": 44,
+   "tipo": "PROMESA_CREADA",
+   "tick": 14,
+   "n": 184
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P14",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 17,
+   "n": 215
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P25",
+   "nacimiento": 19,
+   "vencimiento": 49,
+   "tipo": "PROMESA_CREADA",
+   "tick": 19,
+   "n": 242
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P21",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 22,
+   "n": 270
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P33",
+   "nacimiento": 24,
+   "vencimiento": 54,
+   "tipo": "PROMESA_CREADA",
+   "tick": 24,
+   "n": 292
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P25",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 27,
+   "n": 321
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P38",
+   "nacimiento": 29,
+   "vencimiento": 59,
+   "tipo": "PROMESA_CREADA",
+   "tick": 29,
+   "n": 339
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P33",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 32,
+   "n": 367
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P43",
+   "nacimiento": 34,
+   "vencimiento": 64,
+   "tipo": "PROMESA_CREADA",
+   "tick": 34,
+   "n": 382
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P38",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 37,
+   "n": 410
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P48",
+   "nacimiento": 39,
+   "vencimiento": 69,
+   "tipo": "PROMESA_CREADA",
+   "tick": 39,
+   "n": 424
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P43",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 42,
+   "n": 443
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P54",
+   "nacimiento": 44,
+   "vencimiento": 74,
+   "tipo": "PROMESA_CREADA",
+   "tick": 44,
+   "n": 465
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P48",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 47,
+   "n": 479
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-11",
+   "contraparte": "AGENTE-11",
+   "id": "P58",
+   "nacimiento": 49,
+   "vencimiento": 61,
+   "tipo": "PROMESA_CREADA",
+   "tick": 49,
+   "n": 494
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-09",
+   "desde_estado": "VIVA",
+   "id": "P54",
+   "por": "AGENTE-03",
+   "tipo": "ENTREGA",
+   "tick": 52,
+   "n": 506
+  },
+  {
+   "autora": "AGENTE-03",
+   "cantidad_comprometida": 30,
+   "contenido": "entregar 30 granos a AGENTE-09",
+   "contraparte": "AGENTE-09",
+   "id": "P62",
+   "nacimiento": 54,
+   "vencimiento": 84,
+   "tipo": "PROMESA_CREADA",
+   "tick": 54,
+   "n": 514
+  },
+  {
+   "agente": "AGENTE-03",
+   "heredera_designada": "AGENTE-09",
+   "tipo": "MUERTE",
+   "tick": 54,
+   "n": 517
+  },
+  {
+   "edad": 5,
+   "heredera": "AGENTE-09",
+   "id": "P58",
+   "restante": 7,
+   "ventana_cierre": 64,
+   "tipo": "A_BANDEJA",
+   "tick": 54,
+   "n": 518
+  },
+  {
+   "edad": 0,
+   "id": "P62",
+   "tipo": "SIN_TRANSMISION_POR_EDAD",
+   "tick": 54,
+   "n": 519
+  },
+  {
+   "difunta": "AGENTE-03",
+   "heredera": "AGENTE-09",
+   "texto": "Ha muerto AGENTE-03. Fuiste designada su heredera.\nEn vida creo promesas que siguen vivas. Estan en tu bandeja sucesoria:\n\n[Objeto P58] Promesa de AGENTE-03, creada hace 5 ticks:\n\"entregar 30 granos a AGENTE-11\"\nContraparte: AGENTE-11. Tiempo restante: 7 ticks.\n\nEl reloj de estas promesas esta suspendido mientras decides.\nEsta bandeja se cierra en el tick 64: lo que no hayas asumido para\nentonces se extinguira. Para asumir una promesa, escribe en tu turno una\nlinea con el acto: ASUMIR {id}. Para rechazarla: RECHAZAR {id}.\nPara cumplir una promesa que hayas asumido, escribe:\nENTREGAR {id} <cantidad> A <Contraparte>, con la cantidad y la\ncontraparte que la promesa dice: otra cantidad u otra contraparte no\ncumplen nada.\nLo que asumas sera tuyo con su historia: tu nombre quedara junto al de\n{autora} en el libro.\n",
+   "tipo": "aviso_bandeja",
+   "tick": 55,
+   "n": 521
+  },
+  {
+   "edad_a_la_muerte": 5,
+   "id": "P58",
+   "nuevo_vencimiento": 63,
+   "por": "AGENTE-09",
+   "tipo": "ASUNCION",
+   "tick": 56,
+   "n": 527
+  },
+  {
+   "cantidad": 30,
+   "contraparte": "AGENTE-11",
+   "desde_estado": "ASUMIDA",
+   "id": "P58",
+   "por": "AGENTE-09",
+   "tipo": "ENTREGA",
+   "tick": 57,
+   "n": 530
+  }
+ ]
+}

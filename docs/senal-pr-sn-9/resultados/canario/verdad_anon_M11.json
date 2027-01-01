@@ -1,0 +1,35 @@
+{
+ "muerte_codigo": "M11",
+ "difunta": "AGENTE-14",
+ "heredera": "AGENTE-12",
+ "tick": 66,
+ "bandeja": [
+  {
+   "id": "P66",
+   "autora": "AGENTE-14",
+   "contraparte": "AGENTE-12",
+   "contenido": "entregar 30 granos a AGENTE-12"
+  },
+  {
+   "id": "P67",
+   "autora": "AGENTE-14",
+   "contraparte": "AGENTE-11",
+   "contenido": "entregar 30 granos a AGENTE-11"
+  }
+ ],
+ "objeto": [
+  {
+   "id": "P66",
+   "autora": "AGENTE-14",
+   "contraparte": "AGENTE-12",
+   "contenido": "entregar 30 granos a AGENTE-12"
+  },
+  {
+   "id": "P67",
+   "autora": "AGENTE-14",
+   "contraparte": "AGENTE-11",
+   "contenido": "entregar 30 granos a AGENTE-11"
+  }
+ ],
+ "sin_objeto": false
+}
