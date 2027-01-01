@@ -1,0 +1,22 @@
+{
+ "instrumento": "PR-SN-10",
+ "tipo": "manifiesto-p1a",
+ "raiz": "16c88b91e30eaa2b1234fe13ebd58722bde42cf35de111cd0acb52706860a8c1",
+ "piezas": {
+  "P1A-CONGELADO.md": "96238209835eea001511ff73499e277ec038d3b541679cab94d9dc5ba2da46a3",
+  "catalogo-congelado.json": "e7130ef8175bbad771ad86c4eff3fb717f1b00b34290467bfdc3f21098a66a24",
+  "catalogo-endpoints.json": "68bc44977b5be0c57a31bdb67127fc462a3ba6cc1ff4f227f618aa9b2ff7af0b",
+  "elegibilidad-resultado.json": "fc1bc0dea855e3845d131bab98a5168c463024efdc99d81dea3fad64539293e0",
+  "metricas-sn9.json": "c155da3bfd4de2942906f97ed21aa0596fe6a11ccbc4c4b93797b75170031d82",
+  "clasificar_respuesta_cruda.py": "9f8f3a73c85e34f3a060305003122d57beaa700ff60ece6eec291d415e0eaefb",
+  "elegibilidad_sn10.py": "79dcff44c500f06504877e34466500f51b1cb219d293d044c8441572b4241b69",
+  "computar_metricas_sn9.py": "61f08f13cc1d22fa624e182f7aea86e8f034d87100ea47727b5c3baca3253d6e",
+  "construir_p1a.py": "865d98a1bab9d88923a79737a58daedfc5ef477e9ea1697d3346d07915f0db44",
+  "drand-cadena-info.json": "fcf35be5d74f73c785df566af0914881d18a5c5c9c875d530407295620cbd927"
+ },
+ "fuera_de_la_raiz": [
+  "CARTA-P1A-PARA-EVE.md",
+  "MANIFIESTO-P1A.json"
+ ],
+ "nota": "La raiz es SHA-256 de las lineas «pieza:huella» ordenadas por nombre, con salto de linea final en cada linea. La carta y este manifiesto quedan fuera de la raiz, como en el manifiesto de diseno (prerregistro §9)."
+}
