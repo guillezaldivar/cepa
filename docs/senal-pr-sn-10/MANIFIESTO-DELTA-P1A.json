@@ -1,0 +1,21 @@
+{
+ "instrumento": "PR-SN-10",
+ "tipo": "manifiesto-delta-p1a",
+ "base_p1a_raiz": "16c88b91e30eaa2b1234fe13ebd58722bde42cf35de111cd0acb52706860a8c1",
+ "raiz": "21bdd7608b66a7131632447bdd139fde3c801e2b37033445337dae079955929b",
+ "piezas": {
+  "DELTA-P1A.md": "6a34752407a3014e678efd92168555d1975e2e69d4c009aa7be397e6804de259",
+  "bateria_llamada_sn10.py": "e47128c632df6f91f8c77f3a36573b60d60c4d38d22b54be2407b450a026853c",
+  "clasificar_respuesta_cruda.py": "9f8f3a73c85e34f3a060305003122d57beaa700ff60ece6eec291d415e0eaefb",
+  "construir_delta_p1a.py": "8e24e0f8e0abc501ba2f8f6e4e6e973e3716fa0bca84b55594e5ad5dc41be9ed",
+  "elegibilidad-delta-resultado.json": "3951618e05cd0d8795417c0d05e9f5122012822c18b00ac51682c8ea60b3c2e0",
+  "elegibilidad_sn10_delta.py": "2aa5a3d8eb0edda68c28675acc8691d47f22d8dcdd81fd0dfabc98704c2a89c2",
+  "generar_doc_delta.py": "1cb7ef13e57f6bd731fde35c6a854b2a72667c2b10470a0f3f499bbed08a0059",
+  "llamada_sn10.py": "39cbf09ae329891d43c3c7f879f96e6b83b292074df78ef9674f62494d1ace02"
+ },
+ "fuera_de_la_raiz": [
+  "CARTA-DELTA-P1A-PARA-EVE.md",
+  "MANIFIESTO-DELTA-P1A.json"
+ ],
+ "nota": "La raiz es SHA-256 de las lineas «pieza:huella» ordenadas por nombre, con salto de linea final en cada linea, como en el manifiesto de P1a. Las piezas de P1a no recopiadas (catalogo, endpoints, metricas, drand) conservan las huellas declaradas en el documento del delta."
+}

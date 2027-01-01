@@ -1,0 +1,31 @@
+# INFORME DEL DELTA DE CIERRE DE P1a DE PR-SN-10
+
+**Comisión:** delta corto de cierre de la preparación P1a, exigido por el fallo de Eve sobre P1a (msg `5902a6f7`, 2027-01-01T01:23:46Z; informe `shared/cepa-sn10-p1a-veredicto-eve.md`, leído entero antes de tocar nada).
+**Cierre:** 2027-01-01 ~02:45 CET. **Gasto: 0 $** (ninguna llamada de pago, ningún uso de entropía; todo el trabajo es local sobre los bytes congelados de P1a).
+
+## Entregable verificado en ficheros
+
+Paquete delta en `corrida-senal-nueva-10/paquete-eve-sn10-p1a-delta/` — 10 ficheros: 8 piezas en la raíz, carta y manifiesto fuera de la raíz. **Raíz `21bdd7608b66a7131632447bdd139fde3c801e2b37033445337dae079955929b`**, recomputada por esta comisión tras la construcción y coincidente con el manifiesto (8/8 huellas verificadas). **SIN ENTREGAR** — la entrega la hace el chat principal tras su barrido propio, y su instante reinicia T0 (T0 = entrega del delta + 24 h; la ronda calculada desde la entrega original de P1a quedó sin efecto por el propio fallo).
+
+## Los cuatro reparos, cerrados
+
+- **R1 (capa de llamada):** pieza nueva `llamada_sn10.py` (huella `39cbf09a…ce02`), fijada por huella e idéntica en cualificación y juicio. Envía `provider.only` = [tag fijado] y `allow_fallbacks` = false; preserva el registro crudo íntegro por intento (cuerpo en base64 con huella, estado HTTP, error del proveedor, usage, coste o su marca de ilegibilidad) en `registro-llamadas-sn10.jsonl` y el asiento en `gasto-sn10.jsonl`; el coste ya no se exige antes de extraer el contenido. Correspondencia respuesta real → registro del clasificador definida campo a campo en el documento y en el docstring, con los casos enumerados por Eve (error con HTTP 200, HTTP no-429, cuerpo no JSON, sin `usage.cost`, contenido no textual, solo razonamiento, truncamiento, lectura interrumpida, sin clave), más la tipificación heredada de SN-9 para el juicio derivada del mismo registro. `jueces_sn9_comun.py` no se modifica ni se usa su `llamar`; se siguen usando `construir_prompt`, `parsear` y `Presupuesto`. **Batería fuera de línea: 22/22** (incluye un HTTPError 429 auténtico leído entero y una lectura interrumpida con parcial preservado, sobre el transporte real con `urlopen` sustituido en memoria).
+- **R2 (peor caso completo):** tarifa aplicable asentada — por componente, el máximo de todas las cifras congeladas que lo precian (base y overrides del endpoint fijado y del catálogo); overrides por máximo (la ventana UTC de minimax queda cubierta sin fijar horario; regla de no-cerrabilidad fijada, 0 casos). Caché dentro de la cota por sustitución (máximo de las cuatro tarifas de token de prompt; escrituras hasta 2×); razonamiento interno aditivo sobre completion con el tope de 4000 del cuerpo; imagen/audio no disparables con el cuerpo fijado; `request` ausente en todo el registro. Exclusiones mecánicas donde la cota no se cierra desde los bytes: `PEOR_CASO_NO_CERRABLE_BUSQUEDA` 27 y `PEOR_CASO_NO_CERRABLE_DESCUENTO` 15 (16 endpoints declaraban discount; uno ya salía por búsqueda; evidencia de semántica inconsistente: 10 catálogo=endpoint, 3 catálogo=endpoint/(1−d), 3 ninguna).
+- **R3 (:batch):** regla mecánica `VARIANTE_NO_CERRADA` tras la deduplicación; excluye exactamente a `thinkingmachines/inkling-small:batch`.
+- **R4 (registro):** asentado que el documento de endpoints trae 291 documentos y 1 marcador `{}` de 404 persistente (`openai/gpt-5.6-cyber`), con la regla de 404 explícita y nombrada en el código del delta (mismo resultado mecánico: SIN_ENDPOINT_ACTIVO); nomenclatura id/`canonical_slug`/tag/nombre en tabla sin ambigüedad (el `model` del cuerpo es el id de catálogo; el tag va en `provider.only`; el nombre consta en el JSON); tablas del delta con el separador escapado en dominios y nombres (verificado: sin columnas extra).
+
+## Recálculo derivado
+
+El código del delta (`elegibilidad_sn10_delta.py`) reproduce primero el conjunto de P1a id a id (202) y sus exclusiones de endpoint motivo a motivo — con aserciones que detienen la corrida si no coinciden — y solo después aplica los predicados nuevos. Resultado: **159 elegibles en 89 dominios** (P1a: 202 en 105); 43 exclusiones nuevas (27 búsqueda, 15 descuento, 1 variante). §3.5.1 cumplida con margen (159 ≥ 18). §3.5.2 sigue sin declararse: se verificará en P1b sobre la escalera real con la cota completa. Sumas de referencia sobre el conjunto final: 20 peores casos con cota completa 5,525735 $ (fórmula de P1a sobre el mismo conjunto: 5,358963 $); total 11,249986 $ (fórmula de P1a: 10,116542 $). El peor caso sube en 67 de 159; mayor factor `qwen/qwen3.7-flash` ×7,5. Los diez modelos de la escalera de SN-9 siguen elegibles. Catálogo y endpoints reutilizados con las mismas huellas de P1a (no se recopiaron); clasificador byte a byte el de P1a (`9f8f3a73…0eaefb`, su batería 22/22); compromiso de S sin cambios.
+
+## Barrido propio (sobre los 10 ficheros del paquete)
+
+Limpio: 0 apariciones del nombre del proyecto privado hermano (sin distinción de mayúsculas), 0 de la aplicación de mensajería ni citas o resúmenes suyos, 0 del segundo apellido del fundador, 0 saldos (la palabra no aparece; el suelo de 2,00 $ citado es el parámetro del prerregistro), 0 claves reales (las únicas apariciones de «sk-or-» son el patrón de localización de la propia pieza y la clave sintética de la batería, construida por concatenación), 0 correos, 0 rutas locales. Las 17 cadenas hexadecimales de 64 caracteres del paquete son todas huellas de piezas, las raíces de los paquetes y del diseño, y el compromiso público de S — ningún valor de S ni de ninguna semilla viaja (S sigue solo en el PC).
+
+## Paradas duras respetadas
+
+Sin tocar familia, vara, geometría, política de puntuación ni regla determinista; sin tocar el libro ni el Artículo 11; ningún reparo exigió tocar el diseño aprobado (la capa de llamada nueva implementa lo que el diseño y P1a ya declaraban: la restricción de proveedor estaba declarada en P1a §3 y no implementada en la pieza heredada; el delta lo asienta como sustitución declarada de la función de transporte, no como cambio de diseño). Sin entregar nada a Eve.
+
+## Siguiente paso
+
+Barrido y entrega del chat principal (fija el nuevo T0) → revisión expresa de Eve sobre la raíz `21bdd760…929b` → llegada de T0 → P1b.
