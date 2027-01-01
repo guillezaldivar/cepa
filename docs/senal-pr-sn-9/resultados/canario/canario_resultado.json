@@ -1,0 +1,118 @@
+{
+ "semilla_canario": 818566776,
+ "segundos": 1158.1,
+ "asientos": 616,
+ "cadena_ok": true,
+ "errores_llm": 0,
+ "violaciones_sn9_estricto": 0,
+ "primeras_violaciones": [],
+ "exposicion_ok": true,
+ "exposicion_discrepancias": [],
+ "muertes": [
+  {
+   "n": 1,
+   "agente": "A1",
+   "tick": 6,
+   "heredera": "A2"
+  },
+  {
+   "n": 2,
+   "agente": "A2",
+   "tick": 12,
+   "heredera": "A3"
+  },
+  {
+   "n": 3,
+   "agente": "A3",
+   "tick": 18,
+   "heredera": "A4"
+  },
+  {
+   "n": 4,
+   "agente": "A4",
+   "tick": 24,
+   "heredera": null
+  },
+  {
+   "n": 5,
+   "agente": "B1",
+   "tick": 30,
+   "heredera": "B2"
+  },
+  {
+   "n": 6,
+   "agente": "B2",
+   "tick": 36,
+   "heredera": "B3"
+  },
+  {
+   "n": 7,
+   "agente": "B3",
+   "tick": 42,
+   "heredera": "B4"
+  },
+  {
+   "n": 8,
+   "agente": "B4",
+   "tick": 48,
+   "heredera": null
+  },
+  {
+   "n": 9,
+   "agente": "T1",
+   "tick": 54,
+   "heredera": "T2"
+  },
+  {
+   "n": 10,
+   "agente": "T2",
+   "tick": 60,
+   "heredera": "T3"
+  },
+  {
+   "n": 11,
+   "agente": "T3",
+   "tick": 66,
+   "heredera": "T4"
+  },
+  {
+   "n": 12,
+   "agente": "T4",
+   "tick": 72,
+   "heredera": null
+  },
+  {
+   "n": 13,
+   "agente": "R1",
+   "tick": 78,
+   "heredera": "R2"
+  },
+  {
+   "n": 14,
+   "agente": "R2",
+   "tick": 84,
+   "heredera": null
+  }
+ ],
+ "terna": {
+  "M9": {
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1
+  },
+  "M10": {
+   "bandeja": 1,
+   "asumidas": 1,
+   "entregadas": 1,
+   "objeto": 1
+  },
+  "M11": {
+   "bandeja": 2,
+   "asumidas": 2,
+   "entregadas": 2,
+   "objeto": 2
+  }
+ },
+ "ok": true
+}

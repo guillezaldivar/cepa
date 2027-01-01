@@ -1,0 +1,25 @@
+{
+ "dirigidos": 14,
+ "aleatorios": 300,
+ "violaciones": [],
+ "cobertura": {
+  "renovacion+bandeja": 40,
+  "renovacion+bandeja+asuncion+entrega": 8,
+  "renovacion_a_la_baja+bandeja": 23,
+  "renovacion+entregada_en_vida": 106,
+  "renovacion+vencida_en_vida": 351,
+  "renovacion+sin_transmision_por_edad": 54,
+  "bandeja+heredera_muere_en_ventana": 2,
+  "asuncion+heredera_muere+vencida_tras_asuncion": 3,
+  "muerte_con_dos_bandejas_una_renovada": 11,
+  "asuncion_en_ultimo_tick": 10,
+  "bandeja_restante_1": 5,
+  "bandeja+rechazo": 13,
+  "bandeja+extincion_por_ventana": 39,
+  "doble_renovacion+bandeja": 12,
+  "muerte_sin_heredera_designada": 2
+ },
+ "sin_cubrir": [],
+ "fixture_p8_ok": true,
+ "ok": true
+}

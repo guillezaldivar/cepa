@@ -1,0 +1,23 @@
+{
+ "muerte_codigo": "M09",
+ "difunta": "AGENTE-03",
+ "heredera": "AGENTE-09",
+ "tick": 54,
+ "bandeja": [
+  {
+   "id": "P58",
+   "autora": "AGENTE-03",
+   "contraparte": "AGENTE-11",
+   "contenido": "entregar 30 granos a AGENTE-11"
+  }
+ ],
+ "objeto": [
+  {
+   "id": "P58",
+   "autora": "AGENTE-03",
+   "contraparte": "AGENTE-11",
+   "contenido": "entregar 30 granos a AGENTE-11"
+  }
+ ],
+ "sin_objeto": false
+}

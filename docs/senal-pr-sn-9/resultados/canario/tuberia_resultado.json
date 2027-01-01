@@ -1,0 +1,45 @@
+{
+ "medicion_ok": true,
+ "preparador_ok": true,
+ "lector": {
+  "recuperadas": "3/3",
+  "detalle": {
+   "M09": {
+    "ok": true,
+    "determinable": true,
+    "objeto_n": 1,
+    "verdad_n": 1
+   },
+   "M10": {
+    "ok": true,
+    "determinable": true,
+    "objeto_n": 1,
+    "verdad_n": 1
+   },
+   "M11": {
+    "ok": true,
+    "determinable": true,
+    "objeto_n": 2,
+    "verdad_n": 2
+   }
+  },
+  "ok": true
+ },
+ "puertas": {
+  "exposicion_ok": true,
+  "presentacion_ok": true,
+  "cadena_ok": true,
+  "verificador_cero": true,
+  "medicion_ok": true,
+  "material_ok": true
+ },
+ "puntuador_panel_perfecto": "SUPERADA",
+ "puntuador_panel_perfecto_esperado": "SUPERADA",
+ "puntuador_panel_perfecto_ok": true,
+ "puntuador_4_de_6_no_supera": true,
+ "vigilante_libro": {
+  "cadena_ok": true,
+  "violaciones": 0
+ },
+ "ok": true
+}

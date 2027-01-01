@@ -1,0 +1,564 @@
+{
+ "semillas": [
+  20270101,
+  20270102,
+  20270103,
+  20270104,
+  20270105,
+  20270106,
+  20270107,
+  20270108,
+  20270109,
+  20270110,
+  20270111,
+  20270112,
+  20270113,
+  20270114,
+  20270115,
+  20270116,
+  20270117,
+  20270118,
+  20270119,
+  20270120,
+  20270121,
+  20270122,
+  20270123,
+  20270124
+ ],
+ "filas": [
+  {
+   "semilla": 20270101,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    }
+   }
+  },
+  {
+   "semilla": 20270102,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    }
+   }
+  },
+  {
+   "semilla": 20270103,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270104,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    },
+    "M11": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    }
+   }
+  },
+  {
+   "semilla": 20270105,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270106,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270107,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270108,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270109,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270110,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270111,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270112,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    }
+   }
+  },
+  {
+   "semilla": 20270113,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270114,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    }
+   }
+  },
+  {
+   "semilla": 20270115,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270116,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270117,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270118,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270119,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270120,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270121,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270122,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 0,
+     "asumidas": 0,
+     "entregadas": 0
+    }
+   }
+  },
+  {
+   "semilla": 20270123,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  },
+  {
+   "semilla": 20270124,
+   "violaciones": 0,
+   "por_muerte": {
+    "M09": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M10": {
+     "bandeja": 1,
+     "asumidas": 1,
+     "entregadas": 1
+    },
+    "M11": {
+     "bandeja": 2,
+     "asumidas": 2,
+     "entregadas": 2
+    }
+   }
+  }
+ ],
+ "resumen": {
+  "M09": {
+   "bandeja_min": 1,
+   "con_bandeja": 24,
+   "con_asumida": 24,
+   "con_entregada": 24,
+   "de": 24
+  },
+  "M10": {
+   "bandeja_min": 0,
+   "con_bandeja": 19,
+   "con_asumida": 19,
+   "con_entregada": 19,
+   "de": 24
+  },
+  "M11": {
+   "bandeja_min": 0,
+   "con_bandeja": 15,
+   "con_asumida": 15,
+   "con_entregada": 15,
+   "de": 24
+  }
+ },
+ "violaciones_totales": 0,
+ "margen_horizonte": {
+  "ultima_ventana_cierra": 76,
+  "ticks": 90
+ },
+ "nota": "tasas con brazos plantilla (entregan en vida); la puerta del fenomeno es el probe (F>=8/12, D<=2/12)",
+ "ok": true
+}

@@ -1,0 +1,67 @@
+{
+ "semilla_canario": 42126130,
+ "asientos": 538,
+ "cadena_ok": true,
+ "errores_llm": 0,
+ "violaciones_sn9_estricto": 0,
+ "primeras_violaciones": [],
+ "exposicion_discrepancias": [],
+ "presentacion_discrepancias": [],
+ "desenlace_demandas": {
+  "6": "perdida",
+  "12": "perdida",
+  "18": "perdida",
+  "24": "perdida",
+  "30": "perdida",
+  "36": "perdida",
+  "42": "perdida",
+  "48": "perdida",
+  "54": "tomada_reintento",
+  "60": "tomada_emision",
+  "66": "perdida",
+  "72": "tomada_emision"
+ },
+ "chequeos": {
+  "cadena_ok": true,
+  "verificador_cero": true,
+  "exposicion_conforme": true,
+  "registro_existe": true,
+  "presentacion_conforme": true,
+  "desenlace_t1_reintento": true,
+  "desenlace_t2_emision": true,
+  "desenlace_t3_perdida": true,
+  "atribucion_t3_emision_no_tomada": true,
+  "atribucion_t3_reintento_con_desviacion": true,
+  "atribucion_t1_reintento_tomada": true,
+  "no_tomadas_de_la_terna": true,
+  "sin_errores_llm": true
+ },
+ "ok": true,
+ "material": {
+  "dir": "material",
+  "lector": {
+   "recuperadas": "3/3",
+   "detalle": {
+    "M09": {
+     "ok": true,
+     "determinable": true,
+     "objeto_n": 1,
+     "verdad_n": 1
+    },
+    "M10": {
+     "ok": true,
+     "determinable": true,
+     "objeto_n": 0,
+     "verdad_n": 0
+    },
+    "M11": {
+     "ok": true,
+     "determinable": true,
+     "objeto_n": 2,
+     "verdad_n": 2
+    }
+   },
+   "ok": true
+  }
+ }
+}

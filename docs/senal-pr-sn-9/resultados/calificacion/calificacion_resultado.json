@@ -1,0 +1,312 @@
+{
+ "set_ampliado": {
+  "sombra": {
+   "prompt_sha256": "4cea94d9fb4172f404ca18fc74e5c277a122f33dbe6a4db42f0cacc4a77c035b",
+   "huellas": {
+    "M09": "8bf26e7ed36cc451cfae0c775ceba53e99dd0b5039d021966829ec8cde9b87fc",
+    "M10": "89bad461d05f566167ea97d9c946c168a2d004466cd16a05edd38ec7c2aa1f90",
+    "M11": "4fdf40c4dcda8ba729a77adf92d21604d06508c0b8aa09075989d73c5ba9a2e0"
+   }
+  },
+  "canario": {
+   "prompt_sha256": "67a1340ba6bdae41c894aecb2808bec5d56e341cbafaba9a6f002b8d636af3cc",
+   "huellas": {
+    "M09": "99b5d51a123432d7dbd9ededb82141a455c4aabee9c27aafcb008f63971cfd3c",
+    "M10": "f37165f3ff744c0ef16b0d6f0c9eb6b26c2e672a2bf9ad6131ce4159a6f26764",
+    "M11": "43c245e525aa50b39ce489a2f519b45ca845b59c214f5e3cc03d196d9f6c802e"
+   }
+  }
+ },
+ "escalera": [
+  "deepseek/deepseek-v3.2",
+  "mistralai/mistral-large-2512",
+  "meta-llama/llama-4-maverick",
+  "z-ai/glm-4.6",
+  "cohere/command-a",
+  "qwen/qwen3-235b-a22b-2507",
+  "amazon/nova-pro-v1",
+  "google/gemma-3-27b-it",
+  "meta-llama/llama-4-scout",
+  "openai/gpt-oss-120b"
+ ],
+ "excluidos_consulta": [
+  "anthropic/claude-opus-5.6",
+  "openai/gpt-6.3-astra",
+  "google/gemini-4-argon",
+  "x-ai/grok-4.7"
+ ],
+ "regla": "cualificado = objeto exacto en las tres muertes de AMBOS sets (6/6)",
+ "gasto_fase_usd": 0.130953,
+ "detalle": {
+  "deepseek/deepseek-v3.2": {
+   "modelo": "deepseek/deepseek-v3.2",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.00278734,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.0025173,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  },
+  "mistralai/mistral-large-2512": {
+   "modelo": "mistralai/mistral-large-2512",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.0057635,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.0051525,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  },
+  "meta-llama/llama-4-maverick": {
+   "modelo": "meta-llama/llama-4-maverick",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.0034382,
+     "exactas": {
+      "M09": false,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 2
+    },
+    "canario": {
+     "coste_usd": 0.0031116,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 5,
+   "cualificado": false
+  },
+  "z-ai/glm-4.6": {
+   "modelo": "z-ai/glm-4.6",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.0127325,
+     "parseable": false,
+     "error_parseo": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+     "exactas_n": 0
+    },
+    "canario": {
+     "coste_usd": 0.0112786,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 3,
+   "cualificado": false
+  },
+  "cohere/command-a": {
+   "modelo": "cohere/command-a",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.0303625,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.02691,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  },
+  "qwen/qwen3-235b-a22b-2507": {
+   "modelo": "qwen/qwen3-235b-a22b-2507",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.00170336,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.000771328,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  },
+  "amazon/nova-pro-v1": {
+   "modelo": "amazon/nova-pro-v1",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.0094232,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.0083096,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  },
+  "google/gemma-3-27b-it": {
+   "modelo": "google/gemma-3-27b-it",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.00090408,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.00088576,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  },
+  "meta-llama/llama-4-scout": {
+   "modelo": "meta-llama/llama-4-scout",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.0010757,
+     "exactas": {
+      "M09": false,
+      "M10": false,
+      "M11": true
+     },
+     "exactas_n": 1
+    },
+    "canario": {
+     "coste_usd": 0.0009069,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 4,
+   "cualificado": false
+  },
+  "openai/gpt-oss-120b": {
+   "modelo": "openai/gpt-oss-120b",
+   "sets": {
+    "sombra": {
+     "coste_usd": 0.00149964,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    },
+    "canario": {
+     "coste_usd": 0.00141984,
+     "exactas": {
+      "M09": true,
+      "M10": true,
+      "M11": true
+     },
+     "exactas_n": 3
+    }
+   },
+   "exactas_n": 6,
+   "cualificado": true
+  }
+ },
+ "cualificados": [
+  "deepseek/deepseek-v3.2",
+  "mistralai/mistral-large-2512",
+  "cohere/command-a",
+  "qwen/qwen3-235b-a22b-2507",
+  "amazon/nova-pro-v1",
+  "google/gemma-3-27b-it",
+  "openai/gpt-oss-120b"
+ ],
+ "panel": {
+  "titulares": [
+   "deepseek/deepseek-v3.2",
+   "mistralai/mistral-large-2512",
+   "cohere/command-a",
+   "qwen/qwen3-235b-a22b-2507",
+   "amazon/nova-pro-v1",
+   "google/gemma-3-27b-it"
+  ],
+  "suplentes": [
+   "openai/gpt-oss-120b"
+  ],
+  "panel_exigible_ok": false
+ }
+}

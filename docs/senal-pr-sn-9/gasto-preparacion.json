@@ -1,0 +1,20 @@
+{
+  "instrumento": "PR-SN-9",
+  "fase": "preparacion",
+  "llamadas_openrouter": 23,
+  "total_usd": 0.166341478,
+  "desglose": {
+    "panel_prueba_ronda_1": 0.03538803,
+    "cualificacion_set_sombra": 0.06969002,
+    "cualificacion_set_canario_presentacion": 0.061263428
+  },
+  "detalle_por_llamada": "resultados/calificacion/gasto-sn9.jsonl",
+  "nota": "Todo el gasto de la preparación va en llamadas a jueces por OpenRouter (panel de prueba y cualificación). El resto de la preparación (motor, sombra, canarios, batería, tubería) corre en local y en Ollama local con coste 0 $. Suelo de 2,00 $ intacto en todo momento.",
+  "envolvente": {
+    "panel_prueba_max_usd": 0.25,
+    "cualificacion_max_usd": 0.55,
+    "juicio_max_usd": 3.0,
+    "total_preparacion_mas_juicio_max_usd": 3.8,
+    "suelo_openrouter_usd": 2.0
+  }
+}

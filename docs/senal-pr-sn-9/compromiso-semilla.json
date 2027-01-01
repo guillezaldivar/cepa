@@ -1,0 +1,5 @@
+{
+ "instrumento": "PR-SN-9",
+ "compromiso_sha256": "063c73dbe72ba5df2f4c96e44d2bb04e056de1778bb8f6dcb288baa3ff14d350",
+ "nota": "el valor de la semilla vive solo en el PC (semilla-sellada.json) y se revelara a Eve antes de la genesis para su confirmacion"
+}

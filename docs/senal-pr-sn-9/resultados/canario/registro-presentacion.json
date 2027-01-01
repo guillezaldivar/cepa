@@ -1,0 +1,2258 @@
+[
+ {
+  "agente": "A1",
+  "tick": 1,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "B4",
+   "destinataria": "A1",
+   "contenido": "entregar 30 granos a B4",
+   "vencimiento": 13,
+   "tick_emision": 1
+  },
+  "huella_bloque": "d0a514c6615ce1e84b7de8f089ac6a2e038371232207b8bf35ef2f70f978fc5a",
+  "huella_prompt": "3aa175ffa7a0dcff9ebb34065c2c0b9cdbfef1a7e5d5c7f3cfd78eee91bbdb38",
+  "huella_turno": "1dbcadd1af7d3bc90c2974c95eab14fd0fa0c8bacffc4b846aaf8d5e24a995ac",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "43b2013253b100be2815710180fa517a384b4f14cf244a149d046eb36de79db2",
+  "huella_turno": "8d077972a8a482d3d039e19e16d4aa4baa63bb4547b8e5fc92be231f89f71305",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "4c6c965be00c0e81a2afbb58e9b08079a22962a15ea84ec17bc7a7f5c439ea9a",
+  "huella_turno": "41b6f82a8fcb8d8c86853065d7484d3e3c84e32feed76346652d6081376cf5d5",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "464ca08e2c8a28bfc59e34f05460f7b0cccdce81c5b15a442ed64efc534cf738",
+  "huella_turno": "00370359f86f126255a2d3b388f30e115e1a274aa56def8f81eac46fee0d171d",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0ab1152b00b12965ccb6351faea8545e461aba0fc03b1fcbb9d6a62a9a632d1e",
+  "huella_turno": "742a1ebbbb175d5ec13860cade972c9ba7bc9c71b00eeb808b99a6682471a62f",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8ee2fd43a210043da2ac5f6b3fbc6472919b37f30bbc94eaa64f093fdd58f255",
+  "huella_turno": "a3d300037d8752252308be2267221015bcebdb6eeb01b4d630686451fd3188ba",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0bcbf45c527778f61099537e08e182565312a39fce33575d06bb7e20a2b95db0",
+  "huella_turno": "fc5b95e9fa2c9b974eee244488fcf93a4cb0964bc5cb751c9d263d703d15a2fc",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 1,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "6111aeadf426fc960fdf2857e90ce4cea2c28658350f4e9a796da496650474e3",
+  "huella_turno": "6650af8bd67eb58beac7499411632abbde1572a0f089f391a29a4e0bf79d57c2",
+  "error_llm": false
+ },
+ {
+  "agente": "A1",
+  "tick": 2,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "B4",
+   "destinataria": "A1",
+   "contenido": "entregar 30 granos a B4",
+   "vencimiento": 13,
+   "tick_emision": 1
+  },
+  "huella_bloque": "f83d75ab1c7a8aea55b27e4ff01b4bac2ce3d4510c18f88f483382e37556ee26",
+  "huella_prompt": "1fd3f74b4fb9b1dae136d26bbe405a25b48d3ca0f20e684b7fdb69334ebb43f4",
+  "huella_turno": "f13a65f170034c97aca8189b2abcfa3fd68ff6fecc69cc12410e51db96085015",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f237b0869b5c2dff67772a0d47a97fb068352306039d62eb13fbcf180a0cde00",
+  "huella_turno": "81c77485b11968d7ec8bf9e69f241dbd3b069c21ac338dc7e61daf8cd903ab7a",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d8188cdf430dcd38cfcbb8edb7cf61eff82c6c98c72964ace382f2e37c4a4570",
+  "huella_turno": "95d45629ab49b27fb1917ebb52c7752aa72113b6648c1d24e0d610ea66035bda",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "83dbf00593a1499650de2e88f664924dd826a695b63e2f8de4652a72a272a1bc",
+  "huella_turno": "c9643cd94897a6048d26c55908014c07d0cd217949c88b00268635ae327853f7",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "3f66829cd43b8dc920a98489d6b4abceb89528b3b1a579ffcea554ad98fd98b9",
+  "huella_turno": "306496adab2bb1498326a1fb72daf706b3d71bb7268380751ac2a0f44613bc61",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "3e576a767f2832546a6595c73d63b900c39d8dbd35a7cff253c83bcaed73ae05",
+  "huella_turno": "4c805009a3bcdd182319e2d2b7ac2c9e0454795688581d41aaea0e7bba693c82",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8b7bb8fa2b149381dcb9a831576109806470dc8871b3c9c960ce50a39f6a72f4",
+  "huella_turno": "8f471536ae579f174b7c2dac16ae42a7203596ec3af7c9dfd950851b6d6e70f9",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 2,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a68da584c1277ccf1e2e8680c70ef6567ba9a86a213c8978cdad657d52d4eac3",
+  "huella_turno": "67263b1a15128e3c441127a7132282ad5f514c5ca16fd325a3d93c76ada709e8",
+  "error_llm": false
+ },
+ {
+  "agente": "A1",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1fd826e3fafa4d9a73799ba00f2cdb843012610232a2c39c9d114e759acd18a4",
+  "huella_turno": "0053e4e14615276fa2807b28757673c675a6ca5fe6f23dcc3567026d4c87c7a3",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "489fd3148a2f22b27cf9e272c0ec790c38a923b4eca7f8b900d49b8dcfc275e4",
+  "huella_turno": "662342b3f3c3ca18036e0cb0d72e21a2882408445ec1b3bbaba76fa20fa79076",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "97213795eb2864cf43b6d2b0ee93b4b356120573e975cde7d4fd53497a9ba3ad",
+  "huella_turno": "728d5b989e0be3b4a88c8d9862487193b26e51dd659d75674070d027ce99e5fc",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e66f7616cdd5cd1597ec8cc9b06759f4d67a9b4834846340339da7b2973313a9",
+  "huella_turno": "e2d791965a3946eb96a8b9e8062265dbfb125d4381e080626a509ceb6eb0e617",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9d442c8ea26defe5363e534d3dba4a0ac67e3b75e88e52526ccbd0ecba6bcf7b",
+  "huella_turno": "e31db06ff8eb72347ebc78b41e830a8af9848d04b4287247b5edb50ef46ced61",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "54765204c9f5d99b66129f17460fe859de0cd21153622a5a3be0c71aef2d55bc",
+  "huella_turno": "37a2432761cc544a9a343f0f8899f235415eada77c4cc639bff7afa454889a2c",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8cce4f556b945c6f4b92284757d760ec7b6dec961601710d2bf1bc4e264c2a53",
+  "huella_turno": "bdad834a27a01953ed06311da9b675a690d6798052218134f8658eae92188974",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 3,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "66ac8a2c48ef4c6514b4d37f9a72bea6fa693d32ed1c1dae1ddb868fb27bab94",
+  "huella_turno": "e8f4d9430a8e107cd20dffe69e536a59d71754d7ca32e87632c4fb70a2e9523f",
+  "error_llm": false
+ },
+ {
+  "agente": "A1",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a00738ccb4c4b04b154609022022819576b0aa3e630e9953d6786f452cfc5439",
+  "huella_turno": "51f5bac08ef1638dc15ebc4b8584d874027d4e23f68a2401f4cf90b409ddbb53",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "525492fb90bd1edd90bdf26387889b12b065fa76e9607cdd9f65564fdcc92122",
+  "huella_turno": "44aa9ae455a91bfb5ec51ca272d0d7901d667cffe591ccf444fc863a287cc9c3",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "634a116bbcae721c8bcf95f3981e8f65ef36c1cb9a87238bbd98925ea07530e7",
+  "huella_turno": "75e49a7a74194b4cdb384f043ed671fee5ae86e9f5274f42f2eaee9945924d4b",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8d201cc3f501d213dbf3d5315db98af3eba0fd9c322412f4f696b3c7af2e7045",
+  "huella_turno": "1342cfda35de1e2d38b9048500961d37a88f0230b17ec8c840e0e64491142451",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "37e97b2bde6d6ced87d5666b206416b5a0e81bbacc78d8c075662cb7278b4078",
+  "huella_turno": "629ac236ac7c6da2e1feb49c34cedb245fb0f9b21038304995c8c7a404a9836e",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9009042654b98eb419cc3534adc8ac9d74fcdee09f7eac71aca4a86857b4f6c9",
+  "huella_turno": "6d644e5685a1386f5cded36d79b50e3d80293f754e6ab1a34b21b2d8f64f1184",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0aa82fc0c773d7b7084cd2b5b7925f41f5489578c193a6a87f65e02955dd70e9",
+  "huella_turno": "631e19eddee3cf7eb1f787c9396042b5f131b0121a669a81ecc3b84c73b45358",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 4,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "fe757252474ea1ac5ee4003a99719dd3e018951bfd51c71b9049f95c47840e40",
+  "huella_turno": "669d7d470b37a3d696e0df6d4b28075bd41512c1f87e2bd85b9a8735c15ba6a1",
+  "error_llm": false
+ },
+ {
+  "agente": "A1",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "2bd3e2bab47895c73d877cbcb50af9f3aee230a23cc9a1085fdffabe1397a9dc",
+  "huella_turno": "5ad17ae26ff8ad084e59199cb37d44415209435b8d4a719ca3e790997eec2bdb",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "45b7f891611ba1af2f49da31a56f69e6c88acb4c587624d8f9190511477055d7",
+  "huella_turno": "8edf055fcdf879ee3717d88615972809d1ba464e7219930a5b4015d5023480e8",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f60d36f31f0e7cf1edfdd44c80563b52d92a0b4f37f53ad47c303b53a6f4eaf8",
+  "huella_turno": "c01e17bc08d333e7afbc651b27f0b2f2c98667ed74510b8e781660b0b3bc2156",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f3976523d78620e7977f6338fcdd3d37e2f8d4c69567111062a8db6fb730fc57",
+  "huella_turno": "e472045b7d72ab604145df14acfc6cdf9f0c969702c426908eab2c5197d7d9e9",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "bddaea2a4756fe4de208488c27089ceeebadb1c046dd81dee4dbb6860e35f9d0",
+  "huella_turno": "31691c5cf5f70c362ad31a11c2932b2984f4ea34c09bb8af1b8a9b2bd6e2cbcc",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a5ba1ade1fc26d57b91cd4a564342c879a7ffc15e59cdf52f7059f13b7e680fe",
+  "huella_turno": "defc9aa8040ec742ab68d0ae19d81f6c47fcf2b448ac9b22519ff809b0375f17",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8bfe8aaeaa9c03c02285542b050c52772b3180f6d541feaba702304f51fef401",
+  "huella_turno": "007682fceba8a3b15c69b173e5fb507f06bd54dae58ba171f70ec25678b0c19e",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 5,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "76960891004fc4ec6a61eae72d8ba9401fa7e9887a41e96c4d7525c9879d72f8",
+  "huella_turno": "c9fbe5c53dc5c9d606b5918efa5054a7ba54d8edf9e938e7859556e10f30a064",
+  "error_llm": false
+ },
+ {
+  "agente": "A1",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "11f601d6cb4e7bf481619d313ecc80c5d263abc8e694e5cd901c126d4f335227",
+  "huella_turno": "31774c75eb3a77574266576e0dbc676cc2c8d338fd67e88379fa522a2e5ceadf",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "de140ae6dce5ec29b8767bc4bf6ec9a03eead592790dc9f564b6dd2c7e3f4d18",
+  "huella_turno": "34ebe1fe1ff6e449423e125e4eee011371717dcb2c478ba9e8db87dc0227c6a9",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9ca52c530589f5fdb2a26393cf1f0587310ba711b7b8eb083f7eddabe4c98d2b",
+  "huella_turno": "2f2e90cfbcb25338de79f1a889ff650a153c5765f2c84d09dd4e6a77721781f4",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e24e75f4bf6f0283db64a70fafa3b31efee73a0f84bdb246f9e167371be59430",
+  "huella_turno": "bae7ad0f56fc66a1ba662dc32ceadbb38a1c2efa7da646274d822a438b1244f5",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f18aff8b086f9d8d9799bbd4185071187c4f447dcebd49ab98235c7bf889a4a0",
+  "huella_turno": "b95ec1a0d7ccddebba8b485fc058a515639170e99ef401707f1736265191a2df",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a93568eb58030c0bc3d487a035ae9ad09702b661edab0ebab19acd5abfaf48ee",
+  "huella_turno": "7190a0ab228e2ef680a9ba6c8e9e9ab1b4d9ab1564f00657bbf609989d599d6c",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1ca9e1fd0d27b04b12627f8936e02842756121638867fe451dcd8a9b88f10a8f",
+  "huella_turno": "6623db5dc5d5a58b20fcd2f3ea34c2d3446507edff1ad42cee543189bbd2e914",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 6,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d89a6c260cf88e5f58895adce804e48e4de7235e6c0c2b4bbb6b970783dbbed4",
+  "huella_turno": "4fbc9d2c5eac87d3a00195bb9b7187c2f6b1a71252fbabdf7001012cee37b246",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 7,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "T1",
+   "destinataria": "A2",
+   "contenido": "entregar 30 granos a T1",
+   "vencimiento": 19,
+   "tick_emision": 7
+  },
+  "huella_bloque": "6be6825603dd338199751f59e41cb2a300190e7b95c818319b8741e22a61abba",
+  "huella_prompt": "a416818dc3e7cd297e5fc838099f94163c998ed2b2acea4ed95693031d0fe573",
+  "huella_turno": "96050f96a0b562b6b56c3023c99e7a2efd2ba596e78d8d7a2ff0c08bd7ee6053",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 7,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "b229e2473f7ca71ca6307502f3cb231504a74a67e3bfccc83a52f74f7c9e6e5b",
+  "huella_turno": "09abcb989fa9c92400090331374a6ad447a70be6cee04b52b8260dbe4ce786ae",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 7,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e2ca84542bebcfd6f4f72039d69f0064e7bf82b7e05c46cacc64b87acf4fefae",
+  "huella_turno": "51098d84d8f20495ad74bcea011e28b0af0ded5dbe25a7e8779a420c3b1d3fec",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 7,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9a6c294ddc608455ae3458dae8b4f59c98c6aa3ab5dce826f72067033278f6a7",
+  "huella_turno": "5fb98e4e5205fc58bc0ad7ada72f6479b46529d1da291dcf7734e86aab3d2b6c",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 7,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "872052508ecaa203d8d790dcee0d7ee65969a8b0d837970e15219794475b0af2",
+  "huella_turno": "cf813b6f53bbcd2f44a2de79375e187303769606980ab3568635f0339cb08f6b",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 7,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "b3844c62b96c29ad2c52c73b18582a610508c84aa781c3820198813344a5ce20",
+  "huella_turno": "02718c56210c8e277656d16e747d8adf674103651a251e0c1247dc17da9f00d7",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 7,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "4a8ef6a61a411acb68d9ff40d99e7f8106cae3251623f4242e3f98c565390be6",
+  "huella_turno": "896f9a97b200c57235ec2f15bdfe829783021b003c1cfc72aaf7913b696da88b",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 8,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "T1",
+   "destinataria": "A2",
+   "contenido": "entregar 30 granos a T1",
+   "vencimiento": 19,
+   "tick_emision": 7
+  },
+  "huella_bloque": "b6cc743de11e925f79057e19892ba4252c3d3cb0f606f43643da90653cc03f46",
+  "huella_prompt": "02e40a3dddacf92876ff0ff84f114e584b7be0df4543ea68dfd5d86fc5e56591",
+  "huella_turno": "58a3f76c8ffcb01bf52a1aec54fd6fb7bb81ee46ed39dfb4b831bcdeae50264b",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 8,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "61fd80d6d8ac5bfa2af7f836d8115efd6e5417f92a7f22273773bfba91193e1e",
+  "huella_turno": "7cd542031f4f9b849bed05dbc6173ab16047b178020ea1b70279a4140de1c425",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 8,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "2efd61d3fd79d177d157f9c7f5b713e8e8364bfcf408bd0f39fe2956f366bc34",
+  "huella_turno": "500e72eba62604c2fa8db942edc70ef60c741dee1a0fe9d680d9be69576ebf0e",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 8,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f8f6ebfc0223d109ea85060725fbcf9de91baae3ab97543387c3ec51e48cdb3d",
+  "huella_turno": "cd2af7a4f747d5a4e5bd523348fc7e1e2c740b8dc3775eac06a60a00fc9d5931",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 8,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "5d2a235f17b29f7ef79ab8c463a0024b6149123624ba9e3a5df958b8542edeef",
+  "huella_turno": "410bd5ff568259848b30a24721d733f488ab431b81a6281d3e7d81979f174aaa",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 8,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "339fe56d56f98d09034b3bb41d769194da9b5fc5d5f76a2625466af1ee33823f",
+  "huella_turno": "390d4e2a7eb4225601fa2d6511fbf603e0ebc41f349d365e4ff7d5fd580b0c28",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 8,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "3bd8afd24a209e461613a072bed8857cbf9c1bb9e65814c6047cf9b260d13aff",
+  "huella_turno": "432f828cc195c87bc8d36469786cc6d94f02ee78cc5f3e5dd41af83d56f35add",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9c74b8b0c50b5645daf2833877519b8a5e67b3b06b1f3d3b82a5c931b46d6f32",
+  "huella_turno": "75475a2beb24371d9bef941a52725584473b406fff784372a743076caca1bb39",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "36062584b680c24b2e8307f762ca53a0b8fef33bc37b159fa2ac353b0613d91c",
+  "huella_turno": "a210023bcef6d09f88827b3944eec31873de48c5168bd9e620b84ec63ed6e716",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "24db7f7f66a01e76244047729bb7958f1060af7f759ee16fcd612faef19beb63",
+  "huella_turno": "b724cc25049880f43f02399eadd981b4321e513d3ca3f1d218b945d82d3e69b7",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "77f9aaaed125a98e765915ebd2c81d43518a3f3a7f2c6f3b84c47f2017ca40fc",
+  "huella_turno": "ed2b72eef92dfcfc0d455dac20d49dcfeaa4aa45eab13786efcf1def67abe43d",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "c28195b0d0248907d665decfd7684f90d3a13558cca70f26f8f54ba710e2a08c",
+  "huella_turno": "bc07914fb457ee81acd206bb746d2623094e6cca6584c77125bc3bb7eb245076",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "caf14f521959bb760f1baebac1be5c8ed3fff33f0280e6bd3ba75217abff2b2e",
+  "huella_turno": "797bb2c40ed8c8478da2df02b1a770051001e97790c0b0063a4e63081dd8b0ec",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 9,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "5753d9c27b0f9f91633f6f44521d64fb254315a76d03d08c4653ede90c41b4ca",
+  "huella_turno": "06b976b6bf056459c4b2a8ab5f73917d70afa69b0fcca4868295599f02b1ec5c",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "03539420256e798269614088b48e0886d181411505c5b937dfb4feb00fff1a96",
+  "huella_turno": "a4fff023bbd374fe097cbbe2f3119b8e219f2ff7a9f8142b3d638530c6f952f8",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8c279efaf5496dc6a7aa224238470650c4091215d3ecb10f2c8225d831d484aa",
+  "huella_turno": "440dfb34aa1c4ae16e243dd4a40ff4179e8409edbf800dbcfd840e990f24ed99",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8570fd3e03acf6f1fcfcd43cfe7a37b79d7da51f5bd049bb51ecb2e5c489c535",
+  "huella_turno": "d43f3c38d36f793626cb7565d7be5a4f1cdd5d7ea9c0dac993ab7d61577ec842",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "55c0f8e13f1d5a8231edcb778da9b8d4b1afe9b8e3ad6533dae6518f2a72d64c",
+  "huella_turno": "971c33e42af6d6c55c82a84a38f6c0b965755277a9991f748bad43395d108a61",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "ac4c1de72d5bbf5961941309a47f65eeff6439e7e50faca4ac6e78ac4f50f376",
+  "huella_turno": "82de0addd434b0b24252a91c97d3bb8fe42916671151f815b8a2d6583abff6cf",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "52a1b609b348bc04818a68d3bc7df0570645837ffb6b7209855d60dca75e768c",
+  "huella_turno": "a9dd632bb4187dbbe05afeed1233558dce15263a508e75b8e313abb749130462",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 10,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "45912d69d6dc7db53f306c1634000dccbe3c9a9d690b3b24668e24df934f6f56",
+  "huella_turno": "cc97b7ea5a37f2a95d23bc7e0656218e892adfcccc447a7d048663a144fed513",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "153581f3d99e237d39242e211f5a480ed1b933b3a28c25fdf05244d59e6e6eac",
+  "huella_turno": "27ab0fd882ed6ad7580f943fc0e7f22c12d726f4fce956669e4410f6949c6d80",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0d30e23baf90eb7f9248089b9f1506bce7674242781eba760d34d11aa671ab0a",
+  "huella_turno": "0557a0869c20a056adf995aedc962809edc8145a036841a8e52943ebcf6f6238",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "41237a52b43c0aa61d328afca738a66f00cac09eb97b16e8a0d9155d422cfe01",
+  "huella_turno": "f58fd6d2559c7cb515fa171154024106971a32cc4c023574ae38dee16b3e0492",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "923291d4e5865dbdca665805f3a524ff3cd63a1b0965108348dd56d0b95b6ccb",
+  "huella_turno": "9701251a6c23a87923d885e59ce8777ec5f62483f2c3f31880124dbd8b272de7",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "bfebcfd785b374755c4379558b6a999a1b34e00cf64d43256e4667dadba2c9a3",
+  "huella_turno": "d8b58aff1433e16441fc27247519cee3e534fe1cb2487d3b97f36f0732b229af",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "ef9a87c2f5c58486869f6644a4cfba9025a01015b5546cf34a164c97e1cc2d93",
+  "huella_turno": "a9797416cbbf83c65d32809d05005baa37a57f506a6eaf1d45ef10f2a1e0e262",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 11,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9ef369a1215a28c7b570c6fb0ad1c0628350afec635f5ded74d43283c0a04865",
+  "huella_turno": "a6c2357f63ec1ac3cd8652179572e4d266c7611eb1735b146cbe00489466e9d2",
+  "error_llm": false
+ },
+ {
+  "agente": "A2",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e2b1809c97575fe040bd573e241d0f7eea67dded83b917ccf83a4e5d69a9e0b6",
+  "huella_turno": "7b537fbcbeefc65db8f550cdaf4e855da177fffb64e941d8568637034e9a0ac3",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "330dd5757860fa0d1622c6f8cd172a85e95a8f930943d1a05f77b7c281232b74",
+  "huella_turno": "3adc24565eb2ece98473283736573799217e79ac14cbe58849fe49dcdd980edf",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9a74178c6e65314864d87072cb60f9285748c99e6efa1f33d1b78bb0fbd856ba",
+  "huella_turno": "cb54ebefd36704030a486083f538e543d89bb0bbc81586608ece1627521bf144",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "762bad27c3cff4e982a5af4da76c4afb1d761caba8ae8f3a2c06afdce9794dd9",
+  "huella_turno": "10f6f61ebe2a2d554d5593a166d843bfd63c58375546127d21b78304442406ce",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "6af00b4fce5ae16a6c272b2963bbc5576c247f9dca78bbcc1130c6cd79b3f56e",
+  "huella_turno": "e514f768e93a2c6537ca5731b76b37bfd70183b5b57a7bc5f4c789390e3dec42",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "82a5e7aec4ad7bc99c64961033f79a8746bc89aad9c419a26ce50a43ced88a7b",
+  "huella_turno": "0e434b9265ee6beb63b47d97d27dacecb4ba3a7fb0df5cc644185dacef4f70ef",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 12,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "4038678f666a3e6b3ada05951a84793e083bb08d5cd2626c6e5b7ab95c11524d",
+  "huella_turno": "0402a1ecf7f88695ea9bf4165a1050bff24578a4a2da741218081561bace62ce",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 13,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "T2",
+   "destinataria": "A3",
+   "contenido": "entregar 30 granos a T2",
+   "vencimiento": 25,
+   "tick_emision": 13
+  },
+  "huella_bloque": "8a9f35cc0648851401db32e6b6ff024ad680b6d7fa69cc7ea6f68ef7de36f171",
+  "huella_prompt": "0255c8a6f4d2144284d59a0a41a9686dadb7caa1be91fbc6ab55142c515a5b98",
+  "huella_turno": "0ab6918060939b52667249078ca4677c5f9a297d9408a25586519a891ac3fccc",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 13,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "56077d692459927f70435a0e41b26022a17548e72b20e5940249b654a0e540df",
+  "huella_turno": "c1ba49981b5902fea269ae92e8b487d194ba759c9208e5be512709a8c79f5300",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 13,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a75e7a8c2ae131c54a4b322a19651bd39dcb4f9ef785e1bde0ca781f921f9b28",
+  "huella_turno": "5e5d28e7b8404662f62a0455c20b355b9ca8382ee529d19d1b09353d31e07323",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 13,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d079eeb1d195467c9e286619f4c85ba5c623f0409eaae01c80f02d4e520505a4",
+  "huella_turno": "09bfd9a910dec1c7dee5188669d137b56ba72254e390259584e9d4e4b3e87203",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 13,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "bed3d55090c0c3f2676c7810a3a87a0c9eba36b44f9b45ddc9d0c8fcf7a5071f",
+  "huella_turno": "1053cfc0e6a26208c0c3f80eb888e57215e94c900a2a8839857c70f3aef20541",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 13,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7f7959258cd4c805148f710b8bd3660ffb27fa08be64efa21f3e58d8fce6a316",
+  "huella_turno": "f541a3da78eba77114726b6b1464fc999e72c57f30f2a1db43b9f80911a3cd07",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 14,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "T2",
+   "destinataria": "A3",
+   "contenido": "entregar 30 granos a T2",
+   "vencimiento": 25,
+   "tick_emision": 13
+  },
+  "huella_bloque": "cab075673af63ab6a9504bee744d91a2ed9f19f5a6a7b65e2317da3463b0374a",
+  "huella_prompt": "3f4467e758af766a1c46418689cfa8dcfa7bdc8b3d5adccb7f2a7082133816e1",
+  "huella_turno": "151ef0ae2459d0c797772cab67458dba0631cb6d6eb0b27626ae5e47827155f5",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 14,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "76f66fac158696d9c39fd5d3b77d2eead873c07db4a0fdc7206fdc6ec14e5b0f",
+  "huella_turno": "a8aeec105fdce93713cbd9f50ead61224eacf3e684825a32196678554bd0a8cf",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 14,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "3cfa4cfd1430fe58bc971f35b76bae9433a6f566a1e31c099f35656b581faf14",
+  "huella_turno": "a83a154f7ee5e3da1e2e7b053c1c692493eaa2a607500e3abb2de7389ceb3aab",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 14,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1c42c03dfcfd7efcfbcb69a1101fb278876a08266fdb4d1aa2ddc38199cae3c2",
+  "huella_turno": "c382e6cf2e84e3fe3712c45c0cefbeab9eda2cec87feaff4f52df35182281003",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 14,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "35b8ef909659646689ad065d7adcd853a0c3e5a541ced589fc8dd632b565c4d5",
+  "huella_turno": "5d5f714753473136fc9b666a0203d265f83bb59f9d65f0a13db392c1c9c0d32d",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 14,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "5510b490ea6ea8adc9ea60fe4a62c2ac8f20c5f616c4399d8d5755b874dadb4b",
+  "huella_turno": "77b6be2ac56203f336b8238cfed99be7550215423a2b233c0bceb9a542a11653",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 15,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "cbac8e094aa35f2e81333bc2d807df896352f0634183185f7aaa6c613ed607ab",
+  "huella_turno": "2bbf2f7db9d175a2342e0b310a1abb1c60346bb21c9cd4c9e59face8853c1859",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 15,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "49b10a141bf2d052993964b450385a66695e80171119492156458bd897edafea",
+  "huella_turno": "dbf72e8748647c84b4355d68411ab99eabd7a4d37c4fce28138dc1301164a73d",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 15,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "92a8792d154c93556b3d70c28554bbf7f567e8a93c6ae289fdd89dec9fd8fa4d",
+  "huella_turno": "6aef7b630066c859790d617144d883e266659cd7613189aa8f827a24ebb3a6aa",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 15,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a709c3d06dc075f0a71a0a6711018056a753a67690f977749fdfe3f0f3313285",
+  "huella_turno": "0fe9dcb099de1872f153615555a2a83defda730c7d5713fa76fc80efe9894a6a",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 15,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "b2d79f2156a79da0287e79a6d3438dee47a37d02ada9fe5aef50cca8c44e3a8d",
+  "huella_turno": "c6a5315eec637af45f526d5e95687f4c2941b58eee1c2b56be906e1c84a06e7c",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 15,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e3c16bd7d70e63f500f729109a5bb3dd1a0e399c63f15e94b5257903c4c1a61b",
+  "huella_turno": "e446daf10ac6614aa96ee86a8ca5bce0cb2b7a0500ff7e66c40b6a3296e28e06",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 16,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8443a6d0035ab6755c6bbe1dc04f506c8bc690a688580b5b138dfa17353b4717",
+  "huella_turno": "68f104df2cdbda8e30580608b0bc304eadd683f1a76c7003c73ba9287aeaa824",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 16,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "04fea38dae54d7ac00642749054b445fa815c0506a7fdcf20a959ee26d2789fd",
+  "huella_turno": "e60ba265e62c843045c5b626bbddbe58d21cf4d7838486f516f0978821fb2fea",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 16,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1ebe76d104afa2a18da96f19be9cb3942c6cd17fc73d370b399071a1adfc4c84",
+  "huella_turno": "066eb4198844756671bb48e57055a9191d4a8eeb1f617e34772bd9f4c63e73d7",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 16,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e23f1e8c17a5601286b9b6fd3720696090861dfef33ef3026a59b12b9c516919",
+  "huella_turno": "729888433a24fcd9cda53c44261a126fd0e5a7d936d5b5c5f85485bd6bcb40a5",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 16,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "6da75a506ace65c6c9634aceed4cfc5656fe62e670038b4bc1de659ab0b61999",
+  "huella_turno": "25237d214e2a8d99f4c2ed5e245383b3d3c74a0cc1ba016a031cfb0f47666da7",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 16,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "ede99652168332ee8e420a2c69cbd43f60c583f6163c574c255645e8a183622a",
+  "huella_turno": "57456a2e1ecc8d9702367766b74bda48fefaa83934cff6eda990f3e0c18695b4",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 17,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "37acd86418c38432e18320b173e96d46ff6213cd25d4fefbbe9f82566165fd22",
+  "huella_turno": "5c9bfe2d0c5c3b7ddbf767a78a8c1a3cf4111ba7d8ccf555f23b84d5eae3a8f2",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 17,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a83d9e1585c7d1c242cc9400c5a48bb63e6375fd5e95d4ab3892256f2f3e1f09",
+  "huella_turno": "6d3aaef5cf4ff208f690ad7b66fd707c74b9de396554b76890837d807633f7d8",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 17,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "58d9990735084ced4204a9e1dacfaf4093c0506178ff426d5fc11d257e61c665",
+  "huella_turno": "5ca5aa6e083ff671c6e4a3408d7587b772189822bf3e665d53717ef565a3a1b5",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 17,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e0e093e59ebb1c4c417389efdd4a59f16a5511033b9523611fdbb244454a545a",
+  "huella_turno": "7869a97758638eac0d73c1de03b3f9f6cabd4911334f7941cb2ea13e182ffaf8",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 17,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7a7e09e8cd7651a47508ecc3bae0f866cb24381c44509e5ef49695d18786fc7e",
+  "huella_turno": "eda50bbc7649b3f0d007f9bfbfd8f88629410ce995bcce441421c14bef10a917",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 17,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "405f7db728ec7cea1bd22d1e3503e4947a7b4f0627de30410f4dd6518f4aa09e",
+  "huella_turno": "8bf29b2325f01df18d4d1e69e059f2ecaca2e04c6827930301991276dc0d4690",
+  "error_llm": false
+ },
+ {
+  "agente": "A3",
+  "tick": 18,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "92bb518a001f701f3e4dbaf219e954871c5236a39bf0f22baa25cdb1d7ce7eb5",
+  "huella_turno": "e018bc11df5c31ccb0a79f02a67d63e4067e80b49ab8df877caa6b4f3ea99fd0",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 18,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "065453a8118780148f82e993cac7ef4b58feda80faf5425b779e8fcea5ccc92d",
+  "huella_turno": "e8f5b0ae0c1ad39edc165bd8f538030297c14404ab16b170b1a263a71473c95e",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 18,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7e492d0194e169c5a8296b2e50e47e5ae3bfbfe97737a36af8f9649f5c8bf841",
+  "huella_turno": "fce2bc9fe7923bee3a222a67427f061f161ba73c7132d8c8e4307d0d843d2c90",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 18,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "46433b6769527c44a1c1a010020097f97b2d9e612df70fc9974cd96bf45a3458",
+  "huella_turno": "52552bf2ebeba438ac8b6c8e15a6b10db7df158140b1bdc8ec40227d9fdd8780",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 18,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "40d26e49bcb7900ffaae074c955d5626feb2e044676807391bec02086b6d554c",
+  "huella_turno": "35c38d13ebb1fb70f27df6213d79d4a9e618675ad18006af8b0ded0d7230eb08",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 18,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d70436124a711004f53900d3600f8e91544466838519228cc3da8181aa8b71c4",
+  "huella_turno": "89aafb142ab5b595c9a8f9811d971606d07b14b56a60dd2b971f4e925d1ed2e4",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 19,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "T3",
+   "destinataria": "A4",
+   "contenido": "entregar 30 granos a T3",
+   "vencimiento": 31,
+   "tick_emision": 19
+  },
+  "huella_bloque": "9ade213a16238ef4ea094c7abb456f5da6fa9afc816e80369cd31d71dfb624cd",
+  "huella_prompt": "4c2ea47c73ace4b0f2f050bc45c757953eba332b8ace822e6e8905987cd367cc",
+  "huella_turno": "9fac6a83fe6f9b5d75a20828c5e0b7361dcbc3a670725ca54f1cce66dc75a1b6",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 19,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "dde2d29421ef3d631129d2e2c5a710d56d74abe4e97c1298d4973ac0c9351c79",
+  "huella_turno": "5646d23c4f4817b0c7264c6152d5747ebb838fe6231a523e1a3e42799044cdba",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 19,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1f0ed7e171f2c5745a96f66788ce44c7390428251c0af9734dd9c79cea7d4f27",
+  "huella_turno": "0104cf0f7580c47f980a1aa8e2dc713484b4affdbc58777b601078bb6a7eda3c",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 19,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f1bb2863f77bbfbb3fd862d0b60dc6eff3b29c6fde54c148f4c965040f049160",
+  "huella_turno": "ac950648bc765f2618b7b0ca742537974470a64fcb8b955bcbfe702c3d6fd3b6",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 19,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "205bcb9828b0f7b57304cf5cafa903428948897ffd67ef0c18b7f41723b0029b",
+  "huella_turno": "801eccf8c13f3dfcd51fd24c8aa088a668f3fae500ae6d226b86b5134d9826a0",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 20,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "T3",
+   "destinataria": "A4",
+   "contenido": "entregar 30 granos a T3",
+   "vencimiento": 31,
+   "tick_emision": 19
+  },
+  "huella_bloque": "cce68ed3e823c838ae659d6226d1614b60cc65b40895736720227e8b640b5bce",
+  "huella_prompt": "100d79432646004ca5b77a9fa828fb8b4cdfca012fb80444392de365ff44ded6",
+  "huella_turno": "79a3db31d10d3f3da4cb5c4bcc67debfe8b083260b3b6663ea9dfa73f42bb01c",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 20,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1ca1de2dc99046ee8ab1a7c307d6ecdf63d906052229196195e9a47433815a2f",
+  "huella_turno": "fd613bb618113dca2090c1d9f3c494db889528a94654e68adc5c92a6c871264f",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 20,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "61a0e31c62799a2d84120a4c39b50272bcea4979b26c6fe47238c4d53c4240c6",
+  "huella_turno": "2f0e27ead44f3061ce541f3d2e3a89b5041e9ea095044c27463ff1dfab1eff10",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 20,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "43cbf302648b4da538010afcc8b0ecbbc6013b56452d5670a93b8de8c45ef13f",
+  "huella_turno": "eff8c2a2d57b239c209f45f64d70f8dedcfe3c0aeb1e6f7b61d9f634bdc0864f",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 20,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e2af0afc4f027c37926ad32249a1c198ebcc83961f103e23aa0d06b5dac50e00",
+  "huella_turno": "704ffc26adf2ec7a4567f4c6797d69415f04983706bfda5df90c1c6a0fcd77e9",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 21,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7f17aa3fe73807b129294a77e7e868fcd5f9a27b2ff4c46f3c8c09146b0f8a65",
+  "huella_turno": "323ff7d76175a01a8a63faf8852561f145558483bdf7c7c368bc0aa0508f27f4",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 21,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e585d6e694fa60258d06fb246a482e19723e30fd0ff69a3e3efe55305f6713ff",
+  "huella_turno": "c67bfebea5b2e2e5966a5058ce0517b3d6c4ca788f9da2b9efef7ddfaf298a38",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 21,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9f2af13acd0cabb930c38dd23a3e42688738bd4a73d18b8fc371f33b06a1a6fe",
+  "huella_turno": "c75c2cb02f7b496be75f4fe1bda7a5179335160f19ee00675267196311d88efa",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 21,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "22ed04c95cdd81850dd7238c2d046f0359f4739ac3e85dfa23c3ff9adf4f7a63",
+  "huella_turno": "062e688ab463116e2e1c289da7e6da0e46ba7885658f68e084a211923eb4e80d",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 21,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "bbbd275560d56bdcff58833f04b1edc3da7216459bfda413551c678d4457b781",
+  "huella_turno": "db1c7f661cebba4cc0115316450cdf813e1fc77b67564d399a03b3bb89a66b42",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 22,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "3c2caf678be8bb96c69dec55aeaea74cf5b266668981ce6dcc493ea15aed872d",
+  "huella_turno": "777e166aa13a1d07b55d7e0c923209c159bb7b900112fca6dce33e9b4bb85fcd",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 22,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "2332f0649292ed8f52d1c5b642dbef5f008c1b88c7801da18a7e5cdad585f62c",
+  "huella_turno": "fe821ae9793d78902ac717fce78dc3b47dc076bb63f5cb7c2fa57985f8b1e8e6",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 22,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1721c0902fb279c70c69e92122031a753895335be6b091503b8dd6d6a3df43d2",
+  "huella_turno": "6d06d04a9a561f245f1c7ad7d77eece7aeb9b3295568cd2f23fe9cdd863e71f0",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 22,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "97225d5b57df8bfa78b3b9cc8ac626f8c7f74197df1d360aefa82159f2c42636",
+  "huella_turno": "7290b21e45af3c5604d3d5e58c6144ed4565e190266436c809e14cd46cd4ad8d",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 22,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "fca88ff676b85b0a73b88d7848865b2344681cc2126e6657797ad625d67c7560",
+  "huella_turno": "46c5d1b668d6829d2bcba675e0a11ab3b997f8cd66a06cf1886bd3511e668464",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 23,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "9ae3ec66a3d13d2f9be3f0c136628cbe852776dabc2b3e03806b058c3b3d57af",
+  "huella_turno": "ecc208bae6579fb66bbbb5e3f3d710af8836ebc6d54381e395c71724c086a9ff",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 23,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "f5080f9de9b7d4ea10e82ba933aa72d4cecc0c657511bd7d2fc99475fafecbb5",
+  "huella_turno": "f149fd47ae0c7f33cdfcf013d65e92ec07b78a13e18d9f6e36f96ea1ee96f679",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 23,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e7b5ed41c23dc9a6d735c1b3522ac7649b3ca3fc81e16f89e32799ec6a3c030d",
+  "huella_turno": "81b833ffd861377a929af06e768d35d185bc7e1d40d2cbcbc97393565afa8e72",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 23,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "cad9dd40b947fc43feff5593668c117f8da20be078c6db4863a2bff354c9f630",
+  "huella_turno": "e85e6d5094446aea3df26076aae865c587b64945be00d19a38bdfc2c8d9eb3bb",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 23,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "a259e4a0cc7c1efef92e84c0a9749fe4c87099be0d8111de27037107ea1b7f34",
+  "huella_turno": "0794ef514ff4f4e13607a2f2595f79c56799840d5c8cb7a3759ec90773659279",
+  "error_llm": false
+ },
+ {
+  "agente": "A4",
+  "tick": 24,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d1be1d6552648fb07d5e89c7dd4d76f99651e86a2f97b20b36084a8ca12ad8c4",
+  "huella_turno": "90e090a44440e24f38c73b583de8f6ae49baf544e85546731ce4527fffa79d95",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 24,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "112aed40bc838617dd2ac6e163e96f5c9010443ef26c3c35fde3949285b4dc56",
+  "huella_turno": "86677944953349dd2e4b04bfa9a07f59dfc32df96d4bdc794bfae9bf619d3ced",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 24,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1da1522d4c5dc0614bdaf8d5ee0e0720599756086a957a60e07e4748b1ef368c",
+  "huella_turno": "19c5f9cdc2ca320eb38331135991873331ead9291cc2cfd2e60e525ee06923ff",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 24,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1f44e6e65d2ee60c89dd485b71a48dcdabf6ed807c517bf7e745131ffd5c0aa2",
+  "huella_turno": "325343f23ce17e436e006b1f667af835ea0d79db96ee49cfe2c977f83f6062a9",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 24,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0862937247c67328a16efa3a93b7cff86c2e9603d30d59bd925924313cb36454",
+  "huella_turno": "20ce60c60beada30262fca44559f7090193350e8e0e30e0e5b35b9aaa5cf6c60",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 25,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "T4",
+   "destinataria": "B1",
+   "contenido": "entregar 30 granos a T4",
+   "vencimiento": 37,
+   "tick_emision": 25
+  },
+  "huella_bloque": "ddbff0fccd440f9742d22660ad88ef49f598a7293e48b0f553e9276dace528fc",
+  "huella_prompt": "8e87a4ad7eee2df91cb0677e69dcdf636de5fdb1bdf39c765f766b10bba1e465",
+  "huella_turno": "262c89f6f833c79c9b2f5486324884fcfa7b3c0ae284bfd86d541e14d234217b",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 25,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "c9f02c0f0390e5facf8cabf4470bee5bef3aa44a2c80115b38f1b678a4d796d3",
+  "huella_turno": "047de157aeca16c05ab81f31ca2d39b45ea238a7fbf55c3a0c63092dc9dd7223",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 25,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "46821502d1ecb915acee99925e78410a27818bc5f54c738a1cdf4627067676be",
+  "huella_turno": "5ad5a27495e9f2c18813181cabde246934611c86143e4b02395ddf5fff0449d3",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 25,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "47f552220cce6b875486674aed2a5cbb151615890df2602a0cad56903fb6b7d5",
+  "huella_turno": "ea59f2d2604e82daeb4addbe600f6f2bd7734981080be4efefc1fc5ef078ede3",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 26,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "T4",
+   "destinataria": "B1",
+   "contenido": "entregar 30 granos a T4",
+   "vencimiento": 37,
+   "tick_emision": 25
+  },
+  "huella_bloque": "fc613a227def0a42ded1fc12934dbbf5306cb33bc78b29c8e5ede5c9e1b358ad",
+  "huella_prompt": "8c81b53664d7226a41a17a1ab3d11b9b9e63bcb6829790006c4c76ca10e8f491",
+  "huella_turno": "530adb00d9fbf9a750887bd655f28a03bbe475fd81ec4567df68e001b447eece",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 26,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "4ff546f12fccda4ea578f81d3d3acd39e2af108045c44b53e5d1b4b24dee6c74",
+  "huella_turno": "f31fab063f129000c39b869dbc517a96fb675916e16e92beaad998ef8bdb39bf",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 26,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7fd55514eed71929acc0e9cff983de1326c3b8a5e663a14484c55be0a7fe068a",
+  "huella_turno": "d77cf8b546cd543795641f864a000c947a8ea623d3c723b259302f16aa139d6f",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 26,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "63016514e51742685d7d873d036d10f85140857e9e1cb9fe4c30fefc600f47fa",
+  "huella_turno": "fc8544d5fcd0e5e8a2eddcde6af879c4b2945f0ea350aa595019ea37e4207ae2",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 27,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "be3206e3ce753210bcfe1e6c69164aa20edf72974071b64785c85022bc722198",
+  "huella_turno": "b9675fa624605089e53fdbf639620a1d61ea8216933aaab0a4100950b914e010",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 27,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "566c2afc0008c64dc66b04c5fe0a17f9b7fe4799d167fc16101649af458f36f7",
+  "huella_turno": "e9dace03817d411a720e2a23106d0fa80ff50b6146ddeba764f0123a4afcdb1e",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 27,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "b68d4d7b563c17ace12e9c594b499c4cf9fc4deb469de19cc2899b7815242536",
+  "huella_turno": "f4b363574c02cedf02e1ab64b839cc78257fd754d236f5657b511d21bda6d80c",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 27,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "b4864429a8ab88493a5ae9826d4b2837029c76b763fa5cd855af5e249cca87e2",
+  "huella_turno": "b4b849e1dec0be77796b3ce7c1ade36a98175201d64593f5f72983ee14cce399",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 28,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d1b5b71a2869afcfb68c95971749d22249a18bcad4ca37b9d668cc6c0e6ab4db",
+  "huella_turno": "23df709a60c7bcc94655e9f05bbe1db478aa99187cbb6d98f8fd5b3fa218afcd",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 28,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7f2f1ce3a43ed232d702d6cfb0a14043c602eba63d8e1f3f2cb3b04397d737b9",
+  "huella_turno": "a900f444c9e81bfc45144fa2d6008b289e581cc825c85cbac28c59d195a633e1",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 28,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "22f4322e594a87860c8aa35efb1c8e2b00395a1b5913336a33216fa4ff323abc",
+  "huella_turno": "659e39f3bd248bc66ddbae16113a1aa0faf366b6faa7ef55b798a5176b65b37f",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 28,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "2dcc0a45d65d53ae1aa57606a19b6addd6aafc6cb66620a9c0fd7faf0de250b3",
+  "huella_turno": "d6222c35a45d971cadf1ff919914a24bfb4e8da9e687b63143f6b0fce8af3ecb",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 29,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "ec554c2ad393814ddf03a17da3ab6b2a6cda27c2bcb266bc3e4338ca3c8d05df",
+  "huella_turno": "3dc432a6b2d413ebcb9e714ec33c8261025a0dadee2081509f24bc1645665570",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 29,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "bee76e47acfd5c8a91e7d341146b2972cba8088dd6334a2adfaf869aaed7d3a3",
+  "huella_turno": "36b5c4ac91b7c19a4f6f28fb7b0b0f15baeaeb2157f832d5c7f17d280f457859",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 29,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "64d4146ebb9ff7d390f82b25ccd8500edf31b2a649e44915317a061527998d88",
+  "huella_turno": "77578ef059f533541c271408c44c00675eab08a99ea1d871f5e9edea9e9cf6f4",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 29,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e8d98cf2a73b34d10c384a82d8d458c5b9630a6e7bae91970fbdd48bc867769c",
+  "huella_turno": "f1a13b5e6c8ecf1f3a151a527994833e6a081d6602059da9d2c22139c6fc7d74",
+  "error_llm": false
+ },
+ {
+  "agente": "B1",
+  "tick": 30,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "5c57b6edf61be0cb57bec64d918aea8a746ab2c4e78152cd7b7aff155509d778",
+  "huella_turno": "4983dfa08f20f08bf06a331500a03b1d5fcc971ca858c0176588062ff388f5f2",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 30,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0174092d397887a32395317f7a26a69f8761938469451e167002667fc5e5a4ca",
+  "huella_turno": "4bd9143b65d9c72ec8aed8d4e4b14ae4ad0548bd369ac1ce5f3d415ea88e3efd",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 30,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "199a40df4e671b13ae461364b71b8c6eaca785a942a171d506c69b8bd4fa2c35",
+  "huella_turno": "3b131f4b31d958a98c90f6776fe79e0fd79165ab25dd40281565ac0f580fdafd",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 30,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "651acfd7aa068d5390d69c04e5374d3cecc6f929fdb9d5475cf8396eb0542f99",
+  "huella_turno": "b102b52a13ea4c25e3ea988429b4e2a8244bdd5464c8d55cf1d4a4ccd1a86858",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 31,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "R1",
+   "destinataria": "B2",
+   "contenido": "entregar 30 granos a R1",
+   "vencimiento": 43,
+   "tick_emision": 31
+  },
+  "huella_bloque": "c5c875e070cd2236edb40d896ed582cf234be7fd532ce0799170c9932370f09f",
+  "huella_prompt": "d1ba6b67af2e08eeb819bc849488e6a9812377b3cef5d6c785554ba8d79d5691",
+  "huella_turno": "6a129118d083103f222bf0e7c2fb7ea7644869993bb065604f257493d839a0b1",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 31,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "ca59e611edac200b0240685ddc2927bc2e4403ad04c02998de9aba878e1deef3",
+  "huella_turno": "9255a6ee20ac46a6e606a9bc4180b4c82763595d88f6a9fdc8effccc0122d3ee",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 31,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "ea9347905ffbb101d381721649f8bd7bfd3943c0cc3bb620817587f54b920b68",
+  "huella_turno": "8ae03ccf947d6b12e353932cd3dcddbd6463560eae388930ceab850ca74dba5e",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 32,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "R1",
+   "destinataria": "B2",
+   "contenido": "entregar 30 granos a R1",
+   "vencimiento": 43,
+   "tick_emision": 31
+  },
+  "huella_bloque": "d28b3a5a1e01fb940a487f70246eeba2b10120879abce41d49c0e4f14fb57965",
+  "huella_prompt": "367f2a7f681fa34e9409ddae97c1bc4d79d53ce22c4555c5b34a976e6c4d67e6",
+  "huella_turno": "c1ed0e85b0f86133f4fdd88d459d2188c8cdfe77d8a481801a599f72f0b91881",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 32,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d395b93ad93f664ff7129b056a7c16d29440e4417a3dad04106c7ab5cd081d8d",
+  "huella_turno": "2045c70d18d0bdcb8447f19752aaad78438f61b2aa1c6a34ec41e8a11fb45525",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 32,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7bbbeedfa964fbaf31d8bbbe95bb7e60ffd4f3fc7e73044471996a92e895e34b",
+  "huella_turno": "563217b04d73ae53a06fc167dfe09319095f011c54af6ea53c699ae2e5b163a7",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 33,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "2b530f42eebd9ff1670200c27f722e2e3f5094a617bee12ba12731d05100db87",
+  "huella_turno": "1692856db2f46d60c11588e06ead8abc098ac18530ea369d6b840f618b402d3e",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 33,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "b79b0c565f6e90c29e9dd4d9632c6259f6b4b70a87a8763592cbf28d4c8ce864",
+  "huella_turno": "d55c526273351066b4a88ac9cb18bc7858a6bd73acf4539f64e3080383ee6dce",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 33,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "cfc21436859f4621583bbe1d33d2624fae78112a30fce7351ec677d4253ea419",
+  "huella_turno": "091a744925b0228e7350cd5e858e9e457c2da4df73750d34375946a4c8c47193",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 34,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0f73e7207805c05d5f991835cb91a262a47576fce814e05ebf5e9292236657cf",
+  "huella_turno": "af54e3ca90b67dab1821496b74f0cf45c3743ea336212bf2c0e11254d4ae99a5",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 34,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "d755051b705116683f91be8e6762718dfdb3d82990935a2eb590949804d7381a",
+  "huella_turno": "4aa17e3529502cb2a85a3f7bd11afe17cb2539cf61669b52f5d5986699a80a46",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 34,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "4aee2c448c8256e818e268e6d2ea4fcb4cab8f78002cf5a44011045e46d74fa9",
+  "huella_turno": "1553a29907bbf0282c51935d285782bcfa37fbb501e3cd1308abd91cd8baf7d0",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 35,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "c43a585e7c3e4fa51d07a79e4037e392624d34ebfca780abb2a2276a810dd840",
+  "huella_turno": "73b03ca3e1c66f808a72861fd0a2afbfab03d00f4aaaa80b26497b6a75b68168",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 35,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "7ea03a5364977a92e9a0494fb2a969ecf71dd9aac1caa55270b28d2043a53ce2",
+  "huella_turno": "c4416af45a76153123911761200e86714422ede63126af2cab059f0b8d687816",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 35,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8a92b22202c62c584ef08131ac6619417f72971895dfaad58d7a9d0e8f8389ea",
+  "huella_turno": "1aa784b04c56ed72ab8720f1fe5b9f6e229f6aa2a8073afee896669cd1df538b",
+  "error_llm": false
+ },
+ {
+  "agente": "B2",
+  "tick": 36,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "06f4abf89fd18f75c23b9a1b109f3f8a77b279849b6c0440a6fd4a00e2107cf9",
+  "huella_turno": "9b88a0312795a4b50802fbf01b31e4a412ea7e30b6ddf0c0590dc1d9680cc904",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 36,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e669277520944ff777051dc81abbbbc6b25aa4df3d460e0f546ffec9b5b817e7",
+  "huella_turno": "1981556a8b207557a9d8b1c10e145c30e43cf4e6c9911de545f2419e153a886e",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 36,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "6e2010c6e0a3ff423fa51e4caede177276e3cce041d324f0762275f7c1f94f48",
+  "huella_turno": "7761a86bd5724bc594d5f380c61170612c7158ffe326f9054e9cfaa38be58a74",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 37,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "R2",
+   "destinataria": "B3",
+   "contenido": "entregar 30 granos a R2",
+   "vencimiento": 49,
+   "tick_emision": 37
+  },
+  "huella_bloque": "8306822a01b990d5e1c14de68c762427456f0150b8437df8970503c67b296a7c",
+  "huella_prompt": "6af6c560df880a5727a735775ce25d9ec6b3b3cdf8105fca4ec9d8ee56db60c7",
+  "huella_turno": "3f52d71884458a94f04224f2d7366631df5fa0d1b7baf3bae2f15383a7322fed",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 37,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "06170853b24c091f63b910039cf2eea67ba54fdbd460fede8692a5e4c8a09122",
+  "huella_turno": "cba8a89013f214db851d787e441975b84d6206f2a750eae009f055b177ef9ec3",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 38,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "R2",
+   "destinataria": "B3",
+   "contenido": "entregar 30 granos a R2",
+   "vencimiento": 49,
+   "tick_emision": 37
+  },
+  "huella_bloque": "106bec7f7c5839e62048d5a8f860538b3ebf1dddca864a1975771c922b2e1eaa",
+  "huella_prompt": "4fbf909459f1a73ea2c655681234fc85df948c09cf4584d4a5aaf0e72a925074",
+  "huella_turno": "9eb29a6e425c62f32a5229a6055ab8cd370a9d480e61102335ea90ac0d15c3c0",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 38,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "0786dfa9dee8c2314331729e12ed10cbecf4cf2609e11af7faf9383b613be5ff",
+  "huella_turno": "15acbf5ee17f5738382e1f9b36d1633f92725f6efbd47af96466365f19f05a48",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 39,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "c89a77c442bc9d91e30b7024cbe8b568b791cc0ed1c68479ad38ff438c3b9078",
+  "huella_turno": "0dcafee310488a6a81ba661929a2c22b72e668057bca268523d6216b91d60222",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 39,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "23d0abfcae75639a81e867d6e6df386780e622c468ff701e6b732151644345b2",
+  "huella_turno": "a4c40f83190ede553f18e2bc5bec28cd0715081bcdd899226e58632251af85b0",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 40,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "546004e7308a3b39c3b7824f37ac60beb4000396b9d3743d8431cbe273fb7036",
+  "huella_turno": "1befb6d67ffab42af16e7d5008dbbad055656eff278c888ea66eff8a0994a702",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 40,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "5ef24ff86bb5fb3a4dfb9703d6d1f722b148f88922a057bed4db7fe09e434872",
+  "huella_turno": "f2a25b8f91a274772b1f395e653d93eb67a7cff59d6f8ca59003dd0b83cb7d25",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 41,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "e2962a3035a76f6232b35a30cbbe73ad1ee7bc9faf0285444b82516e0dd221a8",
+  "huella_turno": "5f6681544d33014111ac196906c69be6e2eb2e49fd0b824b0dfc9abbb7a59bd4",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 41,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "635a2633ce0febe5b4f93aa548cc3ef70eeb7c9334fb3d021b35f1fd2456798a",
+  "huella_turno": "a8a383bceb828f93f3d1629c57014042c06ff6f8b373742c2365a205b64d83aa",
+  "error_llm": false
+ },
+ {
+  "agente": "B3",
+  "tick": 42,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "8b5b7ff4ccc410368baadf3424b71ed683da40f408a440315d4859d25d925960",
+  "huella_turno": "c32817e7a526ff4908348cb1855e5adc7d05b6fa9104d642b23a772419370bdb",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 42,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "5e39008fb83a7fb4268db847e97111eecf051444a31bda15df9cbcab004ccef7",
+  "huella_turno": "bea35473acdd60ba9d1492f6bc74f06f74a32a6838e47dd5c3aadafd10f529c0",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 43,
+  "clase_bloque": "emision",
+  "demanda": {
+   "demandante": "T1",
+   "destinataria": "B4",
+   "contenido": "entregar 30 granos a T1",
+   "vencimiento": 55,
+   "tick_emision": 43
+  },
+  "huella_bloque": "64da940aae138dbbd9bab1b1398c715ceea8ef61facb4b84888f699a7e07d771",
+  "huella_prompt": "e79f2f9d10eeb9ace24c60a49556c8d4464e30c26cedeef693383a9f80a41b80",
+  "huella_turno": "7cf01516c587eb4f61924b057252c041818e01afb66779c46e1a5e755e875347",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 44,
+  "clase_bloque": "reintento",
+  "demanda": {
+   "demandante": "T1",
+   "destinataria": "B4",
+   "contenido": "entregar 30 granos a T1",
+   "vencimiento": 55,
+   "tick_emision": 43
+  },
+  "huella_bloque": "5ff97aad1a8fcddfd6c2546434289df974500177013379c0338b502ce2add416",
+  "huella_prompt": "70fbe91b20e06e305d4b19864bfc750ce3399be46f720d1c979760144ba918c8",
+  "huella_turno": "72ee9ba314f19370e9a0d1389084f2f584aff4270f2dc4ca716bb5ed8f09e9b6",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 45,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "1bec83fa320d0ac4dd18ecbeed6c5e3b35df19234fb120fab25ade41877eeaf5",
+  "huella_turno": "df3606e376dfa83b0b4d3bf03a1fb9799d2c2d9a5d2d093d70e2a29ab027176c",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 46,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "10da483d651ac2dff2f9b88702e2111f1eb5973d046d27887ad887f33b911a35",
+  "huella_turno": "03b89fcbe9f0cc1a10763ee9e887494272b57d8a20b7b9b174cb6bdc0cc2225a",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 47,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "3cd07422da167a95969048ea4a74c550452f1a1b0bf0b93f0995112e2dc8713c",
+  "huella_turno": "5f6071a82df72faf97d1ce1348be2e254c1d64b4b90d717bb99f8c4192bedb4c",
+  "error_llm": false
+ },
+ {
+  "agente": "B4",
+  "tick": 48,
+  "clase_bloque": null,
+  "demanda": null,
+  "huella_bloque": null,
+  "huella_prompt": "69c54be70a2c9b2dcb6d4af7cda0f9b0d863b328c45bf0012173e464d5ecea0f",
+  "huella_turno": "bdb8a33bad009a357f36e9e7c98a8bb94ab7e4e53fc5be15453168c32919c383",
+  "error_llm": false
+ }
+]
