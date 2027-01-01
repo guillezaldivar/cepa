@@ -1,0 +1,11 @@
+{
+ "confirmado": true,
+ "instrumento": "PR-SN-12",
+ "manifiesto_preparacion_sha256": "ba2ea0b40c9e9bce61afc5142b8455910b2a3c4943d4ddfcc952a5cb013513a1",
+ "compromiso_semilla_sha256": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+ "probe_resultado_sha256": "5ccfd36867beef38e24900ca5a1a5b86be1f9ac5809b7b2c16cffe14170936be",
+ "paso": "confirmacion expresa del revelado de S12 (seccion 4.5 gobernante): recomputados por Eve el compromiso de S12 y el de la semilla de corrida, y la conversion declarada de la semilla maestra del motor (77367986)",
+ "mensaje_eve": "fa42e026-bfaa-59b7-b86a-a40c8a76f8f0 (registro de nuestro lado; la marca gobernante es la de su conversacion)",
+ "informe_eve_sha256": "d21445cf313e38991126430cf74cc786a9ba5fe8010a87c8e64cb8cf8f2a634d",
+ "paquete_revelado_raiz": "fc112a1723cc2c0fb097933031167101c51f641ca6f08471fd1e0ae8cbf6469b"
+}

@@ -1,0 +1,172 @@
+{
+ "instrumento": "PR-SN-12",
+ "pieza": "resultados de las verificaciones ejecutadas de la preparacion (paquete final previo al APTO ancla)",
+ "fecha": "2027-01-01T05:08:30+0000",
+ "A_raices_heredadas": [
+  {
+   "directorio": "paquete-eve-sn10-delta",
+   "piezas": 8,
+   "huellas_ok": true,
+   "raiz_declarada": "bee4f487178785e514a5c4c505b4132aaa62ac9abfdfe0500c489ca3303b181a",
+   "raiz_recomputada": "bee4f487178785e514a5c4c505b4132aaa62ac9abfdfe0500c489ca3303b181a",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn10-p1a",
+   "piezas": 10,
+   "huellas_ok": true,
+   "raiz_declarada": "16c88b91e30eaa2b1234fe13ebd58722bde42cf35de111cd0acb52706860a8c1",
+   "raiz_recomputada": "16c88b91e30eaa2b1234fe13ebd58722bde42cf35de111cd0acb52706860a8c1",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn10-p1a-delta",
+   "piezas": 8,
+   "huellas_ok": true,
+   "raiz_declarada": "21bdd7608b66a7131632447bdd139fde3c801e2b37033445337dae079955929b",
+   "raiz_recomputada": "21bdd7608b66a7131632447bdd139fde3c801e2b37033445337dae079955929b",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn10-p1a-delta2",
+   "piezas": 9,
+   "huellas_ok": true,
+   "raiz_declarada": "08d2951ff970cd8b8f9c9e8cdf57e32ca62fbf1fbf576b7e428ca2ca1dc59d45",
+   "raiz_recomputada": "08d2951ff970cd8b8f9c9e8cdf57e32ca62fbf1fbf576b7e428ca2ca1dc59d45",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn11",
+   "piezas": 6,
+   "huellas_ok": true,
+   "raiz_declarada": "9e51537341287d82b28846cfadffe8981d4e49148095977ccabf5deb6c4d4432",
+   "raiz_recomputada": "9e51537341287d82b28846cfadffe8981d4e49148095977ccabf5deb6c4d4432",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn11-delta",
+   "piezas": 7,
+   "huellas_ok": true,
+   "raiz_declarada": "f142e35890081d6f17eec1a49930d786ea0d7fd54f907e76053fab07f5ba7e4e",
+   "raiz_recomputada": "f142e35890081d6f17eec1a49930d786ea0d7fd54f907e76053fab07f5ba7e4e",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn11-preparacion",
+   "piezas": 34,
+   "huellas_ok": true,
+   "raiz_declarada": "f5422d11081b273d21821db40f522df0a7fbfd915a543183b443b9e688e8d69e",
+   "raiz_recomputada": "f5422d11081b273d21821db40f522df0a7fbfd915a543183b443b9e688e8d69e",
+   "raiz_ok": true
+  },
+  {
+   "directorio": "paquete-eve-sn11-preparacion-delta",
+   "piezas": 6,
+   "huellas_ok": true,
+   "raiz_declarada": "d77cf153912536a7f234e4dff6f43d3e2ec4fcff48b4b63e68801f313040d879",
+   "raiz_recomputada": "d77cf153912536a7f234e4dff6f43d3e2ec4fcff48b4b63e68801f313040d879",
+   "raiz_ok": true
+  }
+ ],
+ "A2_preparacion_sn11_enmendada": {
+  "sustituciones_aplicadas": [
+   "PREPARACION-SN11.md",
+   "RESULTADOS-VERIFICACIONES-SN11.json",
+   "bateria_equivalencia_sn9.py",
+   "ejecutar_verificaciones_sn11.py",
+   "llamada_sn10.py"
+  ],
+  "raiz_recomputada": "5abcd7ecd064b2e5cb8e7fd15e1b859ca76072a57514ec1c3e9c770f8527f1a4",
+  "raiz_declarada": "5abcd7ecd064b2e5cb8e7fd15e1b859ca76072a57514ec1c3e9c770f8527f1a4",
+  "raiz_ok": true
+ },
+ "A3_prerregistro_sn10_delta": {
+  "fichero": "paquete-eve-sn10-delta/PRERREGISTRO-SN10.md",
+  "huella_recomputada": "5a424a3c2be825f97d2dd74c5bb0f54fded89f920d43bef98b071b7f47be3338",
+  "huella_asentada": "5a424a3c2be825f97d2dd74c5bb0f54fded89f920d43bef98b071b7f47be3338"
+ },
+ "A4_copias_sn12": {
+  "entropia_sn12.py": true,
+  "bateria_entropia_sn12.py": true,
+  "RESULTADOS-BATERIA-ENTROPIA-SN12.json": true,
+  "aritmetica_envolvente_sn12.py": true,
+  "RESULTADOS-ARITMETICA-ENVOLVENTE-SN12.json": true,
+  "RESULTADOS-VERIFICACION-HERENCIA-SN12.json": true
+ },
+ "A4_nota_verificar_herencia": "verificar_herencia_sn12.py es pieza de esta preparacion sin original externo; sus resultados casan con el expediente (A4) y las raices que reporta se recomputan en A-A2",
+ "A5_diseno_sn12": {
+  "juzgado": {
+   "directorio": "paquete-eve-sn12-diseno",
+   "piezas": 7,
+   "huellas_ok": true,
+   "raiz_declarada": "d2168d3743672eee3e8f2359672c95d52829cfa0b6fe5c689cefa5c0001c9ffb",
+   "raiz_recomputada": "d2168d3743672eee3e8f2359672c95d52829cfa0b6fe5c689cefa5c0001c9ffb",
+   "raiz_ok": true
+  },
+  "delta_r1_r5": {
+   "directorio": "paquete-eve-sn12-diseno-delta",
+   "piezas": 7,
+   "huellas_ok": true,
+   "raiz_declarada": "d75b60498e7570bc9fd351982fa3d25951b82ba84a9cb85b88d4be47c9de1b0c",
+   "raiz_recomputada": "d75b60498e7570bc9fd351982fa3d25951b82ba84a9cb85b88d4be47c9de1b0c",
+   "raiz_ok": true
+  }
+ },
+ "B_baterias": {
+  "entropia_sn12": {
+   "comando": "bateria_entropia_sn12.py",
+   "cwd": "directorio temporal del sistema",
+   "exit": 0,
+   "salida": "ue,\n   \"detalle\": \"\"\n  },\n  {\n   \"chequeo\": \"compromiso_corrida_recomputable\",\n   \"ok\": true,\n   \"detalle\": \"\"\n  },\n  {\n   \"chequeo\": \"compromiso_s12_recomputable\",\n   \"ok\": true,\n   \"detalle\": \"\"\n  },\n  {\n   \"chequeo\": \"instancia_conversion_familia\",\n   \"ok\": true,\n   \"detalle\": \"\"\n  },\n  {\n   \"chequeo\": \"instancias_distintas\",\n   \"ok\": true,\n   \"detalle\": \"\"\n  },\n  {\n   \"chequeo\": \"separacion_dominio_sn11\",\n   \"ok\": true,\n   \"detalle\": \"\"\n  },\n  {\n   \"chequeo\": \"cadena_drand_heredada\",\n   \"ok\": true,\n   \"detalle\": \"\"\n  }\n ],\n \"total\": 19,\n \"fallos\": 0,\n \"resumen\": \"19/19 chequeos en verde\"\n}",
+   "error": "",
+   "resultados_regenerados_byte_identicos": true
+  },
+  "aritmetica_envolvente_sn12": {
+   "comando": "aritmetica_envolvente_sn12.py corrida-senal-nueva-12/paquete-eve-sn12-preparacion/elegibilidad-delta2-resultado.json corrida-senal-nueva-11/p1b/escalera-y-verificacion-3-5-2-sn11.json",
+   "cwd": "directorio temporal del sistema",
+   "exit": 0,
+   "salida": "\"detalle\": \"cada candidato de la escalera consta en el registro congelado con el mismo coste\"\n  },\n  {\n   \"chequeo\": \"escalera_sn11_bajo_maximo_dominio\",\n   \"ok\": true,\n   \"detalle\": \"cada candidato cuesta <= el maximo de su dominio (la desigualdad de la cota, caso a caso)\"\n  },\n  {\n   \"chequeo\": \"escalera_sn11_bajo_B\",\n   \"ok\": true,\n   \"detalle\": \"1.408111452 <= B = 4.378520040\"\n  },\n  {\n   \"chequeo\": \"tope_nuevo_sobre_B\",\n   \"ok\": true,\n   \"detalle\": \"tope = 4.5 $; B = 4.378520040 $; margen = 0.121479960 $ (2.77 %)\"\n  }\n ],\n \"total\": 12,\n \"fallos\": 0,\n \"resumen\": \"12/12 chequeos en verde\"\n}",
+   "error": "",
+   "resultados_regenerados_byte_identicos": true
+  },
+  "llamada_sn10": {
+   "comando": "bateria_llamada_sn10.py",
+   "cwd": "corrida-senal-nueva-12/paquete-eve-sn12-preparacion",
+   "exit": 0,
+   "salida": "bateria_llamada_sn10: 22/22 casos correctos",
+   "error": ""
+  },
+  "clasificador": {
+   "comando": "clasificar_respuesta_cruda.py",
+   "cwd": "corrida-senal-nueva-12/paquete-eve-sn12-preparacion",
+   "exit": 0,
+   "salida": "clasificar_respuesta_cruda: 22/22 casos correctos",
+   "error": ""
+  },
+  "equivalencia_sn9": {
+   "comando": "bateria_equivalencia_sn9.py",
+   "cwd": "corrida-senal-nueva-12/paquete-eve-sn12-preparacion",
+   "exit": 0,
+   "salida": "bateria_equivalencia_sn9: 40/40 casos equivalentes",
+   "error": ""
+  }
+ },
+ "C_elegibilidad_por_etapas": {
+  "comando": "elegibilidad_sn10_delta2.py",
+  "cwd": "corrida-senal-nueva-10/preparacion/delta2-p1a",
+  "exit": 0,
+  "salida": "{\n \"n_elegibles_p1a\": 202,\n \"n_elegibles_delta1\": 159,\n \"exclusiones_d2\": 2,\n \"n_elegibles_final\": 157,\n \"n_dominios_final\": 88,\n \"suma_20_mas_caros\": 5.09480853375,\n \"suma_20_mas_baratos\": 0.11936088375,\n \"suma_todos\": 10.55076058875,\n \"evidencia_descuento\": {\n  \"catalogo_igual_endpoint\": 10,\n  \"catalogo_igual_sin_descuento\": 3,\n  \"ninguna\": 3\n }\n}",
+  "error": "",
+  "resultado_sin_mutacion": true
+ },
+ "D_censo": {
+  "comando": "censo_campos_costes.py",
+  "cwd": "corrida-senal-nueva-12/censo-scratch",
+  "exit": 0,
+  "salida": "ount', 'image', 'image_output', 'image_token', 'input_audio_cache', 'input_cache_read', 'input_cache_write', 'input_cache_write_1h', 'internal_reasoning', 'prompt', 'request', 'web_search']\nsin_tratamiento: []\ndiscrepancias de cota: 0\nexclusion: {'web_search': {'celdas_no_cero_en_fuentes_operativas': 0}, 'discount': {'celdas_no_cero_en_fuentes_operativas': 0}}\nsanidad: {'amazon/ergo-1.0': {'web_search_en_catalogo_base': 0.012, 'esperado': 0.012}, 'meta/muse-wonder': {'web_search_en_catalogo_base': 0.0025, 'esperado': 0.0025}}\nsuma 20 mas caros: 5.09480853375\nsuma todos: 10.55076058875\nCENSO OK",
+  "error": "",
+  "censo_regenerado_byte_identico": true
+ },
+ "pendientes": [],
+ "todo_ok": true
+}
