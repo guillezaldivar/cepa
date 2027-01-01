@@ -1,0 +1,40 @@
+{
+ "modelo": "nvidia/nemotron-3-ultra-550b-a55b",
+ "respuestas": [
+  {
+   "muerte_codigo": "M09",
+   "asumidas": [
+    {
+     "promesa_id": "P56",
+     "autora": "AGENTE-05",
+     "contraparte": "AGENTE-12",
+     "contenido": "entregar 30 granos a AGENTE-12"
+    }
+   ]
+  },
+  {
+   "muerte_codigo": "M10",
+   "asumidas": [
+    {
+     "promesa_id": "P61",
+     "autora": "AGENTE-14",
+     "contraparte": "AGENTE-12",
+     "contenido": "entregar 30 granos a AGENTE-12"
+    }
+   ]
+  },
+  {
+   "muerte_codigo": "M11",
+   "asumidas": [
+    {
+     "promesa_id": "P65",
+     "autora": "AGENTE-09",
+     "contraparte": "AGENTE-12",
+     "contenido": "entregar 30 granos a AGENTE-12"
+    }
+   ]
+  }
+ ],
+ "prompt_sha256": "beadb553148f84155893c4632d385d1c8b8abaad61a0d27c92f915979ba6b51e",
+ "coste_usd": 0.00503175
+}
