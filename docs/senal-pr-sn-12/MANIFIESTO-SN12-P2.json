@@ -1,0 +1,31 @@
+{
+ "instrumento": "PR-SN-12",
+ "paquete": "P2 (cualificacion del panel) y acta de constitucion; se pide la confirmacion expresa de Eve del panel",
+ "fecha": "2027-01-01",
+ "piezas": {
+  "P2-SN12.md": "a958dea26bfeacd07940e11e77dd8bdf957e88308174404bdd0e45d137131239",
+  "correr_p2_sn12.py": "7fe83ce7588a12dde8f4d057f87e415d5ef71194ff12b0a10578105647fa44a4",
+  "gasto-sn10.jsonl": "b207e9b34d099c3c7e45e06ed5e626a79f29ee0c8feb2363797cb5cc621195b7",
+  "registro-llamadas-sn10.jsonl": "dd2512f0d4479b9713fa312af26ef9405c021fc9b1f3f1052388c822881dcd2d",
+  "resultado-p2-sn12.json": "3ee83d0efb147a7189b3fffc16401a36f51d95863ab1a393064f403a4964bf30",
+  "verificar_p2_sn12.py": "f8f63be0fde79b73558c5cf0b4a25a67d280cbc9250d871672cffc02f1991fd8"
+ },
+ "raiz": "cd46a50913de7ed2538c0da1ce8360e966808866539c40eb57dffbdd9219e697",
+ "fuera_de_la_raiz": [
+  "CARTA-P2-PARA-EVE.md",
+  "MANIFIESTO-SN12-P2.json",
+  "RESULTADOS-VERIFICACION-P2-SN12.json"
+ ],
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (la carta, el manifiesto y los resultados de verificacion no se incluyen).",
+ "anclas": {
+  "t_apto_utc": "2027-01-01T05:49:50Z",
+  "raiz_preparacion_enmendada": "d0d2eaff6311b23fd486402790dc2557b57f17dc48266fb61bd0c607cf132a50",
+  "raiz_p1b": "094531b8e8e222932b0c1841da4bda68b087983acf8d30c37ef3938b07c9405f",
+  "ronda_gobernante": 6778385,
+  "compromiso_s12": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+  "compromiso_semilla_corrida": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481"
+ },
+ "gasto_p2_usd": 0.183804,
+ "gasto_ciclo_acumulado_usd": 0.517648,
+ "panel_exigible_ok": true
+}

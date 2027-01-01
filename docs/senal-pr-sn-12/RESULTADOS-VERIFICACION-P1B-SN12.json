@@ -1,0 +1,118 @@
+{
+ "pieza": "verificar_p1b_sn12.py",
+ "chequeos": [
+  {
+   "chequeo": "huellas_del_manifiesto",
+   "ok": true,
+   "detalle": "fallan: []"
+  },
+  {
+   "chequeo": "raiz_del_paquete",
+   "ok": true,
+   "detalle": "094531b8e8e222932b0c1841da4bda68b087983acf8d30c37ef3938b07c9405f"
+  },
+  {
+   "chequeo": "ronda_gobernante_desde_T_APTO",
+   "ok": true,
+   "detalle": "primera_ronda_desde(1798782590) = 6778385"
+  },
+  {
+   "chequeo": "instante_de_la_ronda",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "E_contra_firma",
+   "ok": true,
+   "detalle": "6d1ae999eaae51d3b8ef764e81133b17ecf21af105e97e1f358af6eab57c06d5"
+  },
+  {
+   "chequeo": "E_en_la_pieza_de_escalera",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "semilla_orden_recomputada",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "semilla_libros_recomputada",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "derivacion_pc_consistente",
+   "ok": true,
+   "detalle": "compromiso_semilla_corrida = d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481"
+  },
+  {
+   "chequeo": "huella_registro_congelado",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "escalera_reconstruida_identica",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "suma_y_cota_B",
+   "ok": true,
+   "detalle": "suma = 1.1818275645; B = 4.37852004"
+  },
+  {
+   "chequeo": "condiciones_3_5_1_y_3_5_2",
+   "ok": true,
+   "detalle": "n_distintos = 20; suma <= 4,50"
+  },
+  {
+   "chequeo": "universo_del_diseno",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "libro_A_semilla_de_instancia",
+   "ok": true,
+   "detalle": "(A, k=0) -> 3955620297"
+  },
+  {
+   "chequeo": "libro_A_generador_ok_y_semilla_asentada",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "libro_A_predicados_3_4",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "libro_A_huellas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "libro_B_semilla_de_instancia",
+   "ok": true,
+   "detalle": "(B, k=27) -> 553144566"
+  },
+  {
+   "chequeo": "libro_B_generador_ok_y_semilla_asentada",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "libro_B_predicados_3_4",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "libro_B_huellas",
+   "ok": true,
+   "detalle": ""
+  }
+ ],
+ "total": 22,
+ "fallos": 0,
+ "resumen": "22/22 chequeos en verde"
+}

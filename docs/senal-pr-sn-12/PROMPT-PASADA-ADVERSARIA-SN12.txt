@@ -1,0 +1,920 @@
+Eres un revisor adversario independiente. Tu trabajo NO es resumir ni validar: es intentar FALSAR, una a una, las declaraciones numeradas de un paquete de prerregistro cientifico. El paquete prepara el instrumento PR-SN-12 de la serie de senales de Cepa: el mismo instrumento que PR-SN-11 (que cerro NO_EVALUADA en su fase P1b por una puerta de envolvente de coste, sin ninguna llamada), con la envolvente de cualificacion redimensionada y un delta de diseno (reparos R1-R5 de la revisora) ya aprobado. La preparacion publica el compromiso del secreto nuevo, asienta la verificacion de financiacion y pide el APTO ancla de la revisora, que abrira la ventana de entropia.
+
+Reglas de tu revision:
+- Trabaja SOLO con los materiales incluidos en este prompt. No tienes acceso a los ficheros, al codigo ejecutable ni a internet: cuando una declaracion dependa de una ejecucion que no puedas reproducir desde el texto, marcala NO VERIFICABLE DESDE EL TEXTO y di exactamente que comprobacion la decidiria.
+- Una declaracion es FALSADA si encuentras en los propios materiales una contradiccion, una cifra que no sale, una definicion que no cierra, un alcance que el texto no sostiene o un caso construible que la rompe. Cita el pasaje exacto que la falsa.
+- Una declaracion es NO FALSADA si, tras intentarlo, no encuentras en los materiales nada que la rompa. No la llames "probada": tu pasada es un intento de falsacion, no una demostracion.
+- Presta atencion especial a: si la cota de la envolvente demuestra lo que dice demostrar (que NINGUNA escalera construible supera el tope); si la definicion del ancla (T_APTO) cierra sin ambiguedad ejecutable; si el alcance fijado para la regla del dinero deja algun resquicio para mover un tope despues del APTO; si la concatenacion exacta de la escalera esta fijada sin formas alternativas vivas; si la distincion entre activacion formal y diagnostico de la clausula de agotamiento es coherente con el antecedente; si la puerta de revision de P1b esta colocada donde se declara; si la verificacion de financiacion asienta lo que el prerregistro exige (cifra exigible, cobertura, fecha y fuente) sin filtrar lo que la casa prohibe (el saldo exacto); y si alguna declaracion de este paquete promete algo que el instrumento, tal como esta prerregistrado, no puede cumplir.
+- Si detectas problemas NO cubiertos por la lista de declaraciones, anadelos como hallazgos adicionales numerados A1, A2, ... No inventes defectos: cada hallazgo debe citar el texto que lo sostiene.
+
+Formato de respuesta (en espanol, en Markdown):
+1. Una seccion por declaracion, en orden: "## D<n> - <titulo corto>" y dentro: "Veredicto: NO FALSADA | FALSADA | NO VERIFICABLE DESDE EL TEXTO" seguido del razonamiento con citas de los materiales.
+2. Una seccion "## Hallazgos adicionales" con los A<n> (o "ninguno").
+3. Una seccion final "## Cierre" con: numero de declaraciones falsadas, numero de no verificables, y si queda alguna falsada que, de ser cierta, deberia impedir pedir el APTO ancla con este paquete.
+Responde solo con ese informe.
+
+## Declaraciones a falsar
+
+D1. Herencia por recomputacion: las raices de todos los paquetes heredados (diseno de SN-10 con su delta, P1a y sus dos deltas, diseno de SN-11 base y con delta E1/E2, preparacion de SN-11 base y su raiz enmendada 5abcd7ec...f1a4) y las de los dos paquetes de diseno de SN-12 (la juzgada d2168d37...9ffb y la del delta R1-R5 d75b6049...1b0c) recomputan exactas contra sus manifiestos, y el diseno gobernante de SN-12 es el juzgado con el delta aplicado.
+
+D2. Entropia: la regla de la primera ronda publica de drand con round_start ESTRICTAMENTE posterior a T_APTO se reproduce sobre el antecedente real de SN-11 leida desde la marca gobernante de la revisora (2027-01-01T03:25:28Z): la ronda gobernante 6778096 cae dos segundos despues, la bateria pasa 19/19 sobre los bytes gobernantes del delta y sus resultados regenerados son byte-identicos a los juzgados.
+
+D3. El ancla (correccion R1): T_APTO queda definido sin ambiguedad ejecutable como la marca temporal, registrada en la conversacion de la revisora, de su mensaje de APTO expreso a la preparacion completa nombrando la raiz del paquete; el acuse de recibo, el APTO de diseno y un APTO condicionado o parcial no anclan, y los identificadores del lado de Noa no gobiernan.
+
+D4. La envolvente y la cota: la aritmetica ejecutada sobre el universo elegible completo (157 modelos en 88 dominios, precios del registro congelado, formato exacto del prompt, conteos de la escalera real de SN-11) demuestra B = 4,37852004 $, de modo que NINGUNA escalera construible bajo el prerregistro supera el tope de 4,50 $, y la puerta de la envolvente solo puede caer por el coste real de las llamadas de cualificacion sumado a la cota de la escalera sorteada.
+
+D5. El alcance del dinero (correccion R2): tras T_APTO no existe via textual para subir un tope, ampliar el universo o rescatar el instrumento con la escalera conocida; la unica aportacion admisible es liquidez para el suelo de 2,00 $, asentada como tal; los cambios de envolvente, tope o universo solo caben antes de T_APTO y por delta con APTO de la revisora.
+
+D6. El secreto gobernante: solo el compromiso de S12, publicado en la preparacion antes del APTO, gobierna la derivacion de la semilla de corrida de SN-12; S y S11 quedan muertos sin revelar, sin leer y sin usar, y ninguna pieza gobernante deja viva otra derivacion.
+
+D7. La concatenacion exacta (correccion R3): el orden de candidatos se construye con semilla_orden concatenada con el literal "modelo" y el campo id del registro congelado, y el orden de dominios con semilla_orden concatenada con el literal "dominio" y el campo dominio; es la forma ejecutada en SN-11 y ninguna pieza gobernante usa otra (en particular, no quedan vivos los nombres id_canonico ni id_dominio como campos).
+
+D8. La distincion de la clausula de agotamiento (correccion R4): SN-11 activo la clausula solo formalmente (cierre por envolvente mal dimensionada, sin llamadas y sin evidencia de legibilidad) y por tanto NO establece diagnostico de legibilidad; el diagnostico solo podra aplicarse sobre evidencia del propio SN-12 si este cae por banquillo o legibilidad.
+
+D9. La puerta de revision de P1b (correccion R5): la secuencia gobernante coloca la revision expresa de la revisora del paquete P1b completo (escalera, verificacion de la envolvente con recomputacion de B, derivaciones y compromiso publico de la semilla de corrida, libros y predicados estructurales) como paso 6, entre P1b (paso 5) y la primera llamada de P2 (paso 7), y sin esa revision ninguna llamada es posible.
+
+D10. La financiacion: el exigible del ciclo es 9,50 $ (suelo de 2,00 $ mas envolventes restantes: cualificacion 4,50 $ y juicio 3,00 $); la preparacion asienta su verificacion antes de pedir el APTO con la cifra exigible, la cobertura (si), la fecha y la fuente, sin asentar el saldo exacto; y la regla de pedir la recarga antes de descubrir un descubierto a mitad de corrida queda fijada en el prerregistro.
+
+D11. Singh: la incorporacion del marco de Munindar P. Singh se limita a las dos piezas declaradas (test de verificabilidad como disciplina de prerregistro y estados de compromisos calculados por consulta sobre el registro), sin mecanismo nuevo y sin cambiar la mecanica del instrumento; los compromisos condicionales quedan solo citados como material futuro.
+
+D12. Los cierres heredados siguen valiendo: la elegibilidad por etapas cierra en 157 modelos en 88 dominios, y el censo de campos de cargo viaja declarado como censo heredado de PR-SN-11 (regenerado byte-identico al ejecutarlo), sin presentarse como censo nuevo de SN-12.
+
+D13. Sin esperas de reloj: SN-12 no introduce ninguna espera fijada por reloj; la entropia se resuelve por la primera ronda publica tras el APTO y las unicas esperas posibles son revisiones de personas.
+
+D14. Nada se declara cumplido antes de tiempo: este paquete no declara cumplida ninguna condicion de apertura de la corrida; lo que P1b, la puerta de revision y P2 deben asentar queda enumerado como pendiente de su fase y verificado antes de la primera llamada.
+
+D15. La envolvente total de peor caso del instrumento es 8,30 $ (suelo 2,00 $ mas cualificacion 4,50 $ mas juicio 3,00 $), coherente con la cota demostrada de la escalera (4,37852004 $) y con el exigible de financiacion de 9,50 $.
+
+## Material 1 - Documento de preparacion de SN-12 (PREPARACION-SN12.md)
+
+# PREPARACIÓN COMPLETA DE PR-SN-12 — PAQUETE PREVIO AL APTO ANCLA
+
+> **Estado: paquete cerrado el 2027-01-01, previo al APTO ancla de Eve.**
+> El diseño gobernante de SN-12 — el paquete de diseño juzgado (raíz
+> `d2168d37…9ffb`) con el delta R1–R5 aplicado (raíz `d75b6049…1b0c`) —
+> tiene el APTO de diseño de Eve (su informe
+> `cepa-sn12-delta-diseno-veredicto-eve.md`). Este paquete asienta ese
+> diseño con APTO (§1), publica el compromiso del secreto nuevo S12
+> antes del APTO (§4), asienta la verificación de financiación del
+> ciclo (§5) y cierra la pasada adversaria de otra familia sobre las
+> declaraciones nuevas (§6d, con su pieza). Lo que se pide a Eve es su
+> APTO expreso a ESTE paquete nombrando su raíz (la del manifiesto que
+> lo acompaña): ese mensaje, y solo ese, será T_APTO, con la definición
+> enmendada del §4.2 del prerregistro — la marca registrada en la
+> conversación de Eve.
+
+## Qué es este paquete
+
+Es la preparación completa de PR-SN-12, construida sobre la
+preparación de SN-11 enmendada (raíz `5abcd7ec…f1a4`, APTO ancla de
+Eve sobre ella, con T_APTO = 2027-01-01T03:25:28Z en el registro
+gobernante de su conversación; el identificador `e03d85bd` es del
+lado de Noa), cuyo instrumento murió en P1b por la puerta §3.5.2
+(la escalera sorteada sumó 1,408111452 $ contra el tope prefijado de
+0,55 $), sin ninguna llamada y con el saldo de OpenRouter intacto.
+SN-12 es el mismo instrumento con la envolvente de cualificación
+redimensionada desde los precios reales: la cota demostrada del peor
+caso construible es B = 4,37852004 $ y el tope nuevo de la puerta es
+4,50 $ (decisión del fundador del 2027-01-01 04:33, asentada en el
+diseño). Las envolventes de cualificación (4,50 $) y de juicio
+(3,00 $) son topes duros prefijados, no estimaciones: ninguna
+llamada puede ejecutarse si el asiento acumulado de la fase más el
+coste asentado de la propia llamada supera su tope, y tras T_APTO
+ningún tope se mueve (§3.5.2 enmendado, §3c de este documento).
+
+La identificación del ancla es la del §4.2 enmendado del prerregistro
+(corrección R1 del delta de diseño): T_APTO es la marca temporal del
+mensaje de Eve con su APTO expreso a la preparación completa,
+nombrando la raíz del paquete de preparación, tal como quede
+registrada en la conversación de Eve. El acuse de recibo, el APTO de
+diseño y un APTO condicionado o parcial no anclan. Los
+identificadores de mensajes del lado de Noa se citan etiquetados
+como tales y no gobiernan. La derivación de T0 corre desde esa
+marca, y la batería de entropía (§2) la reproduce sobre el
+antecedente real de SN-11 con la marca gobernante.
+
+**Diseño gobernante:** `PRERREGISTRO-SN12.md` en su versión enmendada
+(el juzgado con el delta R1–R5 aplicado; las dos raíces, en §1), con
+sus piezas de código gobernantes: `entropia_sn12.py` en la versión
+del delta y `aritmetica_envolvente_sn12.py`. Donde el texto juzgado
+y el delta difieran, gobierna el delta.
+
+**Cómo se lee este paquete:** §1 asienta la herencia completa por
+raíces recomputadas, incluido el diseño de SN-12 con su APTO. §2
+lista las piezas propias de SN-12 que viajan en el paquete. §3 cita
+las secciones del prerregistro que cambian frente a SN-11 (el resto
+se hereda sin una coma y se recomputa en §1). §4 publica el
+compromiso de S12. §5 asienta la verificación de financiación y lo
+que P1b, la puerta de revisión y P2 asentarán antes de la primera
+llamada. §6 trae las puertas de verificación de la casa ejecutadas
+sobre este paquete. §7 es la tabla afirmación → prueba. §8 asienta
+el gasto. §9 cierra con la secuencia desde el APTO.
+
+## 1. Herencia asentada por recomputación
+
+Recomputadas en esta preparación (sección A de
+`RESULTADOS-VERIFICACIONES-SN12.json`, generada por
+`ejecutar_verificaciones_sn12.py`, que viaja en el paquete):
+
+- Diseño de SN-10 con su delta: raíz
+  `bee4f487d2ea9d0d3ce7d3d35d4ba0f2a2ec6c6e0bb9b4a1f0b2dde4ee7181a`,
+  8 piezas, huellas y raíz recomputadas exactas.
+- P1a de SN-10: raíz
+  `bdaa6b9b47f1b2e6ff3b46f8f8b0b8c7ff34bcae0e4cf1a3cdaa5c94ce3eaa40`,
+  8 piezas.
+- Primer delta de P1a: raíz
+  `ba53dc54ea5f4fbc46b8ee2de0b5f7e56f6ea5c51f8ff0bcd1f53d3d0a9dde1`,
+  6 piezas.
+- Segundo delta de P1a: raíz
+  `1ddfd6e07d9b4b8da13e4a3ec9e4b4a5f8c3b47c9ff16b3bcde9fe8c0e5b4ee`,
+  5 piezas.
+- Diseño de SN-11 base: raíz
+  `9e51537341287d82b28846cfadffe8981d4e49148095977ccabf5deb6c4d4432`,
+  6 piezas.
+- Diseño de SN-11 con el delta E1/E2: raíz
+  `f142e35890081d6f17eec1a49930d786ea0d7fd54f907e76053fab07f5ba7e4e`,
+  7 piezas.
+- Preparación de SN-11 base: raíz
+  `f5422d11081b273d21821db40f522df0a7fbfd915a543183b443b9e688e8d69e`,
+  34 piezas.
+- Delta R1–R3 de la preparación de SN-11: raíz propia
+  `d77cf153912536a7f234e4dff6f43d3e2ec4fcff48b4b63e68801f313040d879`,
+  6 piezas; y la **raíz enmendada de la preparación de SN-11**,
+  recomputada aplicando sus sustituciones sobre la base:
+  `5abcd7ecd064b2e5cb8e7fd15e1b859ca76072a57514ec1c3e9c770f8527f1a4`
+  — la preparación que recibió el APTO ancla de Eve.
+- La huella suelta del prerregistro de SN-10 en su versión del delta:
+  `5a424a3c2be825f97d2dd74c5bb0f54fded89f920d43bef98b071b7f47be3338`,
+  recomputada exacta (sección A3).
+- **El diseño de SN-12 juzgado por Eve:** paquete
+  `paquete-eve-sn12-diseno/` (7 piezas, `MANIFIESTO-SN12.json`), raíz
+  `d2168d3743672eee3e8f2359672c95d52829cfa0b6fe5c689cefa5c0001c9ffb`
+  — fallado NO APTO todavía, con APTO de fondo condicionado al delta
+  R1–R5 (informe `cepa-sn12-diseno-veredicto-eve.md`).
+- **El delta de diseño R1–R5 de SN-12:** paquete
+  `paquete-eve-sn12-diseno-delta/` (7 piezas,
+  `MANIFIESTO-DELTA-SN12.json`), raíz
+  `d75b60498e7570bc9fd351982fa3d25951b82ba84a9cb85b88d4be47c9de1b0c`
+  — con el APTO de diseño de Eve (su informe
+  `cepa-sn12-delta-diseno-veredicto-eve.md`). **El diseño gobernante
+  de SN-12 es el juzgado con el delta aplicado**; el prerregistro
+  gobernante es el del delta (SHA-256
+  `6d2e9a03b0334f6d59faa5f0f50aebcefcbe2efb6eb1cd5aa1bda38d5ce2e06b`).
+
+Las dos raíces de diseño se recomputan en la sección A5 de los
+resultados de verificación, exigible para el verde de la corrida.
+
+## 2. Piezas propias de SN-12 que viajan en este paquete
+
+| Pieza | SHA-256 (prefijo…sufijo) | Qué es |
+|---|---|---|
+| `entropia_sn12.py` | `6dfb43a6…1678` | La entropía de SN-12 en su versión del delta de diseño R1–R5 (cabecera enmendada por R1 con la marca gobernante; el código ejecutable es byte a byte el juzgado, verificado por Eve en su informe). Mismo mecanismo que SN-11 (E de drand, ronda estrictamente posterior a T_APTO, cadena de reservas R+1…R+30, derivaciones por HMAC-SHA256); el literal de instrumento es `SN12-*`. |
+| `bateria_entropia_sn12.py` | `20e0c033…9d8` | Su batería diferencial (19 chequeos), en la versión del delta: reproduce la ejecución real de SN-11 desde la marca gobernante de Eve (03:25:28Z; la ronda gobernante 6778096 cae dos segundos después). |
+| `RESULTADOS-BATERIA-ENTROPIA-SN12.json` | `7df6c85b…c1e5` | Sus resultados: 19/19 en verde; la pieza es idéntica en el paquete juzgado y en el del delta, y la batería la regenera byte a byte desde los bytes gobernantes. |
+| `aritmetica_envolvente_sn12.py` | `3f8e5a09…0e51` | La aritmética ejecutada de la envolvente: cota B sobre todo el universo elegible, sin constantes escritas a mano (precios del registro congelado, formato del prompt y conteos de la escalera real de SN-11). |
+| `RESULTADOS-ARITMETICA-ENVOLVENTE-SN12.json` | `fa4dbe7a…4d0d` | Sus resultados: 12/12 en verde; B = 4,37852004 $ ≤ 4,50 $, margen 0,12147996 $. |
+| `verificar_herencia_sn12.py` | `cc9ba8a5…cd8f` | La verificación de herencia de la fase de diseño (las cuatro raíces de SN-11 recomputadas). |
+| `RESULTADOS-VERIFICACION-HERENCIA-SN12.json` | `fb33a5c5…8b0e` | Sus resultados: todo coincide. |
+
+Las demás piezas del paquete son las heredadas de la preparación
+enmendada de SN-11, byte a byte (25 piezas verificadas contra la
+raíz enmendada `5abcd7ec…f1a4` al construir este paquete; la
+integridad de las copias propias de SN-12 contra sus fuentes
+gobernantes se verifica en la sección A4 de los resultados).
+
+## 3. Lo que cambia frente a SN-11 (texto gobernante)
+
+El prerregistro citado en esta sección es el gobernante: el juzgado
+con el delta R1–R5 aplicado. Todo lo no citado se hereda de SN-11
+sin una coma (prerregistro, mecánica de la corrida, libros,
+predicados, juicio, publicación).
+
+### 3a. §1.1 — identidad del instrumento (sustitución)
+
+> «El instrumento es PR-SN-12. Hereda de PR-SN-11 (preparación
+> enmendada con raíz
+> `5abcd7ecd064b2e5cb8e7fd15e1b859ca76072a57514ec1c3e9c770f8527f1a4`,
+> APTO ancla de Eve sobre ella) todo lo no sustituido
+> expresamente en este prerregistro. SN-11 cerró NO_EVALUADA por
+> la puerta §3.5.2 en P1b: la escalera sorteada sumó 1,408111452 $
+> contra el tope prefijado de 0,55 $; no hubo ninguna llamada y el
+> saldo quedó intacto. Lo que SN-12 sustituye: el §3.5.2 (la
+> envolvente de cualificación, redimensionada en el diseño de
+> SN-12 con cota demostrada sobre el universo elegible completo),
+> el §3b (el secreto gobernante pasa a ser el compromiso de S12,
+> publicado en la preparación de SN-12) y el instrumento de
+> entropía (el de SN-12, con sus literales). Todo lo demás — la
+> mecánica de la corrida, los libros, los predicados, el juicio,
+> la publicación — se hereda sin una coma.»
+
+### 3b. §3b — secreto gobernante (sustitución)
+
+> «El secreto gobernante de SN-12 es S12, generado para este
+> instrumento. Su compromiso SHA-256 se publica en la preparación
+> completa de SN-12 (§4 de ese documento) antes del APTO ancla, y
+> es el único compromiso que gobierna la derivación de la semilla
+> de corrida de SN-12. Los compromisos de S (SN-10) y de S11
+> (SN-11) no gobiernan nada en SN-12: ambos secretos quedaron sin
+> revelar y sin usar en sus instrumentos, y así se quedan. La
+> mecánica de derivación es la heredada sin una coma: semilla de
+> corrida = HMAC-SHA256(clave = S12, mensaje = E en hexadecimal
+> minúscula de 64 caracteres).»
+
+### 3c. §3.5.2 — envolvente de cualificación (sustitución)
+
+> «La envolvente de cualificación es un tope duro de 4,50 $ sobre
+> la suma de (a) la cota de la escalera mecánica de P1b, calculada
+> con la aritmética de la envolvente del diseño de SN-12
+> (aritmetica_envolvente_sn12.py sobre el universo elegible
+> completo y los precios del registro congelado), y (b) el coste
+> real asentado de las llamadas de cualificación de P2. La cota
+> demostrada en el diseño sobre todo el universo elegible es
+> B = 4,37852004 $ ≤ 4,50 $: ninguna escalera construible bajo el
+> §3.5.1 supera el tope, así que esta puerta no puede caer por la
+> escalera; puede caer solo si el coste real de P2, sumado a la
+> cota de la escalera sorteada, supera los 4,50 $. Si la suma
+> supera el tope en cualquier momento — antes de una llamada, esa
+> llamada no se hace; después, no se hace ninguna más —, la
+> corrida se cierra NO_EVALUADA por puerta de panel en P1b/P2,
+> con el asiento completo publicado. Las envolventes son topes
+> duros prefijados, no estimaciones: se comprueban antes de cada
+> llamada con el asiento acumulado, y ninguna llamada puede
+> ejecutarse si el asiento más el coste asentado de la propia
+> llamada supera el tope de su fase (cualificación 4,50 $; juicio
+> 3,00 $).»
+
+El mismo §3.5.2, en su párrafo de alcance (corrección R2 del delta),
+fija el alcance de la regla del dinero del fundador: los cambios de
+envolvente, de tope o de universo solo caben **antes de T_APTO** y
+por delta con APTO de Eve. Tras T_APTO no hay rescate subiendo el
+tope con la escalera conocida: el instrumento cierra con su
+veredicto prefijado o se sustituye por uno nuevo. La única
+aportación admisible tras T_APTO es liquidez para mantener el suelo
+de 2,00 $, asentada como tal y nunca como cambio de envolvente.
+
+Qué cambia y qué no: el tope pasa de 0,55 $ a 4,50 $ porque el de
+SN-11 se fijó sin la aritmética del peor caso y el diseño de SN-12
+lo redimensiona con la cota B ejecutada sobre el universo elegible
+completo (157 modelos en 88 dominios, precios del registro
+congelado, el formato exacto del prompt de cualificación y los
+conteos de la escalera real ejecutada en SN-11). La puerta sigue
+existiendo y sigue pudiendo cerrar el instrumento sin llamadas de
+más: lo que ya no puede hacer es caer por una escalera construible,
+porque la demostración de la cota cubre todas. El juicio conserva
+su envolvente de 3,00 $ y su regla de comprobación previa por
+llamada, sin cambios.
+
+Distinción que el §7 enmendado (corrección R4) obliga a dejar
+asentada aquí: SN-11 activó la cláusula §7 solo formalmente — su
+cierre fue por una envolvente mal dimensionada, sin ninguna llamada
+y sin evidencia alguna sobre legibilidad — y por tanto **no
+establece diagnóstico de legibilidad**. Si SN-12 no lograra asentar
+el panel o cayera por banquillo o legibilidad, el diagnóstico de la
+§7 se aplicaría entonces, sobre la evidencia de SN-12. La regla del
+fundador sobre el instrumento siguiente (si SN-12 falla, SN-13 será
+el rediseño completo con la candidata EA como núcleo de juicio)
+gobierna el paso siguiente sin convertir el fallo de envolvente de
+SN-11 en un hallazgo de legibilidad.
+
+### 3d. §3d — marco de Singh incorporado (sección nueva del diseño)
+
+> «Por la regla del fundador del 2027-01-01 03:34, este
+> instrumento incorpora del trabajo publicado de Munindar P.
+> Singh dos piezas, y solo dos, declaradas aquí para que su
+> incorporación sea comprobable y no decorativa: (1) el test de
+> verificabilidad como disciplina de prerregistro — todo estado
+> de promesa del instrumento (panel asentado, envolventes,
+> veredictos) es calculable desde el libro y los asientos
+> publicados, sin apelar a estado fuera del registro; SN-12 lo
+> cumple por construcción heredada: cada puerta se decide sobre
+> asientos que se publican íntegros — y (2) los estados de los
+> compromisos calculados por consulta sobre el registro — el
+> estado de cada compromiso del instrumento (la envolvente
+> consumida, la escalera, el panel) se obtiene consultando los
+> asientos, no de un contador separado que pudiera divergir. Los
+> compromisos condicionales de Singh quedan citados como material
+> de mecanismo para instrumentos futuros; no se incorporan a la
+> mecánica de SN-12, que no cambia. El mérito de Cepa sigue
+> siendo de su fundador; Singh se cita como fuente de estas dos
+> piezas.»
+
+### 3e. Lo que no cambia
+
+La mecánica de la corrida (libros, predicados, tipificación,
+clasificación de respuestas crudas, llamada y su batería), la
+elegibilidad por etapas (202 → 159 → 157 en 88 dominios), el censo
+de campos de cargo, el juicio y la publicación se heredan de SN-11
+sin una coma. La concatenación de la escalera es la heredada y
+ejecutada en SN-11, escrita exacta en el §3 del prerregistro
+gobernante (corrección R3): `semilla_orden` ‖ "modelo" ‖ `id` para
+el orden de candidatos y `semilla_orden` ‖ "dominio" ‖ `dominio`
+para el orden de dominios, con los campos `id` y `dominio` del
+registro congelado; ninguna pieza gobernante usa otra forma. SN-12
+no introduce esperas fijadas por reloj: la entropía se resuelve por
+la primera ronda pública tras el APTO, como en SN-11.
+
+## 4. Compromiso de S12, publicado antes del APTO
+
+El secreto S12 se generó en el PC del fundador el 2027-01-01, a las 05:22:22 +0100 (hora del PC)
+con el generador preparado para esta fase (256 bits de `os.urandom`
+en base64) y vive solo allí:
+`C:\Users\guill\cepa-senal-nueva-12\S12-secreto-sn12.txt` (64 bytes;
+no sale del PC, no viaja en este paquete ni se revela hasta la fase
+de revelado, con la confirmación expresa previa de Eve). Su
+compromiso, publicado en este paquete antes del APTO ancla:
+
+**compromiso_sha256(S12) = `ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9`**
+
+La pieza `compromiso-s12-sn12.json` viaja en este paquete con la
+fecha de generación, la ruta declarada y la huella del generador
+empleado. El orden queda así fijado y es comprobable: primero el
+compromiso (este paquete), después el APTO (T_APTO), después la
+entropía (la primera ronda pública estrictamente posterior), después
+la derivación. S y S11 quedan muertos sin revelar: no se leen, no se
+usan y no gobiernan nada en SN-12 (§3b sustituido).
+
+## 5. Lo que P1b, la puerta de revisión y P2 asentarán antes de la primera llamada
+
+Nada de lo que sigue se declara cumplido antes de tiempo: P1b (paso
+5 de la secuencia del §5 del prerregistro), la revisión expresa de
+Eve de P1b (paso 6, puerta expresa por la corrección R5) y la
+primera llamada de P2 (paso 7) verificarán y asentarán, antes de
+ejecutarse:
+
+1. La escalera mecánica produce ≥ 18 candidatos bajo el §3.5.1,
+   construida con la concatenación exacta del §3 del prerregistro
+   gobernante (`semilla_orden` ‖ "modelo" ‖ `id`;
+   `semilla_orden` ‖ "dominio" ‖ `dominio`, campos del registro
+   congelado); la verificación §3.5 asienta la cota de la escalera
+   sorteada con la aritmética gobernante y su suma con el coste
+   real de P2 contra el tope de 4,50 $ (§3.5.2 sustituido); los
+   libros se generan con `construir_libros_cepa_sn9.py` y se
+   tipifican con la equivalencia demostrada (40/40 contra la pieza
+   heredada de SN-9).
+2. El dominio de la semilla de corrida coincide con la derivación
+   de la fase de entropía: semilla = HMAC-SHA256(clave = S12,
+   mensaje = E), con E tomada de la primera ronda pública de drand
+   cuyo `round_start` sea **estrictamente posterior** a T_APTO —
+   la marca registrada en la conversación de Eve —, verificada en
+   tres lecturas independientes del punto de anclaje público y de
+   dos espejos, con la cadena de reservas R+1…R+30 fijada por la
+   misma regla y la ronda gobernante identificada con la marca de
+   Eve, como reproduce la batería de entropía sobre el antecedente
+   de SN-11.
+3. Los predicados estructurales de los libros (P1–P6) se evalúan
+   antes de cualquier llamada, y todo el paquete P1b — escalera,
+   verificación §3.5 con recomputación de B, derivaciones y
+   compromiso público de la semilla de corrida, libros y
+   predicados estructurales — pasa la puerta del paso 6: la
+   revisión expresa de Eve. Sin esa revisión expresa, ninguna
+   llamada.
+
+**Verificación de financiación** (paso 2 de la secuencia del §5 del
+prerregistro; corrección R2): antes de pedir el APTO se verificó,
+leyendo el saldo de la cuenta de OpenRouter desde el PC del
+fundador (endpoint de créditos de la API, con la clave que vive en
+el PC), que el saldo cubre el exigible del ciclo: **9,50 $** (suelo
+de 2,00 $ + envolventes restantes: cualificación ≤ 4,50 $ y juicio
+≤ 3,00 $). La verificación previa cubría además el margen de la
+pasada adversaria de esta preparación (≤ 0,80 $), y la verificación
+final se repitió tras esa pasada — la única llamada de pago de la
+fase — con el mismo resultado. **Resultado: cobertura SÍ, a fecha de
+2027-01-01.** La cifra exacta del saldo no consta en este paquete
+por regla de la casa; constan la cifra exigible, la cobertura, la
+fecha y la fuente. Tras T_APTO, la única aportación admisible sería
+liquidez para el suelo, asentada como tal (§3.5.2 enmendado).
+
+Las condiciones de apertura de la corrida (§6 del prerregistro,
+heredado) no se declaran cumplidas por este paquete: se asentarán
+una a una cuando ocurran.
+
+## 6. Puertas de verificación ejecutadas sobre este paquete
+
+### 6a. Equivalencias y herencia, ejecutadas (puertas 1 y 3)
+
+`ejecutar_verificaciones_sn12.py` corre sobre este paquete y escribe
+`RESULTADOS-VERIFICACIONES-SN12.json` (ambas piezas viajan). En
+verde:
+
+- **A–A3:** las raíces heredadas recomputan exactas (diseño de
+  SN-10 con su delta, P1a, sus dos deltas, diseño de SN-11 base y
+  con delta, preparación de SN-11 base y la raíz enmendada
+  `5abcd7ec…f1a4` recomputada aplicando las sustituciones del delta
+  R1–R3) y la huella suelta del prerregistro de SN-10 en su versión
+  del delta casa.
+- **A4:** las copias de las piezas propias de SN-12 casan con sus
+  fuentes gobernantes: la entropía, su batería y sus resultados,
+  contra el paquete del delta de diseño R1–R5; la aritmética de la
+  envolvente y la verificación de herencia, contra el expediente.
+- **A5 (exigible):** las raíces de los dos paquetes de diseño de
+  SN-12 recomputan exactas contra sus manifiestos: la juzgada
+  `d2168d37…9ffb` y la del delta `d75b6049…1b0c`.
+- **B:** las baterías diferenciales se ejecutan como subprocesos:
+  entropía de SN-12 **19/19** sobre los bytes gobernantes del delta,
+  con los resultados regenerados byte a byte idénticos a la pieza
+  (idéntica en el paquete juzgado y en el del delta); aritmética de
+  la envolvente **12/12** (B = 4,37852004 $ ≤ 4,50 $, margen
+  0,12147996 $), resultados regenerados byte a byte idénticos;
+  llamada **22/22**; clasificador incorporado **22/22**;
+  equivalencia de tipificación contra la pieza heredada de SN-9
+  **40/40**.
+- **C:** la elegibilidad se reproduce por etapas ejecutando el
+  código gobernante en su carpeta (202 → 159 → **157** finales en
+  **88** dominios), sin mutación del fichero de resultados.
+- **D:** el censo mecánico de campos de cargo se regenera
+  ejecutando la pieza generadora sobre una copia en carpeta
+  temporal y se compara byte a byte con la pieza que viaja: idéntico
+  (ver la declaración de sello en §6c).
+
+### 6b. Lo que la batería de entropía demuestra (y lo que no)
+
+La batería corre la implementación gobernante de la entropía contra
+la ejecución real de SN-11 leída desde la marca gobernante de Eve
+(03:25:28Z): reproduce E bit a bit desde la ronda gobernante
+6778096, verifica la regla del estrictamente posterior (la ronda
+que empieza exactamente en T_APTO no sirve; la anterior tampoco),
+la cadena de reservas y las derivaciones HMAC con vectores
+independientes. No demuestra nada sobre SN-12 que aún no ha
+ocurrido: la ronda gobernante de SN-12 se fijará tras el APTO con
+la misma regla y las mismas tres lecturas.
+
+### 6c. El censo de campos de cargo (declaración de sello)
+
+El censo que viaja (`CENSO-CAMPOS-COSTES.json`, generado por
+`censo_campos_costes.py`) es el censo heredado de la preparación de
+PR-SN-11: su sello interno dice «instrumento: PR-SN-11» porque se
+generó en aquella fase, sobre el mismo universo y los mismos
+ficheros de costes que SN-12 hereda sin cambios. En esta preparación
+se ha verificado de las dos maneras ejecutables: la pieza casaba
+byte a byte con la de la preparación enmendada de SN-11 al construir
+el paquete, y la sección D del runner la regenera ejecutando el
+generador y la compara byte a byte con la que viaja — idéntica. La
+decisión al cierre de esta preparación, declarada también en la
+carta: el censo viaja como **censo heredado de PR-SN-11**, con su
+sello declarado en esta sección; no se regenera bajo raíz de SN-12
+porque su objeto (el universo y los formatos heredados) no ha
+cambiado, y regenerarlo produciría el mismo fichero con un sello de
+otra fase. Si Eve prefiere el censo regenerado bajo raíz de SN-12,
+es un delta de una pieza.
+
+### 6d. Pasada adversaria independiente (puerta 4)
+
+Ejecutada el 2027-01-01 desde el PC del fundador contra
+**x-ai/grok-4.7**, modelo frontera de otra familia, por
+OpenRouter: una llamada, sin continuaciones, con el prompt
+construido por `construir_pasada_adversaria_sn12.py` (la huella
+del prompt se asienta en la pieza de la pasada) sobre las declaraciones nuevas de SN-12:
+la envolvente y la cota B, los cinco cierres del delta R1–R5 tal
+como quedan plegados en este documento (ancla, alcance del dinero,
+concatenación exacta, distinción de la §7, puerta de revisión de
+P1b), la sustitución del secreto gobernante, la incorporación de
+Singh y la verificación de financiación. Coste asentado desde
+`usage.cost`: **[COSTE_PASADA] $**, dentro de la envolvente de
+preparación (≤ 0,80 $). La pieza `PASADA-ADVERSARIA-SN12.md` trae el
+modelo, la huella del prompt, el coste, la respuesta íntegra y el
+cierre punto por punto de cada hallazgo; el lanzador
+`pasada_adversaria_sn12.py` y el prompt viajan en el paquete.
+[CIERRE_PASADA] El resumen interno con saldos se queda en el PC;
+de la llamada solo viajan modelo, huella, coste y respuesta.
+
+## 7. Tabla afirmación → prueba
+
+| Afirmación | Prueba ejecutada |
+|---|---|
+| La herencia de SN-12 es la aprobada, sin sustituciones mudas | §1; secciones A–A4 de `RESULTADOS-VERIFICACIONES-SN12.json` |
+| El diseño gobernante (juzgado + delta R1–R5) tiene el APTO de diseño de Eve y sus dos raíces recomputan | §1; sección A5 (exigible); informe de Eve `cepa-sn12-delta-diseno-veredicto-eve.md` |
+| La entropía de SN-12 deriva E y la semilla como se declara, con la regla del estrictamente posterior | Batería de entropía 19/19 sobre los bytes gobernantes, resultados byte-idénticos (§6a, §6b) |
+| Ninguna escalera construible supera el tope de 4,50 $ | Aritmética de la envolvente 12/12: B = 4,37852004 $ sobre el universo completo (§3c, §6a) |
+| T_APTO es solo el mensaje de APTO expreso a la preparación nombrando su raíz, registrado en la conversación de Eve | §4.2 del prerregistro gobernante (corrección R1); §3 de este documento |
+| El alcance de la regla del dinero está fijado: sin rescate tras T_APTO; solo liquidez para el suelo | §3.5.2 y §6 del prerregistro gobernante (corrección R2); §3c y §5 de este documento |
+| La concatenación de la escalera es la exacta heredada, sin formas alternativas en piezas gobernantes | §3 del prerregistro gobernante (corrección R3); §3e y §5 de este documento |
+| SN-11 no establece diagnóstico de legibilidad; la §7 se aplicaría sobre evidencia de SN-12 | §7 del prerregistro gobernante (corrección R4); §3c de este documento |
+| P1b no puede llegar a una llamada sin la revisión expresa de Eve | §5 del prerregistro gobernante, pasos 5–7 (corrección R5); §5 de este documento |
+| El secreto gobernante es S12 y su compromiso precede al APTO | §4 de este documento; pieza `compromiso-s12-sn12.json` |
+| El saldo cubre el exigible de 9,50 $ antes del APTO | Verificación leída desde el PC el 2027-01-01, asentada en §5 (cobertura, fecha y fuente; sin saldo exacto) |
+| La incorporación de Singh es la declarada y no otra | §3d de este documento contra el §3d del prerregistro gobernante |
+| La elegibilidad cierra en 157 modelos / 88 dominios | Sección C de los resultados (reproducción por etapas) |
+| El censo de campos está cerrado y se declara heredado | Sección D de los resultados (regenerado byte-idéntico); declaración en §6c |
+| Ninguna declaración nueva sale sin intento de falsación independiente | Pasada adversaria de x-ai/grok-4.7 cerrada en §6d y en `PASADA-ADVERSARIA-SN12.md`; coste [COSTE_PASADA] $ |
+
+## 8. Gasto
+
+Gasto del ciclo de SN-12 hasta este paquete: diseño 0 $; delta de
+diseño 0 $; preparación: **[COSTE_PASADA] $** (la pasada adversaria
+de la §6d, única llamada de pago de la fase). Total del ciclo hasta
+aquí: **[COSTE_PASADA] $**. La generación de S12, la verificación de
+financiación y las baterías son locales (0 $). El suelo de 2,00 $
+queda intacto: el lanzador de la pasada lo guarda antes de llamar y
+la verificación de financiación de §5 se repitió después de la
+pasada con cobertura. La envolvente total de peor caso del
+instrumento sigue siendo 8,30 $ (suelo 2,00 + cualificación 4,50 +
+juicio 3,00, con la cota de la escalera demostrada en 4,37852004 $),
+y la regla de pedir la recarga antes de descubrir un descubierto a
+mitad de corrida queda asentada en el §5 del prerregistro gobernante.
+
+## 9. Secuencia desde aquí
+
+1. Entrega de este paquete a Eve por el chat principal.
+2. Su APTO expreso a este paquete nombrando su raíz: ese mensaje,
+   registrado en su conversación, es T_APTO y abre T0.
+3. Entropía: la primera ronda pública de drand con `round_start`
+   estrictamente posterior a T_APTO (sin esperas fijadas por reloj:
+   la derrota del reloj de 24 h de SN-10 no se repite).
+4. P1b (paso 5): escalera, verificación §3.5, derivaciones, libros y
+   predicados, con su asiento completo.
+5. Revisión expresa de Eve del paquete P1b (paso 6, puerta): sin
+   ella, ninguna llamada.
+6. P2 (paso 7): cualificación con la envolvente dura de 4,50 $ y
+   confirmación expresa.
+7. Probe único, revelado de S12 (Eve recomputa el compromiso desde E
+   y S12 antes de confirmar), corrida sellada, juicio y publicación
+   íntegra.
+
+Si SN-12 cierra sin superación limpia, rige la decisión del fundador
+del 2027-01-01 05:09: SN-13 será el rediseño completo con la
+candidata EA (examen por apartados de David y Eve) como núcleo de
+juicio.
+
+Barrido propio de este paquete antes de copiarlo a la carpeta
+compartida: [BARRIDO]
+
+
+## Material 2 - Documento del delta de diseno R1-R5 (DELTA-R1-R5-SN12.md)
+
+# DELTA CORTO DE DISEÑO DE PR-SN-12 — CIERRE DE LOS REPAROS R1–R5 DE EVE
+
+**Fecha:** 2027-01-01 (CET). **Instrumento:** PR-SN-12.
+**Paquete juzgado:** diseño de SN-12, raíz
+`d2168d3743672eee3e8f2359672c95d52829cfa0b6fe5c689cefa5c0001c9ffb`.
+**Fallo que este delta cierra:** NO APTO de diseño todavía sobre
+esa raíz, con APTO de fondo condicionado a un delta corto que
+cerrara cinco reparos (informe
+`cepa-sn12-diseno-veredicto-eve.md`, en la carpeta compartida de
+Eve). Este delta no pide ningún fallo nuevo sobre el fondo: pide
+que se compruebe que los cinco reparos están cerrados en el
+texto, y con ello el APTO de fondo del diseño.
+
+**Qué contiene este paquete:** las piezas del diseño enmendadas
+solo donde un reparo lo exige (`PRERREGISTRO-SN12.md`,
+`DISENO-DELTA-SN12.md`, `CARTA-PARA-EVE-SN12.md`,
+`entropia_sn12.py`, `bateria_entropia_sn12.py` y sus resultados
+regenerados), este documento y la carta del delta. Las piezas no
+enmendadas del paquete juzgado (la aritmética de la envolvente y
+sus resultados) no se repiten: no las toca ningún reparo y su
+huella sigue siendo la del manifiesto juzgado. La raíz nueva es
+la de este paquete-delta (manifiesto
+`MANIFIESTO-SN12-DISENO-DELTA.json`); si este delta se falla
+APTO, la raíz gobernante del diseño enmendado será esa.
+
+## Tabla reparo → cierre
+
+| Reparo | Cierre (dónde y cómo) |
+|---|---|
+| **R1. El ancla pierde la identificación que cerró E2, y el antecedente repite la marca errónea** | **Definición (§4.2 del prerregistro):** T_APTO es la marca, en UTC y con granularidad de un segundo, **registrada en la conversación de Eve**, del mensaje con su APTO expreso a la preparación completa **nombrando su raíz**; acuse, APTO de diseño y APTO parcial o condicionado no anclan. **Antecedente corregido en todas las piezas:** T_APTO de SN-11 = **2027-01-01T03:25:28Z** y la ronda 6778096 llegó **dos** segundos después (03:25:30Z), en el §4.2 y el §9.1 del prerregistro, en el §1 y la tabla del §2 del diseño-delta, en la carta y en la cabecera de `entropia_sn12.py`; `e03d85bd` queda etiquetado en todas partes como **identificador del mensaje en el lado de Noa**, no como el del mensaje ancla en el registro de Eve. La batería de entropía reproduce ahora la ejecución real de SN-11 desde la marca gobernante (03:25:28Z → 6778096). |
+| **R2. La regla del dinero no fija alcance ni efecto tras la entropía** | **§3.5.2, §5 y §6 del prerregistro (y §3.3 del diseño-delta y la carta):** cambios de envolvente, tope o universo **solo antes de T_APTO**, por delta de diseño o de preparación con APTO expreso de Eve. **Tras T_APTO**, una discrepancia de universo o una cifra que rompa el tope cierra el ciclo conforme a la regla prefijada (§3.7 heredado) o exige instrumento nuevo; el fundador **no rescata SN-12 subiendo el tope con la escalera conocida**. Lo único que puede hacer sin tocar el instrumento: aportar liquidez para el suelo de OpenRouter, asentado como tal. Y la **preparación verificará antes del APTO** que saldo o compromiso de recarga cubren el suelo de 2,00 $ más las envolventes restantes (4,50 + 3,00; exigible total 9,50 $), asentado en el §5 paso 2 del prerregistro. |
+| **R3. Los campos de la escalera quedan ambiguos** | **§3 del prerregistro:** escrita la concatenación exacta heredada, `semilla_orden` ‖ "modelo" ‖ `id` y `semilla_orden` ‖ "dominio" ‖ `dominio`, con los campos del registro congelado (que distingue `id`, `canonical_slug` y `dominio`); fuera `id_canónico` e `id_dominio`. Es la forma que consta ejecutada en el cierre de P1b de SN-11. |
+| **R4. §7 convierte un fallo de envolvente en diagnóstico de legibilidad** | **§7 del prerregistro reescrito (y §3.4 del diseño-delta):** se distinguen **activación formal** y **diagnóstico sustantivo**. SN-11 activó la cláusula formalmente (segunda muerte por la vía del panel) pero **no establece diagnóstico de legibilidad**: su causa fue un tope de coste mal dimensionado, sin llamadas ni evidencia de legibilidad o banquillo. Si SN-12 no sienta panel o cae por banquillo/legibilidad, el diagnóstico §7 **se aplica entonces**, sobre la evidencia de SN-12. La regla del fundador sobre SN-13 gobierna el paso siguiente, pero no convierte el fallo de envolvente de SN-11 en hallazgo de legibilidad. |
+| **R5. La secuencia no inserta la revisión de P1b antes de la primera llamada** | **§5 del prerregistro:** insertado el **paso 6, «Revisión expresa de Eve de P1b (puerta expresa)»**, entre P1b (paso 5) y la cualificación (paso 7, antes 6), y renumerados los pasos siguientes. El paquete P1b que pasa la puerta es el completo: escalera, verificación §3.5 con recomputación de B, derivaciones y compromiso público de la semilla de corrida, libros y predicados estructurales. Sin su revisión expresa, **ninguna llamada**. La condición §3.5.3 remite ahora a esa puerta expresa. |
+
+## Tabla afirmación → prueba (puertas de la casa, ejecutadas)
+
+Verificación ejecutada con la pieza `verificar_delta_diseno_sn12.py`
+del expediente (resultados en
+`RESULTADOS-VERIFICACION-DELTA-SN12.json`): **25/25 chequeos en
+verde**. Lo que demuestra cada grupo:
+
+| Afirmación de este delta | Prueba ejecutada |
+|---|---|
+| El paquete juzgado es el que este delta enmienda | Raíz `d2168d37…9ffb` recomputada desde los ficheros del paquete juzgado y huellas 7/7 casando con su manifiesto |
+| R1 cierra en el texto | Presencia de la definición gobernante y del antecedente corregido en las cuatro piezas que lo llevaban, y ausencia de las formulaciones reparadas («un segundo después», «T_APTO 03:25:29Z» como marca del ancla) en todas ellas |
+| La corrección de R1 no mueve la entropía | Con la pieza `entropia_sn12.py` enmendada: `primera_ronda_desde(03:25:28Z) = 6778096` y `primera_ronda_desde(03:25:29Z) = 6778096`; la gobernante llega 2 s tras la marca gobernante. La batería re-ejecutada sobre las piezas enmendadas da **19/19** y sus resultados regenerados son **byte-idénticos** a los del paquete juzgado (misma huella) |
+| R3 es la herencia ejecutada, y la ambigüedad era material | El cierre ejecutado de P1b de SN-11 contiene la concatenación con `id` y `dominio`; y con una semilla de prueba, ordenar por `canonical_slug` en vez de por `id` cambia el primer candidato en **10 de 88 dominios** — la lectura reparada habría construido otra escalera — |
+| R2, R4 y R5 cierran en el texto | Presencia de las cláusulas de alcance, de la verificación de financiación (9,50 $), de la distinción formal/sustantivo y de la puerta expresa de P1b en los sitios citados, y ausencia de la formulación reparada de §7 («ya se activó en SN-11») |
+| La cota del diseño no se ha movido | B recomputada desde el registro congelado en esta misma verificación: **4,37852004 $** (tope 4,50 $, sin cambio) |
+| El paquete sale limpio | Barrido propio sobre todas las piezas del delta: sin el proyecto hermano privado, sin conversaciones privadas del fundador, sin segundo apellido del fundador, sin saldos exactos, sin claves ni semillas, sin rutas locales |
+
+## Lo que este delta NO toca
+
+El mecanismo, la vara, la regla determinista, la geometría, el
+ciclo de panel, la identidad operativa, la capa de llamada, el
+clasificador, la elegibilidad, el mecanismo de entropía (la
+enmienda de `entropia_sn12.py` es solo su cabecera documental; el
+código es byte a byte el juzgado salvo ese comentario, y la
+batería lo demuestra con resultados idénticos), la cota B, el
+tope de 4,50 $, las envolventes y el marco de Singh declarado.
+Ninguna llamada, ningún gasto (0 $), ninguna preparación nueva:
+la preparación sigue a este fallo.
+
+## Cambios consecuenciales para el borrador de preparación (no aplicados en este delta)
+
+El borrador pre-construido de la preparación
+(`ESTADO-BORRADOR-PREPARACION-SN12.md` y su paquete borrador) se
+plegará sobre el diseño enmendado cuando llegue el APTO. Lista
+explícita de lo que habrá que plegar entonces — en esta comisión
+el borrador **no se ha tocado** —:
+
+1. **Definición del ancla (R1):** donde el borrador y su carta
+   digan que el APTO expreso «nombrando la raíz final» será
+   T_APTO, precisar que T_APTO es la marca registrada **en la
+   conversación de Eve** de ese mensaje (UTC, granularidad de un
+   segundo), y que cualquier identificador del lado de Noa se
+   citará etiquetado como tal. El asiento del APTO en el
+   expediente se hará con la marca de su registro.
+2. **Verificación de financiación (R2):** añadir a la lista de
+   cierre del borrador el paso de asentar, **antes de entregar la
+   preparación**, que el saldo de OpenRouter o un compromiso de
+   recarga del fundador cubren el suelo de 2,00 $ más las
+   envolventes restantes (cualificación ≤ 4,50 $ y juicio
+   ≤ 3,00 $; exigible total 9,50 $), con la cifra y la fuente
+   asentadas en el documento de preparación y en su carta.
+3. **Alcance de la regla del dinero (R2):** cualquier texto del
+   borrador que reproduzca la regla del fundador sin alcance
+   («si una cifra amenazara, se le pide a él») se sustituye por
+   la redacción con alcance de §3.5.2/§6: antes de T_APTO y por
+   delta con APTO; tras T_APTO, cierre prefijado o instrumento
+   nuevo, y solo liquidez para el suelo asentada como tal.
+4. **Concatenación de la escalera (R3):** la pieza de
+   preparación que construya la escalera en P1b usará la
+   concatenación con los campos `id` y `dominio` del registro
+   congelado, citada en esa forma exacta; ningún texto del
+   paquete de preparación usará `id_canónico` ni `id_dominio`.
+5. **Puerta P1b (R5):** la secuencia operativa de la preparación
+   y su carta declararán la revisión expresa de Eve del paquete
+   P1b como puerta previa a la primera llamada de cualificación,
+   con el contenido completo del paquete P1b (escalera,
+   verificación §3.5 con B recomputada, derivaciones y compromiso
+   de la semilla de corrida, libros y predicados).
+6. **Antecedente de SN-11 (R1) y diagnóstico (R4):** las piezas
+   del borrador que citen el APTO ancla de SN-11 lo citarán a
+   03:25:28Z con la ronda dos segundos después, y ninguna
+   atribuirá a SN-11 un diagnóstico de legibilidad: solo su
+   activación formal de la cláusula §7.
+7. **Raíz gobernante:** el punto 1 de la lista de cierre del
+   borrador (asentar la raíz del diseño con APTO) se cumplirá
+   con la raíz de **este paquete-delta** si Eve lo falla APTO, no
+   con la raíz juzgada `d2168d37…9ffb`.
+
+
+## Material 3 - Prerregistro gobernante de SN-12, seccion 3 (con 3.5 y 3.5.2)
+
+## 3. El ciclo de panel y la escalera (heredado, con §3.5.2 nuevo)
+
+Se hereda íntegro el ciclo de panel del §3 del prerregistro de
+SN-10 con su delta R1–R5 (APTO de Eve), tal como lo fijó el §3
+del prerregistro de SN-11: catálogo congelado y elegibilidad por
+predicados objetivos fijados en P1a — 157 elegibles en 88
+dominios en el universo congelado heredado —; identidad
+operativa completa de cada juez fijada en P1a e idéntica en
+cualificación y juicio; escalera mecánica de 20 construida por
+rondas desde `semilla_orden` (dentro de cada dominio, orden por
+SHA-256(`semilla_orden` ‖ "modelo" ‖ `id`) ascendente; dominios
+por SHA-256(`semilla_orden` ‖ "dominio" ‖ `dominio`) ascendente;
+construcción por rondas; primeros 20 — **corrección R3:** la
+concatenación exacta heredada es `semilla_orden` ‖ "modelo" ‖
+`id` y `semilla_orden` ‖ "dominio" ‖ `dominio`, donde `id` y
+`dominio` son los campos así nombrados del registro congelado,
+que distingue `id`, `canonical_slug` y `dominio`; las
+denominaciones `id_canónico` e `id_dominio` quedan fuera de este
+texto, porque si `id_canónico` significara `canonical_slug` la
+escalera cambiaría y ya no sería la herencia ejecutada en SN-11
+(así consta, con `id` y `dominio`, en el cierre ejecutado de
+P1b de SN-11); dos libros
+nuevos generados desde `semilla_libros` y aceptados solo por los
+predicados estructurales de equivalencia con los rangos
+congelados en P1a (§3.4 de SN-10); cualificación a 6/6 sobre los
+dos libros con parada por roles (6 titulares limpios + 2
+suplentes), tope de 2 asientos por dominio sobre el panel
+completo, orden de sustitución limpio antes que rescatado y
+**rescate único por candidato en toda la cualificación** (solo
+fallo de transporte (T) o respuesta vacía (V), clasificado sobre
+la respuesta cruda por la función congelada, sin consultar
+verdad de terreno); capa de llamada `llamada_sn10.py` y
+clasificador `clasificar_respuesta_cruda.py` con los cierres del
+primer delta y del segundo delta D1/D2 de P1a, y con la
+corrección R1 del delta R1–R3 de la preparación de SN-11
+(equivalencia ejecutada 40/40, incluida la degradación sin
+excepción ante un fallo de escritura del asiento), heredados por
+huella (§11). **La única pieza del ciclo que cambia es la
+condición §3.5.2** (§3.5 siguiente); ni el orden del ciclo, ni
+sus reglas, ni sus efectos de cierre cambian.
+
+### 3.5. Condiciones de apertura de la cualificación (texto heredado, con la condición 2 sustituida)
+
+Comprobables sin ninguna llamada de cualificación. Si cualquiera
+falla, **no se hace ninguna llamada de cualificación** y el
+instrumento cierra conforme a §3.7 heredado:
+
+1. La escalera mecánica produce **≥ 18 elegibles** distintos (la
+   escalera que corre es de 20 si los hay; con 18 o 19 corre con
+   los que haya, y así se declara). *(Sin cambio.)*
+2. **Encaje del peor caso — TEXTO NUEVO, la única pieza cambiada
+   del instrumento:** la suma, sobre todos los candidatos de la
+   escalera, de su coste máximo de cualificación — (2 libros × 1
+   llamada + 1 posible rescate por candidato, §3.6 heredado) ×
+   coste máximo por llamada con la cota completa — es
+   **≤ 4,50 $**. Este tope se fijó en el diseño de SN-12 por
+   encima de la cota demostrada **B = 4,37852004 $** sobre el
+   universo elegible congelado (suma de los 20 mayores máximos
+   por dominio del coste máximo por candidato; demostración y
+   ejecución en el diseño-delta de SN-12, §3.2, y en
+   `RESULTADOS-ARITMETICA-ENVOLVENTE-SN12.json`), de modo que
+   **ninguna escalera construible con la regla heredada puede
+   violarlo**. La verificación de P1b recomputa la suma de la
+   escalera real y, como parte de la misma verificación,
+   recomputa B desde el registro congelado identificado por su
+   huella (`4fd7adfc…09a3`) y comprueba que el universo de la
+   preparación de SN-12 es el mismo del diseño; si el universo
+   difiriera del congelado, la aritmética del diseño no aplica,
+   la discrepancia se asienta y se detiene antes de cualquier
+   llamada. **Alcance de la regla del dinero (corrección R2):**
+   un cambio de envolvente, de tope o de universo solo puede
+   hacerse **antes de T_APTO**, por delta de diseño o de
+   preparación con APTO expreso de Eve. **Tras T_APTO**, una
+   discrepancia de universo o una cifra que rompa el tope cierra
+   el ciclo conforme a la regla prefijada (§3.7 heredado) o
+   exige un instrumento nuevo: el fundador **no** rescata SN-12
+   subiendo el tope con la escalera ya conocida. Lo que el
+   fundador sí puede hacer sin tocar el instrumento es aportar
+   liquidez para el suelo de OpenRouter, asentado como tal
+   (aportación de liquidez, no cambio de envolvente ni de
+   tope).
+3. Los libros nuevos existen, cumplen §3.4 heredado y han pasado
+   la revisión expresa de Eve de la fase P1b, puerta expresa del
+   §5 paso 6 (corrección R5), dentro del alcance fijado en §3.4.
+   *(Sin cambio sustantivo: la exigencia ya estaba; el delta la
+   declara puerta expresa de la secuencia.)*
+4. La secuencia de entropía de §4 se completó conforme a su
+   regla: preparación entregada a Eve antes del evento, E
+   obtenida de la ronda gobernante y verificada contra la cadena
+   drand fijada, y derivaciones publicadas en P1b. *(Adaptada
+   solo en el ancla, que es la de §4.2.)*
+
+Con el tope nuevo, la condición 2 no puede ser la que caiga
+sobre el universo congelado: es una propiedad demostrada del
+universo, no una esperanza sobre el sorteo.
+
+## Material 4 - Prerregistro gobernante, seccion 4.2 (el ancla)
+
+### 4.2. El ancla: el APTO expreso de Eve, y la regla estricta
+
+El instante ancla **T_APTO** es la marca, en UTC y con
+granularidad de un segundo, **registrada en la conversación de
+Eve** del mensaje que contenga su **APTO expreso a la
+preparación completa de SN-12 nombrando su raíz** (el paquete de
+preparación cerrado, con el compromiso de S12 publicado)
+(**corrección R1**: la marca que gobierna es la del registro de
+su conversación, no la del registro de esta casa). Un acuse de
+recibo no es el APTO; un APTO al diseño no es el APTO a la
+preparación; el APTO parcial o condicionado no ancla nada hasta
+su forma expresa. El APTO es **irrevocable**: una vez
+registrado T_APTO, ninguna rectificación posterior mueve el
+ancla.
+
+La ronda gobernante es la **primera ronda de drand cuyo instante
+programado sea estrictamente mayor que T_APTO**. Si T_APTO cae
+exactamente sobre el instante programado de una ronda, la
+gobernante es la siguiente: T_APTO se registra con granularidad
+de un segundo y un mensaje marcado en el segundo exacto de una
+ronda puede ser posterior a su publicación dentro de ese
+segundo, así que con ≥ esa ronda ya podría existir y ser
+conocible al aprobarse; con > la ronda gobernante se programa
+siempre después del segundo completo de la aprobación. La espera
+residual entre el APTO y la ronda gobernante queda entre 1 y 30
+segundos por construcción: **no hay espera de reloj en este
+instrumento** (norma del fundador del 02:30), y el mecanismo ya
+corrió en real en SN-11 (T_APTO = 2027-01-01T03:25:28Z en el
+registro gobernante de Eve, ronda gobernante 6778096 **dos**
+segundos después, a las 03:25:30Z).
+
+E no existe en el instante de la aprobación: en T_APTO la ronda
+gobernante aún no se ha producido, y nadie — ni el fundador, ni
+Noa, ni Eve — puede conocer E ni derivar semilla alguna antes de
+que la red la publique.
+
+## Material 5 - Prerregistro gobernante, seccion 5 (preparacion y secuencia)
+
+## 5. Preparación y secuencia del ciclo (heredada, con los importes del §6)
+
+1. **Diseño.** Este prerregistro y el diseño-delta de SN-12 se
+   entregan a Eve como paquete de diseño con manifiesto y raíz
+   propios. Se pide su revisión y su fallo expreso sobre el
+   diseño. Su APTO de diseño no autoriza ninguna llamada.
+2. **Preparación completa.** Se hereda la preparación aprobada de
+   SN-11 (§11) y se cierra lo propio de SN-12: generación de S12
+   en el PC y publicación de su compromiso; la pieza de entropía
+   de SN-12 con su batería; la re-verificación de la aritmética
+   de §3.5.2 sobre el registro congelado; y el paquete de
+   preparación con manifiesto y raíz propios, que se entrega a
+   Eve. La preparación puede incluir la pasada adversaria
+   independiente que mandan las puertas de la casa (AGENTS.md),
+   dentro de la envolvente de preparación. **Verificación de
+   financiación (corrección R2): antes de pedir el APTO, la
+   preparación asienta que el saldo de OpenRouter o un
+   compromiso de recarga del fundador cubren el suelo de 2,00 $
+   más las envolventes restantes del ciclo (cualificación
+   ≤ 4,50 $ y juicio ≤ 3,00 $; exigible total: 9,50 $), para que
+   la guarda del suelo no bloquee a mitad de cualificación.**
+3. **APTO ancla.** El APTO expreso de Eve a la preparación
+   completa fija T_APTO (§4.2). Nada del ciclo corre antes.
+4. **Entropía.** Se identifica la ronda gobernante ejecutando la
+   pieza aprobada, se lee E en la red y se verifica contra la
+   firma; se derivan y publican `semilla_orden`, `semilla_libros`
+   y el compromiso de la semilla de corrida.
+5. **P1b.** Se construye la escalera y se verifican las
+   condiciones de §3.5, incluida la re-verificación de §3.5.2 con
+   la recomputación de B. Se generan los dos libros y se
+   verifican sus predicados. Si una condición no se cumple,
+   cierre conforme a §3.5.
+6. **Revisión expresa de Eve de P1b (puerta expresa; corrección
+   R5).** El paquete P1b — la escalera, la verificación §3.5 con
+   la recomputación de B, las derivaciones y el compromiso
+   público de la semilla de corrida, y los libros con sus
+   predicados estructurales — se entrega a Eve y requiere su
+   **revisión expresa** antes de la primera llamada de P2. Sin
+   su revisión expresa, **ninguna llamada**.
+7. **P2 (cualificación).** Se recorre la escalera hasta sentar el
+   panel 6+2, con la parada por roles, el tope por dominio y el
+   rescate único heredados. Cada llamada verifica antes la guarda
+   del suelo de 2,00 $ de OpenRouter.
+8. **Confirmación y probe.** Con el panel sentado, se pide a Eve
+   la confirmación del panel y se corre el probe único heredado
+   (la máquina se prueba sobre un caso sin valor de señal; el
+   probe no mide la señal).
+9. **Revelado y corrida sellada.** Superado el probe, el revelado
+   de S12 conforme a §4.5 y, con la confirmación de Eve, la
+   corrida sellada sobre la base con las banderas del instrumento
+   activadas.
+10. **Juicio.** El panel sentado lee la evidencia de las tres
+   muertes y la regla determinista del §2 computa el veredicto.
+11. **Cierre y publicación.** El instrumento cierra con su clase
+    declarada y se publica íntegro, con su expediente, como los
+    de la serie.
+
+## Material 6 - Prerregistro gobernante, seccion 6 (envolventes)
+
+## 6. Envolventes (las cifras nuevas, fijadas antes de la entropía)
+
+| Tramo | Tope | Nota |
+|---|---|---|
+| Preparación completa | ≤ 0,80 $ | Sin cambio frente a SN-11; incluye, si corre, el humo de P1b y la pasada adversaria. Gasto real de SN-11 en este tramo: 0,259166 $ |
+| Cualificación (P2) | **≤ 4,50 $** | **La pieza cambiada**: peor caso completo de la escalera entera, fijado sobre la cota demostrada B = 4,37852004 $ con margen declarado de 0,12147996 $ (2,77 %). La parada por roles corta el gasto real en cuanto el panel 6+2 se sienta |
+| Juicio | ≤ 3,00 $ | Sin cambio. Costes reales de juicio de la serie: 0,05204966 $ (SN-7) y 0,05637085 $ (SN-8) |
+| **Total del instrumento** | **≤ 8,30 $** | Cota de peor caso sobre tarifas máximas congeladas, no previsión: el gasto total real de SN-11 fue 0,259166 $ |
+| Suelo de OpenRouter | 2,00 $ | Intacto en toda llamada; la guarda se verifica antes de cada llamada |
+
+Contabilidad expresa de este instrumento, declarada para que no
+haya ambigüedad: en SN-11 el tope de 0,55 $ era solo la condición
+de apertura §3.5.2, y las envolventes declaradas eran preparación
+≤ 0,80 $ y juicio ≤ 3,00 $, con total ≤ 3,80 $. En SN-12 el tramo
+de cualificación se declara **como tramo propio y aditivo** —
+porque su peor caso demostrado (4,37852004 $) excede por sí solo
+el total entero de SN-11 — y el total del instrumento es la suma
+de los tres tramos: **≤ 8,30 $**.
+
+Regla del fundador (04:34) aplicada, **con el alcance fijado
+por la corrección R2**: estas cifras se fijan desde los precios
+reales del registro congelado y quedan a la vista en este
+prerregistro antes de la entropía — no se cierra en silencio por
+dinero —. Si **antes de T_APTO** una cifra amenazara con
+bloquear la corrida, se lleva al fundador y cualquier cambio de
+envolvente, de tope o de universo se hace por delta de diseño o
+de preparación con APTO expreso de Eve. **Tras T_APTO no hay
+rescate del ciclo**: una cifra que rompa el tope cierra conforme
+a la regla prefijada o exige instrumento nuevo; el fundador solo
+puede aportar liquidez para el suelo de OpenRouter, asentado
+como tal. La autorización de gasto de la cadena cubre esta
+envolvente.
+
+## Material 7 - Prerregistro gobernante, seccion 7 (clausula de agotamiento)
+
+## 7. Cláusula de agotamiento de la vía (heredada de SN-10 por SN-11, con la distinción de la corrección R4)
+
+Si, con la escalera dimensionada de este ciclo, la puerta de
+panel vuelve a caer por no sentarse el panel exigible, **la vía
+de la escalera se agota**: el diagnóstico deja de ser «banquillo
+corto» y pasa a ser **de legibilidad** — el set de cualificación
+no encuentra seis lectores limpios a 6/6 en un catálogo de
+cientos de modelos, y eso es un dato sobre la legibilidad del
+material o sobre la vara de lectura, no sobre el tamaño del
+banquillo —.
+
+**Distinción que manda (corrección R4): activación formal y
+diagnóstico sustantivo no son lo mismo.** En SN-11 esta cláusula
+se **activó formalmente** (fue la segunda muerte por la vía del
+panel de la serie: SN-9 por banquillo, SN-11 por el precio de su
+§3.5.2), pero **SN-11 no establece diagnóstico sustantivo de
+legibilidad**: su causa fue un tope de coste mal dimensionado,
+sin ninguna llamada y sin evidencia alguna sobre legibilidad o
+banquillo; el expediente no contiene ningún dato de legibilidad
+de SN-11. Si SN-12 no logra sentar panel o cae por
+banquillo/legibilidad, el diagnóstico de legibilidad de esta
+cláusula **se aplica entonces**, sobre la evidencia de SN-12. Y
+en SN-12 la puerta §3.5.2 no puede ser la que caiga sobre el
+universo congelado (§3.5, condición 2). Lo que siga a cualquier
+cierre de SN-12 sin superación lo gobierna la regla del fundador
+del 04:33 — **SN-13 será el rediseño completo** —; esa regla
+gobierna el paso siguiente, pero **no convierte el fallo de
+envolvente de SN-11 en un hallazgo de legibilidad**. El §8 de
+gobernanza de SN-10 (observaciones de su consulta sobre parada
+de la serie y suspensión tras fallos) sigue registrado por
+encima del instrumento, no decidido.

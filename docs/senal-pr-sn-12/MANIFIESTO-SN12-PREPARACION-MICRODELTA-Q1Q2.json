@@ -1,0 +1,25 @@
+{
+ "compromiso_s12": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+ "fecha": "2027-01-01",
+ "fuera_de_la_raiz": [
+  "CARTA-MICRODELTA-Q1Q2-PARA-EVE.md",
+  "MANIFIESTO-SN12-PREPARACION-MICRODELTA-Q1Q2.json",
+  "RESULTADOS-VERIFICACION-MICRODELTA-Q1Q2-SN12.json"
+ ],
+ "gasto_usd": 0,
+ "instrumento": "PR-SN-12",
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (la carta, el manifiesto y los resultados no se incluyen). La raiz enmendada resultante de la preparacion usa el mismo algoritmo sobre las 40 piezas de la base con PREPARACION-SN12.md y PASADA-ADVERSARIA-SN12.md sustituidas por las resultantes de este microdelta.",
+ "paquete": "microdelta Q1-Q2 de la preparacion (correspondencia de bytes y cita; respuesta al fallo de Eve c33c3f97 sobre el delta P1-P4 — el fallo anterior sobre la preparacion consta en su conversacion como d589d848-4157-5a43-8c6d-409314e17600, 2027-01-01T05:19:42Z, marca gobernante; 1ff287f2, 2027-01-01T05:19:43Z es el registro de nuestro lado)",
+ "piezas": {
+  "MICRODELTA-Q1-Q2-SN12.md": "c01bba3dbdd8e6378bde7e6f5e13114212266c93d7025ecf4d1e535baefa82d2",
+  "PASADA-ADVERSARIA-SN12.md": "39744886a0063456c8c1fced17ccf0f9d003da2d0d7d5848d7ccfe9eba67204c",
+  "PREPARACION-SN12.md": "d63a57861d710753560c20c6d9da2fe2f82da929c6efaf3801c0e73f6ff9437d",
+  "verificar_microdelta_q1q2_sn12.py": "15d1905c720d410d01d11fb7485d1020c7a367f82ccf48ccfcaee0ac74acd839"
+ },
+ "raiz": "fea8362cc22934381a23db9284fd3170c6f9fa500ce4a9effe7c998ecec9c540",
+ "raiz_delta_p1p4": "ccedd0ba33209509d2be67d1e98ffbc3a7c3909e4acfc4066eb890bad675af35",
+ "raiz_preparacion_base": "8d409e7b4495a75ea8f285e396f9aeef8ea25a50261ee912b80120bc0af62c09",
+ "raiz_preparacion_enmendada": "d0d2eaff6311b23fd486402790dc2557b57f17dc48266fb61bd0c607cf132a50",
+ "raiz_preparacion_enmendada_p1p4": "e5182c4d4fbbb1874e3797cae56fcf2d0f96251c39c518dd34dc279154799aec",
+ "verificacion": "verificar_microdelta_q1q2_sn12.py (viaja en el paquete): TODO OK, 17 chequeos, todos sobre bytes — las raices base, delta P1-P4 y enmendada P1-P4 recomputan exactas; la seccion de la respuesta integra de Grok de la pasada resultante es byte a byte la de la base (igualdad directa de bytes; 20.825 B; hash de seccion 4001f13afe3abc3551850eb911b3971444cf448dc01905fb618fc37c3fb3843a; 144 finales CRLF), con el prefijo (cierre A2 y nota D6) byte a byte el del delta P1-P4 mas la nota expresa Q1; conteo HMAC verdadero base 1, enmendada P1-P4 3, resultante 3 (1 historico en la seccion + 2 de la nota D6); la cita del fallo anterior queda dual y etiquetada (gobernante d589d848-4157-5a43-8c6d-409314e17600, 2027-01-01T05:19:42Z; registro de nuestro lado 1ff287f2, 2027-01-01T05:19:43Z) con el diff de la preparacion confinado a la nota de cabecera; pieza del compromiso y pieza del prompt intactas; ambas raices resultantes recomputadas; resultados en RESULTADOS-VERIFICACION-MICRODELTA-Q1Q2-SN12.json"
+}

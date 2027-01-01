@@ -1,0 +1,103 @@
+{
+ "pieza": "entropia_sn12.py",
+ "chequeos": [
+  {
+   "chequeo": "vector_eve_ronda",
+   "ok": true,
+   "detalle": "primera_ronda_desde(1798852008) = 6780699"
+  },
+  {
+   "chequeo": "vector_eve_instante",
+   "ok": true,
+   "detalle": "instante(6780699) = 2027-01-02T01:07:00Z"
+  },
+  {
+   "chequeo": "vector_eve_anterior_no_mayor",
+   "ok": true,
+   "detalle": "instante(6780698) = 2027-01-02T01:06:30Z <= T0 < 2027-01-02T01:07:00Z = instante(6780699)"
+  },
+  {
+   "chequeo": "borde_exacto_sobre_ronda",
+   "ok": true,
+   "detalle": "T_APTO exactamente en el instante de una ronda -> la SIGUIENTE (la de ese instante ya puede estar publicada dentro del segundo)"
+  },
+  {
+   "chequeo": "borde_un_segundo_despues",
+   "ok": true,
+   "detalle": "T_APTO 1 s despues -> la siguiente"
+  },
+  {
+   "chequeo": "borde_un_segundo_antes",
+   "ok": true,
+   "detalle": "T_APTO 1 s antes -> esa ronda"
+  },
+  {
+   "chequeo": "borde_genesis",
+   "ok": true,
+   "detalle": "en la genesis -> ronda 1 (la 0 se programa en ese mismo segundo); antes de la genesis -> ronda 0"
+  },
+  {
+   "chequeo": "propiedad_cobertura_2000",
+   "ok": true,
+   "detalle": "instante(n)>T y 1<=diferencia<=30 s en 2000 instantes"
+  },
+  {
+   "chequeo": "espera_residual_1_a_30s",
+   "ok": true,
+   "detalle": "min = 1 s, max = 30 s sobre 901 instantes exhaustivos"
+  },
+  {
+   "chequeo": "ejecucion_real_sn11_ronda",
+   "ok": true,
+   "detalle": "primera_ronda_desde(T_APTO de SN-11) = 6778096"
+  },
+  {
+   "chequeo": "ejecucion_real_sn11_instante",
+   "ok": true,
+   "detalle": "instante(6778096) = 2027-01-01T03:25:30Z"
+  },
+  {
+   "chequeo": "derivaciones_deterministas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "derivaciones_separadas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "compromiso_corrida_recomputable",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "compromiso_s12_recomputable",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "instancia_conversion_familia",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "instancias_distintas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "separacion_dominio_sn11",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "chequeo": "cadena_drand_heredada",
+   "ok": true,
+   "detalle": ""
+  }
+ ],
+ "total": 19,
+ "fallos": 0,
+ "resumen": "19/19 chequeos en verde"
+}

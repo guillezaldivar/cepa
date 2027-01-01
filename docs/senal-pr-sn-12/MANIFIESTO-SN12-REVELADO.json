@@ -1,0 +1,36 @@
+{
+ "instrumento": "PR-SN-12",
+ "paquete": "Revelado de S12 (seccion 4.5) tras el probe superado; se pide la confirmacion expresa de Eve",
+ "fecha": "2027-01-01",
+ "piezas": {
+  "REVELADO-SN12.md": "4a77b95ba088e7dbc7cf37caf06bcc205bec764b3781aab30ccfe3a1e0aceac4",
+  "datos-probe.jsonl": "6ba52a07253ef5dd05c5f03a084b2cc0d43ad95e1b1ae7dba420cd44c5a4406f",
+  "fin-probe.txt": "2e412fbec343c84d000e3a062c4249c7200bf53187352fc5597fc452104d44cf",
+  "manifiesto-preparacion.json": "125ef73ff415e801fb37bb13e93fca7c8ce7b8c6ad866ed14b0659ec554fad57",
+  "progreso-probe.txt": "73a76e022b852e2a9815c41761d7549a3ca3975176cafe15921c45aa104d8eaa",
+  "resultado-probe.json": "5ccfd36867beef38e24900ca5a1a5b86be1f9ac5809b7b2c16cffe14170936be",
+  "revelado-derivacion-sn12.json": "a7049a2a2d5ae8ee56d912a47cc5011773c96abee9e65b85937ab03635407adb",
+  "verificar_revelado_sn12.py": "6be2e6ad659ccad8b06e08cdbcf5ed6def456bf0b99c95aa686266ee17ee6e27"
+ },
+ "raiz": "fc112a1723cc2c0fb097933031167101c51f641ca6f08471fd1e0ae8cbf6469b",
+ "fuera_de_la_raiz": [
+  "CARTA-REVELADO-PARA-EVE.md",
+  "MANIFIESTO-SN12-REVELADO.json",
+  "RESULTADOS-VERIFICACION-REVELADO-SN12.json"
+ ],
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\n» ordenadas por nombre, sobre las piezas listadas (la carta, el manifiesto y los resultados de verificacion no se incluyen).",
+ "anclas": {
+  "t_apto_utc": "2027-01-01T05:49:50Z",
+  "raiz_preparacion_enmendada": "d0d2eaff6311b23fd486402790dc2557b57f17dc48266fb61bd0c607cf132a50",
+  "raiz_p1b": "094531b8e8e222932b0c1841da4bda68b087983acf8d30c37ef3938b07c9405f",
+  "raiz_p2": "cd46a50913de7ed2538c0da1ce8360e966808866539c40eb57dffbdd9219e697",
+  "ronda_gobernante": 6778385,
+  "E": "6d1ae999eaae51d3b8ef764e81133b17ecf21af105e97e1f358af6eab57c06d5",
+  "compromiso_s12": "ee29930a333450223de92f7833f4953820b880180adb5959f1f06bc299925ea9",
+  "compromiso_semilla_corrida": "d4514e92b7f5aeedc671f4a3125ae529dd2205e0d4672553893b2e8110b53481",
+  "raiz_despliegue": "ba2ea0b40c9e9bce61afc5142b8455910b2a3c4943d4ddfcc952a5cb013513a1"
+ },
+ "veredicto_probe": "SUPERA_PUERTA",
+ "gasto_probe_usd": 0,
+ "gasto_ciclo_acumulado_usd": 0.517648
+}
