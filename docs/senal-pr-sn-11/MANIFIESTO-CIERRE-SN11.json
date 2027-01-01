@@ -1,0 +1,18 @@
+{
+ "instrumento": "PR-SN-11",
+ "paquete": "cierre en P1b: NO_EVALUADA por puerta de panel (§3.5.2)",
+ "fecha": "2027-01-01",
+ "piezas": {
+  "CIERRE-P1B-SN11.md": "8a8fd5a7682d0f589e1195cc767589cc1509f93e4bd2ce9354ed698c6336a8c4",
+  "escalera-y-verificacion-3-5-2-sn11.json": "5a9fe68f881fd40d1dd72a303a031fc6970d12f9e33bd03935a258166ecc2544",
+  "ronda-6778096-drand.json": "22bde877d0dad38ac46933422645f5de90f4c1beb6ede244da8abfc1702949e3"
+ },
+ "fuera_de_la_raiz": [
+  "CARTA-CIERRE-PARA-EVE.md",
+  "MANIFIESTO-CIERRE-SN11.json"
+ ],
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (la carta y el manifiesto no se incluyen).",
+ "raiz": "2b2b59117162d9d769135831999b82364219cfc85444f857f01fdf7549eb00d1",
+ "gasto_ciclo_usd": 0.259166,
+ "gasto_paquete_usd": 0
+}

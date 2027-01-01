@@ -1,0 +1,15 @@
+{
+ "instrumento": "PR-SN-11",
+ "fase": "diseno",
+ "descripcion": "Paquete de diseno de PR-SN-11 para la revision de Eve: el mismo instrumento que PR-SN-10 (diseno APTO raiz bee4f487..., preparacion heredada) con una sola pieza cambiada, el ancla de la entropia (primera ronda publica de drand con instante >= APTO expreso de Eve a la preparacion completa). Sin entregar: la entrega la secuencia el chat principal.",
+ "piezas": {
+  "CARTA-PARA-EVE.md": "11887a0887e00f2e2e85b4694116fe00f65b2da06fca776c41ea55b0a543f894",
+  "DISENO-SN11.md": "99d6d077e7047c50246b796bb4e9d7f03f394ad6f03e7a673f63f866058b51fe",
+  "PRERREGISTRO-SN11.md": "106a2dc657f23a20db0ee5229ead39258dad1fa62b7614c4374416108a93fc4a",
+  "RESULTADOS-BATERIA-ENTROPIA-SN11.json": "6d0db7f98858ec3935e18d54e19ff2b64722c3bcdd0e4ab917d3a30a93eddce0",
+  "bateria_entropia_sn11.py": "ca6bef8eb5aab99eb3533f072b8454cb912d3d4fb1c677fd1aead293e9268b20",
+  "entropia_sn11.py": "8a0d3077898255cb82069460526c2dc68e9ba38d99800f2e4bf8969444666fdb"
+ },
+ "raiz": "9e51537341287d82b28846cfadffe8981d4e49148095977ccabf5deb6c4d4432",
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (el manifiesto no se incluye a si mismo)."
+}
