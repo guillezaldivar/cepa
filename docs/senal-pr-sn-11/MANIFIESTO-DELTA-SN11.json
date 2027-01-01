@@ -1,0 +1,22 @@
+{
+ "instrumento": "PR-SN-11",
+ "fase": "delta corto de diseno E1/E2 (fallo de Eve sobre el paquete de diseno)",
+ "base_diseno_raiz": "9e51537341287d82b28846cfadffe8981d4e49148095977ccabf5deb6c4d4432",
+ "informe_gobernante": "cepa-sn11-diseno-veredicto-eve.md (SHA-256 87b8783472fedb7963d53711da89688d5509d49d5d289e763ae6095cc23f3d0a)",
+ "gasto_usd": 0,
+ "fuera_de_la_raiz": [
+  "CARTA-DELTA-SN11.md",
+  "MANIFIESTO-DELTA-SN11.json"
+ ],
+ "piezas": {
+  "CARTA-PARA-EVE.md": "d91ed54201de95ff9707060a056ae4253065d27165fcab25a3b0a7c4e72ac5fd",
+  "DELTA-E1-E2-SN11.md": "6014aa4d38fb66ad420a313a070c2f3fd403626d1c5d5e31209bcd6238cece17",
+  "DISENO-SN11.md": "843b297f83263871f6dc1f1b569aad4e8c7d67f7271396490bbc136fc6331206",
+  "PRERREGISTRO-SN11.md": "cbc5f590c0f2125f516e14cd2cf4ce51a25872faab3bb1c1c0ba02dece0fb88d",
+  "RESULTADOS-BATERIA-ENTROPIA-SN11.json": "fff6517136f28a8fd5d7ad32e046312e1c5b4e75ccb20244dbd0fc17236a37d9",
+  "bateria_entropia_sn11.py": "93b283a70a0d0e53b893bbfeba684676a00c6395e6fc0fe6ac61f5a062d87b0d",
+  "entropia_sn11.py": "6d797e951fea05d13219275aee55a585ae16aec88bb55aff8e36dfa77c2a9fea"
+ },
+ "raiz": "f142e35890081d6f17eec1a49930d786ea0d7fd54f907e76053fab07f5ba7e4e",
+ "nota_raiz": "Raiz = SHA-256 de la concatenacion de las lineas «nombre:huella\\n» ordenadas por nombre, sobre las piezas listadas (el manifiesto y la carta del delta no se incluyen)."
+}
